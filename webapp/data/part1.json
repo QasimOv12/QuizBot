@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "1",
+    "num": 1,
+    "q": "Ağciyərlərin diffuz xəstəlikləri zamanı hansı rentgenoloji müayinə üsulu daha informativdir?",
+    "options": {
+      "A": "Rəqəmsal rentgenoqrafiya",
+      "B": "İcmal Rentgenoqrafiya (ön və yan proyeksiyada)",
+      "C": "Yüksək keyfiyyətli kompüter tomoqrafiyası (KT)",
+      "D": "Radioizotop müayinəsi",
+      "E": "Maqnit - rezonans tomoqrafiya"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "2",
+    "num": 2,
+    "q": "Daha çox iri bronxların selikli qişasının zədələnməsi (traxeobronxit) ilə keçən kəskin bronxitin I mərhələsində (bəlğəm əmələ gələnə qədər) hansı qrup dərman preparatlarının təyin edilməsi məsləhət görülmür?",
+    "options": {
+      "A": "İltihab əleyhinə preparatların",
+      "B": "Hərarətsalıcı preparatların",
+      "C": "Öskürək əleyhinə preparatların",
+      "D": "Ağrıkəsicilərin",
+      "E": "Mukolitiklərin, surfaktant sistemin stimulyatorlarının"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "3",
+    "num": 3,
+    "q": "Daha çox iri bronxların selikli qişasının zədələnməsi (traxeobronxit) ilə keçən kəskin bronxitin II mərhələsində (bəlğəm ifrazı başlandıqdan sonra) hansı qrup dərman preparatları təyin olunmur?",
+    "options": {
+      "A": "İltihab əleyhinə preparatların",
+      "B": "Antibakterial preparatların və antiseptiklərin",
+      "C": "Hayxırmanı stimullaşdıran vasitələrin",
+      "D": "Bəlğəmi durulaşdıran preparatların (mukolitiklər)",
+      "E": "Öskürək əleyhinə preparatların"
+    },
+    "correct": ["E"],
+    "note": "E məhsuldar öskürəyi boğa bilər. Ağırlaşmamış kəskin bronxitdə B də rutin təyin edilmir. [22]",
+    "special": null
+  },
+  {
+    "id": "4",
+    "num": 4,
+    "q": "Kəskin bronxit zamanı hansı halın simptomun mövcudluğu dərhal antibakterial terapiyanın keçirilməsinə başlanmasına göstəriş deyil?",
+    "options": {
+      "A": "İrinli bəlğəmin əmələ gəlməsi",
+      "B": "Hərarətin yüksəlməsi",
+      "C": "Təngnəfəsliyin əmələ gəlməsi",
+      "D": "Ağır intoksikasiya",
+      "E": "Xəstəliyin ağır kliniki gedişatı"
+    },
+    "correct": ["B"],
+    "note": "Təkcə qızdırma antibiotikə başlamaq üçün əsas deyil. İrinli bəlğəm də təkbaşına bakterial infeksiyanı sübut etmir. Buna görə A da müdafiə oluna bilər. [22]",
+    "special": null
+  },
+  {
+    "id": "5",
+    "num": 5,
+    "q": "Xırda bronxların selikli qişasının zədələnməsi ilə müşayiət olunan xroniki bronxitin aparıcı simptomu hansıdır?",
+    "options": {
+      "A": "Bəlğəmli öskürək",
+      "B": "Leykositoz və EÇS - nin artması",
+      "C": "Dodağın selikli qişasının sianozu",
+      "D": "Güclü üzücü quru öskürək",
+      "E": "Təngnəfəslik"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "6",
+    "num": 6,
+    "q": "Bronxial astma aşağıdakılardan hansı ilə hansı müayinə ilə müəyyən edilir?",
+    "options": {
+      "A": "Bronxoskopiya",
+      "B": "Spiroqrafiya, pnevmotaxoqrafiya",
+      "C": "Qanın tərkibindəki qazların tədqiqi",
+      "D": "Ağciyərlərin rentgenoqrafiyası",
+      "E": "Angiopulmonoqrafiya"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "7",
+    "num": 7,
+    "q": "Bronx ağacının reseptorlarına təsir edən və ən az əlavə təsir verən bronxospazmı aradan götürən xolinolitik hansıdır?",
+    "options": {
+      "A": "Metasin",
+      "B": "İpratropium bromid",
+      "C": "Atropin",
+      "D": "Propantelin bromid",
+      "E": "Aprofen"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "8",
+    "num": 8,
+    "q": "Uzun təsir müddətli uzun müddətli təsirə malik metilksantin qrupuna aid olan bronx genişləndirici preparat hansıdır?",
+    "options": {
+      "A": "Eufillin",
+      "B": "Teopek",
+      "C": "Teofillin",
+      "D": "Ventolin",
+      "E": "Teofedrin"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "9",
+    "num": 9,
+    "q": "Bronxial astmanın müalicəsində istifadə olunan əsas dərman preparatlarına hansı aid deyil?",
+    "options": {
+      "A": "Membranstabilləşdirici preparatlar",
+      "B": "β2 - adrenoreseptorların aqonistləri",
+      "C": "Metilksantinlər",
+      "D": "Qlükokortikoid hormonlarının inhalyasiyası",
+      "E": "β2 - adrenoreseptorların blokatorları"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "10",
+    "num": 10,
+    "q": "Salbutamol (ventolin) bronxları hansı yolla genişləndirir?",
+    "options": {
+      "A": "Bilavasitə bronxların saya əzələsinə təsir edir",
+      "B": "Bronxların β2-adrenoreseptorları selektiv oyandırır",
+      "C": "Histamin ifrazını blokada edir",
+      "D": "Azan sinirin tonusunu azaldır",
+      "E": "Bronxial ağacın α-reseptorlarını blokada edir"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "11",
+    "num": 11,
+    "q": "Astmatik statusun I mərhələdən II mərhələyə keçməsini göstərən əsas klinik əlamət hansıdır?",
+    "options": {
+      "A": "Arterial təzyiqin yüksəlməsi",
+      "B": "Təngnəfəsliyin artması",
+      "C": "Sianozun artması",
+      "D": "Taxikardiya",
+      "E": "Statusun əvvəlində eşidilən quru xırıltıların yox olması"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "12",
+    "num": 12,
+    "q": "Xəstəxanadan kənar pnevmoniyanın törədiciləri törədicisi adətən hansıdır?",
+    "options": {
+      "A": "Klebsiella",
+      "B": "Bağırsaq çöpü",
+      "C": "Streptokok",
+      "D": "Pnevmokok",
+      "E": "Stafilokok"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "13",
+    "num": 13,
+    "q": "Qazanılmış immun defisiti sindromu olan xəstələrdə pnevmoniya törədicisi hansı ola bilər?",
+    "options": {
+      "A": "Pnevmosista pnevmosist",
+      "B": "Pnevmokok",
+      "C": "Klebsiella",
+      "D": "Bağırsaq çöpü",
+      "E": "Mikoplazma"
+    },
+    "correct": ["A"],
+    "note": "QİÇS zamanı klassik fürsətçi törədici Pneumocystis jirovecii-dir. Başqa törədicilər də mümkündür. [28]",
+    "special": null
+  },
+  {
+    "id": "14",
+    "num": 14,
+    "q": "Mikoplazmalı Törədicisi mikoplazma olan pnevmoniya zamanı nə hansı antibiotik təyin etmək lazımdır?",
+    "options": {
+      "A": "Streptomisin",
+      "B": "Levomisetin",
+      "C": "Penisillin",
+      "D": "Eritromisin",
+      "E": "Seporin"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "15",
+    "num": 15,
+    "q": "Pnevmoniyanın antibiotiklərlə müalicəsi nə vaxt dayandırılır?",
+    "options": {
+      "A": "Bədən hərarətinin normallaşmasından 2 gün sonra",
+      "B": "Xəstəliyin kliniki və rentgenoloji əlamətlərinin itməsindən sonra",
+      "C": "EÇS - nin normallaşmasından sonra",
+      "D": "Ağciyərlərdə xırıltılar yox olandan sonra",
+      "E": "Müalicəyə başlayandan 1 həftə sonra"
+    },
+    "correct": ["A"],
+    "note": "A köhnə testdəki ən yaxın cavabdır. Qızdırmanın 48–72 saat olmaması yalnız bir meyardır. Xəstənin klinik stabilliyi və müalicə müddəti də nəzərə alınır. [21, 9]",
+    "special": null
+  },
+  {
+    "id": "16",
+    "num": 16,
+    "q": "Aşağıdakılardan hansı ağciyər xərçənginə şərait yaradır?xərçənginin risk faktorudur?",
+    "options": {
+      "A": "Xroniki soyuqdəymə",
+      "B": "Narkomaniya və toksikomaniya",
+      "C": "Tütün çəkmə",
+      "D": "Psixo - emosional gərginlik",
+      "E": "Alkoqolizm və məişət sərxoşluğu"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "17",
+    "num": 17,
+    "q": "Ağciyər xərçəngi çox vaxt hansı xəstəlikdən əziyyət çəkən xəstələrdə müşahidə olunur?",
+    "options": {
+      "A": "Şəkərli diabet",
+      "B": "Xroniki alkoqolizm",
+      "C": "Bronxial astma",
+      "D": "Ağciyərlərin xroniki qeyri-spesifik xəstəliyi obstruktiv xəstəliyi",
+      "E": "Mədə və 12-barmaq bağırsağın xora xəstəliyi"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "18",
+    "num": 18,
+    "q": "40 yaşından yuxarı kişilərdə ağciyərlərdə simptomsuz kölgəliklərin əmələ gəlməsi zamanı həkim ilk növbədə hansı xəstəliyi istisna etməlidir?",
+    "options": {
+      "A": "Ağciyərin periferik xərçəngini",
+      "B": "Ağciyər tuberkulomasını",
+      "C": "Plevriti",
+      "D": "Pnevmosirrozu",
+      "E": "Ocaqlı pnevmoniyanı"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "19",
+    "num": 19,
+    "q": "Vezikulyar tənəffüs nə vaxt eşidilir?",
+    "options": {
+      "A": "Nəfəsalmada",
+      "B": "Bütün nəfəsalmada və nəfəsvermədə",
+      "C": "Nəfəsalmada və nəfəsvermənin ikinci üçdə ikisində",
+      "D": "Nəfəsvermədə",
+      "E": "Nəfəsalmada və nəfəsvermənin birinci üçdə birində"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "20",
+    "num": 20,
+    "q": "Bronxial tənəffüs nə vaxt eşidilir?",
+    "options": {
+      "A": "Nəfəsalmada və nəfəsvermənin birinci üçdə birində",
+      "B": "Bütün nəfəsalmada və nəfəsvermədə",
+      "C": "Nəfəsalmada",
+      "D": "Nəfəsalmada və nəfəsvermənin birinci üçdə ikisində",
+      "E": "Nəfəsvermədə"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "21",
+    "num": 21,
+    "q": "Amforik tənəffüs nə zaman hansı xəstəlikdə müşahidə olunur?",
+    "options": {
+      "A": "Ocaqlı pnevmoniyada",
+      "B": "Ağciyər absesində",
+      "C": "Ağciyərin emfizemasında",
+      "D": "Bronxitdə",
+      "E": "Bronxial astmada"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "22",
+    "num": 22,
+    "q": "“Auqmentin” preparatının tərkibi nədir?",
+    "options": {
+      "A": "Ampisillin + Oksasillin",
+      "B": "Amoksisillin + Klavulan turşusu",
+      "C": "Ampisillin + Na sulbaktam",
+      "D": "Ampisillin + Klavulan turşusu",
+      "E": "Oleandomisin + Tetrasiklin"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "23",
+    "num": 23,
+    "q": "İrinli xoşa gəlməz üfunətli iyi olan bəlğəm hansı xəstəlik üçün xarakterikdir?",
+    "options": {
+      "A": "Bronxit",
+      "B": "Ağciyər xərçəngi",
+      "C": "Ağciyərin qanqrenası",
+      "D": "Bronxial astma",
+      "E": "Krupoz pnevmoniya"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "24",
+    "num": 24,
+    "q": "Bəlğəmdə elastiki liflər hansı xəstəliklər zamanı aşkar edilir?",
+    "options": {
+      "A": "Krupoz pnevmoniya",
+      "B": "Ağciyər absesi",
+      "C": "Xroniki bronxit",
+      "D": "Bronxial astma",
+      "E": "Ağciyər ürəyi"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "25",
+    "num": 25,
+    "q": "Ağır gedişli ağciyərlərin xroniki obstruktiv xəstəliyi zamanı aşağıdakılardan hansı müşahidə edilmir?",
+    "options": {
+      "A": "Çəkinin azalması, anoreksiya",
+      "B": "Fiziki gərginlik zamanı hiperkapniya",
+      "C": "Öskürək bayılmaları (sinkope) və öskürək nəticəsində qabırğaların sınığı",
+      "D": "İnspirator təngnəfəslik",
+      "E": "Ağciyər hipertenziyası"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "26",
+    "num": 26,
+    "q": "Ev şəraitində eksudativ plevrit diaqnozu müəyyən olunmuş, lakin etiologiyası tam aydınlaşdırılmamış, xəstənin ümumi vəziyyəti nisbi kafidir. Sizin taktikanız nədən ibarətdir?",
+    "options": {
+      "A": "Ev şəraitində geniş spektrli antibiotiklər və kortikosteroid hormonlarla müalicə aparmaq",
+      "B": "Pasiyenti növbə ardıcıllığı ilə terapiya şöbəsinə hospitalizasiya etmək",
+      "C": "Plevra boşluğuna plevral punksiya ilə antibiotiklərin yeridilməsi ilə ambulator müalicə etmək",
+      "D": "Ev şəraitində geniş spektrli antibiotiklərlə müalicənin aparılması və xəstələri nəzarətdə saxlamaq",
+      "E": "Pasiyenti təcili olaraq pulmonologiya şöbəsinə hospitalizasiya etmək"
+    },
+    "correct": ["E"],
+    "note": "E köhnə testin məntiqinə uyğundur. Səbəbi bilinməyən ekssudat araşdırılmalıdır. Stabil xəstənin təcili hospitalizasiyası yalnız bu məlumatla müəyyən edilmir.",
+    "special": null
+  },
+  {
+    "id": "27",
+    "num": 27,
+    "q": "Aşağıdakılardan hansı ağciyərlərin xroniki obstruktiv xəstəliyinin müalicəsinin məqsədlərinə aid deyil?",
+    "options": {
+      "A": "Ölüm hallarının azaldılması",
+      "B": "Simptomların yüngülləşdirilməsi",
+      "C": "Xəstəliyin tam müalicəsi",
+      "D": "Xəstəliyin inkişaf etməsinin qarşısının alınması",
+      "E": "Fiziki gərginliyə tolerantlığın artması"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "28",
+    "num": 28,
+    "q": "Ağciyərlərin xroniki obstruktiv xəstəliyinin müalicəsində istifadə olunan qısamüddətli β2-aqonistlərə hansı aid deyil?",
+    "options": {
+      "A": "Formoterol",
+      "B": "Terbutalin",
+      "C": "Levabuterol",
+      "D": "Fenoterol",
+      "E": "Salbutamol"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "29",
+    "num": 29,
+    "q": "Xəstəxanadan kənar pnevmoniya xəstəliyinin diaqnozu qoyulması üçün simptomların başlanmasından neçə gün əvvəl pasiyentin xəstəxanada olmaması şərtdir?",
+    "options": {
+      "A": "7 gün",
+      "B": "10 gün",
+      "C": "5 gün",
+      "D": "14 gün",
+      "E": "2 gün"
+    },
+    "correct": ["D"],
+    "note": "Bu müddət Azərbaycan üzrə 2009-cu il protokolundakı tərifə aiddir. [21]",
+    "special": null
+  },
+  {
+    "id": "30",
+    "num": 30,
+    "q": "Xəstəxanadan kənar pnevmoniyanın müalicəsi zamanı antibakterial müalicənin müddəti minimum neçə gün tövsiyyə edilir?",
+    "options": {
+      "A": "2 gün",
+      "B": "7 gün",
+      "C": "15 gün",
+      "D": "10 gün",
+      "E": "5 gün"
+    },
+    "correct": ["E"],
+    "note": "E yerli protokola uyğundur. ATS-in yeni tövsiyəsində klinik stabilliyə çatmış, ağır olmayan bəzi hallarda daha qısa kurs mümkündür. [21, 9]",
+    "special": null
+  },
+  {
+    "id": "31",
+    "num": 31,
+    "q": "Aşağıdakı klinik formalardan hansı birincili vərəmə aiddir?",
+    "options": {
+      "A": "Fibroz kavernoz ağciyər vərəmi",
+      "B": "Tuberkuloma",
+      "C": "İnfiltrativ vərəm",
+      "D": "İlkin vərəm kompleksi",
+      "E": "Uşaq və yeniyetmələrdə vərəm intoksikasiyası Ocaqlı vərəm"
+    },
+    "correct": ["D"],
+    "note": "E-də iki fərqli forma birləşdirilib. İlkin vərəm kompleksi birmənalı olaraq birincili vərəmə aiddir.",
+    "special": null
+  },
+  {
+    "id": "32",
+    "num": 32,
+    "q": "Aşağıdakılardan hansı yüngül gedişli kəskin respirator infeksiyaların və qripin müalicəsində əsas rol oynamır?",
+    "options": {
+      "A": "İmmunomodulyatorlar (məs., “İnqavirin”, “Amiksin”, “Kaqosel”)",
+      "B": "Simptomatik terapiya (məs., tərkibində parasetamol, fenilefrin, feniramin olan “Teraflu”)",
+      "C": "Yataq rejimi, coxlu maye qəbulu, boğazın qar-qara edilməsi,inqalyasiya (qızdırmanın cox olmadığı halda ) və s.",
+      "D": "Antibakterial terapiya",
+      "E": "Etiotrop müalicə (məs.”Arbidol”- Umifenovir)"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "33",
+    "num": 33,
+    "q": "Kəskin respirator infeksiyaların müalicəsində antibiotiklər nə zaman təyin olunur?",
+    "options": {
+      "A": "Xəstəlik başlanan kimi",
+      "B": "Xəstəliyin 2 - ci günü",
+      "C": "Hərarət 38 °C yuxarı olduqda",
+      "D": "Burundan irinli ifrazat olarkən",
+      "E": "Bakterial fəsadlaşma olduqda"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "34",
+    "num": 34,
+    "q": "Aşağıdakı hansı dərman bilavasitə virus əleyhinə təsir göstərmir?",
+    "options": {
+      "A": "Zanamivir",
+      "B": "Oseltamivir",
+      "C": "Siprofloksasin",
+      "D": "Rimantadin",
+      "E": "Amantadin"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "35",
+    "num": 35,
+    "q": "Nazokomial pnevmoniya nə deməkdir?",
+    "options": {
+      "A": "Aspirasion pnevmoniya",
+      "B": "İmmun sistemi zədələnmiş pasiyentlərdə pnevmoniya",
+      "C": "Xəstəxana daxili pnevmoniya",
+      "D": "Xəstəxanadan kənar pnevmoniya",
+      "E": "Durğunluq pnevmoniyası"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "36",
+    "num": 36,
+    "q": "Pnevmoniya üçün əsas diaqnostik müayinələr hansılardır?",
+    "options": {
+      "A": "Fizikal müayinə, pulsoksimetriya, rentgen",
+      "B": "Rentgen, qanın ümumi və biokimyəvi analizi",
+      "C": "Anamnez, fizikal müayinə, bəlğəmin bakterioloji müayinəsi",
+      "D": "Anamnez, fizikal müayinə, rentgen",
+      "E": "Anamnez, fizikal müayinə, qanın ümumi analizi"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "37",
+    "num": 37,
+    "q": "Hansı simptom (lar) pnevmoniya üçün xarakter deyil?",
+    "options": {
+      "A": "Oynaqlarda ağrı, hərəkətin məhdudlaşması",
+      "B": "Yeni öskürəyin əmələ gəlməsi",
+      "C": "Yorğunluq, baş ağrısı, ürəkbulanma, qarın ağrısı, mialgiya",
+      "D": "Hərarət +/- titrətmə",
+      "E": "Döş qəfəsində plevral ağrıların olması"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "38",
+    "num": 38,
+    "q": "Vərəmlə pnevmoniyanın differensiasiyasında hansı müayinə daha vacibdir?",
+    "options": {
+      "A": "Bəlğəmin bakterioloji müayinəsi",
+      "B": "Mantu testi",
+      "C": "EKQ",
+      "D": "Rentgen",
+      "E": "Qanın ümumi analizi"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "39",
+    "num": 39,
+    "q": "Hansı müalicə prinsipi pnevmoniyada tövsiyyə olunmur?",
+    "options": {
+      "A": "Öskürək supressorlarından istifadə",
+      "B": "Adekvat hidratasiya",
+      "C": "Ağrını və yüksək hərarəti azaltmaq üçün adekvat analgeziya",
+      "D": "Həcmi çox olan plevral ekssudatın xaric olunması",
+      "E": "Hipoksemiya hallarında oksigenlə müalicə"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "40",
+    "num": 40,
+    "q": "Pnevmoniyanın müalicəsində antibiotiklərin ilkin təyini adətən necə olur?",
+    "options": {
+      "A": "Törədicinin verifikasiyasından sonra olur",
+      "B": "Xəstəlik başlanandan 3 sutka sonra təyin edilir",
+      "C": "Xəstənin yaşından asılıdır",
+      "D": "Empirik olur",
+      "E": "Xəstənin vəziyyətindən asılıdır"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "41",
+    "num": 41,
+    "q": "Əvvəl sağlam olmuş və Streptococcus pneumoniae qarşı rezistentlik riski olmayan pasiyentlərə hansı qrup antibiotiklərin təyini tövsiyə olunur?",
+    "options": {
+      "A": "β - laktamlar + ftorxinolonlar",
+      "B": "β - laktamlar + makrolidlər",
+      "C": "Makrolidlər (azitromisin, klaritromisin və s.) və ya β - laktamlar (amoksisillin, sefotaksim və s.)",
+      "D": "Ftorxinolonlar",
+      "E": "β - laktamlar + aminoqlikozidlər"
+    },
+    "correct": ["C"],
+    "note": "Köhnə protokolun seçimidir. Makrolidlə təkbaşına müalicə yerli antibiotik rezistentliyindən asılıdır. [21]",
+    "special": null
+  },
+  {
+    "id": "42",
+    "num": 42,
+    "q": "Ağırlaşmamış pnevmoniyalarda müalicədən neçə gün sonra təkrar rentgenoloji və laborator (qanın ümumi analizi) müayinə aparılmalıdır?",
+    "options": {
+      "A": "18 - 20 - ci gün",
+      "B": "7 - 10 gündən sonra",
+      "C": "1 aydan sonra",
+      "D": "14 - 16 - cı gün",
+      "E": "3 - 5 gündən sonra"
+    },
+    "correct": ["E"],
+    "note": "E ən yaxın müddətdir. Yerli protokolun «Nəzarət» cədvəlində 3–4-cü gün rentgen və qan analizinin qiymətləndirilməsi, 7–10-cu gün isə antibiotikin dayandırılması barədə qərar göstərilir. Qiymətləndirmə mütləq təkrar çəkiliş demək deyil. [21]",
+    "special": null
+  },
+  {
+    "id": "43",
+    "num": 43,
+    "q": "Xəstəxanadan kənar yoluxmuş metisillin-rezistentli Staphylococcus aureus infeksiyası zamanı hansı qrup antibiotiklər daha effektivdir?",
+    "options": {
+      "A": "Makrolidlər və sefalosporinlər",
+      "B": "Aminoqlikozidlər",
+      "C": "Ftorxinolonlar",
+      "D": "Qorunmuş penisillinlər",
+      "E": "Vankomisin və lizenolid"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "44",
+    "num": 44,
+    "q": "Pseudomonas (göy irin verici çöplər) infeksiyası zamanı antibiotiklərin hansı kombinasiyasının istifadəsi tövsiyyə edilmir?",
+    "options": {
+      "A": "Seftazidim + aminoqlikozidlər",
+      "B": "İpinem + aminoqlikozidlər + antipnevmokok ftorxinolonlar",
+      "C": "Ampisillin sulbaktam + tetrasiklinlər",
+      "D": "Seftazidim + siprofloksasin",
+      "E": "Sefepim + levofloksasin"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "45",
+    "num": 45,
+    "q": "Pnevmosist pnevmoniyası zamanı hansı preparatların istifadəsi tövsiyyə olunur?",
+    "options": {
+      "A": "Virus əleyhinə preparatlar",
+      "B": "Biseptol",
+      "C": "Sitostatiklər",
+      "D": "Antibiotiklər",
+      "E": "Antifunqal preparatlar"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "46",
+    "num": 46,
+    "q": "Aspergillyoz xəstəliyinin törədicisi hansı qrup mikroorqanizmlərə aiddir?",
+    "options": {
+      "A": "Bakteriyalara",
+      "B": "Bakteriya və ibtidai kompleksinə",
+      "C": "Viruslara",
+      "D": "Mikozlara",
+      "E": "İbtidailərə"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "47",
+    "num": 47,
+    "q": "Aspergilyozun müalicəsində hansı preparat effektlidir?",
+    "options": {
+      "A": "Albendazol",
+      "B": "Trixopol",
+      "C": "Biseptol",
+      "D": "İntrakonazol itrakonazol",
+      "E": "Levofloksasin"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "48",
+    "num": 48,
+    "q": "Obliterəedici bronxiolitlərin diaqnostikasında daha dəqiq məlumat verən müayinə üsulu hansıdır?",
+    "options": {
+      "A": "İcmal Rentgen müayinəsi",
+      "B": "Bəlğəmin sitoloji müayinəsi",
+      "C": "Yüksək görüntülü (imkanlı) kompüter tomoqrafiya",
+      "D": "Bronxoskopiya",
+      "E": "USM"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "49",
+    "num": 49,
+    "q": "Ağciyər arteriyasının tromboemboliyasını yaradan tromb 85% qədər hallarda hansı istiqamətdən gəlir?",
+    "options": {
+      "A": "Daxili yuxu arteriyasından",
+      "B": "Ürəyin sağ hissəsindən",
+      "C": "Xarici yuxu arteriyasından",
+      "D": "Aşağı boş vena sistemindən",
+      "E": "Yuxarı boş vena sistemindən"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "50",
+    "num": 50,
+    "q": "Ağciyər arteriyasının tromboemboliyasının əsas və daha tez-tez rast gəlinən klinik təzahürləri hansılardır?",
+    "options": {
+      "A": "Təngnəfəslik, döş qəfəsində ağrı, taxikardiya, qanhayxırma",
+      "B": "Döş qəfəsində və qarın nahiyəsində ağrı, hərarət",
+      "C": "Quru öskürək, xışıltılı tənəffüs, boğulma tutması",
+      "D": "Yüksək hərarət, irinli bəlğəmlə öskürək, döş qəfəsində ağrı",
+      "E": "Yüksək hərarət, qanhayxırma, taxikardiya"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "51",
+    "num": 51,
+    "q": "Ağciyər arteriyasının tromboemboliyası zamanı baş verən qanhayxırmada müalicəsində hansı preparatın istifadəsi tövsiyyə olunmur?",
+    "options": {
+      "A": "Kleksan",
+      "B": "Heparin",
+      "C": "Fibrinolizin",
+      "D": "Streptokinaza",
+      "E": "Aminokapron turşusu"
+    },
+    "correct": ["E"],
+    "note": "E antifibrinolitikdir. Aktiv ciddi qanaxmada tromboliz də təhlükəli ola bilər.",
+    "special": null
+  },
+  {
+    "id": "52",
+    "num": 52,
+    "q": "Ağ ciyər arteriyasının tromboemboliyası zamanı hansı pnevmoniya yarana bilər?",
+    "options": {
+      "A": "Ocaqlı pnevmoniya",
+      "B": "İnterstisial pnevmoniya",
+      "C": "Krupoz pnevmoniya",
+      "D": "Kazeoz pnevmoniya",
+      "E": "İnfarkt pnevmoniya"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "53",
+    "num": 53,
+    "q": "Bronxial astmalı xəstələrdə adətən hansı əlamət müşahidə olunmur?",
+    "options": {
+      "A": "Döş qəfəsində ağrı hissinin təkrarlanması",
+      "B": "Tənəffüs çətinləşməsinin təkrar epizodları",
+      "C": "Döş qəfəsində sıxılma hissinin təkrarlanması",
+      "D": "Fışıltılı xırıltıların təkrarlanması",
+      "E": "Əsasən gecə vaxtı güclənən öskürək"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "54",
+    "num": 54,
+    "q": "Bronxial astmaya şübhə olduqda hansı ilkin diaqnostik müayinədən istifadə edilməlidir?",
+    "options": {
+      "A": "Qanın ümumi analizi",
+      "B": "Pikfloumetriya",
+      "C": "Spirometriya",
+      "D": "Rentgenoqrafiya",
+      "E": "İmmunoloji müayinə"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "55",
+    "num": 55,
+    "q": "Bronxial astmanın tutması zamanı ilk yardım kimiolaraq hansı qrup dərmanlardan istifadə etmək lazımdır?",
+    "options": {
+      "A": "İnhalyasion kortikosteroidlər",
+      "B": "Sürətli təsirə malik β2 aqonistlər",
+      "C": "Teofillinlər",
+      "D": "Kromonlar",
+      "E": "Uzunmüddətli təsirə malik β2 aqonistlər"
+    },
+    "correct": ["B"],
+    "note": "Bu, tutmanı tez yüngülləşdirən vasitədir. Astmanın uzunmüddətli müalicəsində təkcə qısatəsirli β2-aqonist kifayət etmir. [12]",
+    "special": null
+  },
+  {
+    "id": "56",
+    "num": 56,
+    "q": "Bronxların hiperreaktivliyini və obstruksiyanı təyin edən müayinə hansıdır?",
+    "options": {
+      "A": "Qanın ümumi analizi",
+      "B": "İmmunoloji müayinə",
+      "C": "Rentgenoqrafiya",
+      "D": "Allerqoloji sınaqlar",
+      "E": "Spirometriya"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "57",
+    "num": 57,
+    "q": "Bronxial astmaya nəzarət edən əsas bazis dərmanlar hansılardır?",
+    "options": {
+      "A": "Kromonlar",
+      "B": "Sürətli təsirə malik β2 aqonistlər",
+      "C": "Teofillinlər",
+      "D": "Uzunmüddətli təsirə malik β2 aqonistlər",
+      "E": "İnhalyasion kortikosteroidlər"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "58",
+    "num": 58,
+    "q": "Astmanın Bronxial astmanın müalicəsində dərman vasitələrinin hansı qəbul formasına üstünlük verilir?",
+    "options": {
+      "A": "Həblərə",
+      "B": "Parenteral preparatlar",
+      "C": "Məlhəmlərə",
+      "D": "İnhalyasion preparatlara",
+      "E": "Siroplara"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "59",
+    "num": 59,
+    "q": "Bronxial Astmanın müalicəsində hansı dərman preparatlarının istifadəsi tövsiyyə olunmur?",
+    "options": {
+      "A": "Kromonlar",
+      "B": "Teofillinlər",
+      "C": "Antibiotiklər",
+      "D": "Kortikosteroidlər",
+      "E": "Antileykotriyenlər"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "60",
+    "num": 60,
+    "q": "Bronxial Astmanın ağır kəskinləşməsi zamanı auskultasiyada xırıltı eşidilmədikdə hansı tədbir görülməlidir?",
+    "options": {
+      "A": "β2 aqonistlərin dozası artırılmalıdır",
+      "B": "Xəstə bir neçə saat ərzində nəzarət altında qalmalıdır",
+      "C": "Xəstə təcili hospitalizasiya olunmalıdır",
+      "D": "Dərmanların dozası azaldıla bilər",
+      "E": "Xəstə evə gedə bilər"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "61",
+    "num": 61,
+    "q": "Astma tutmaları hansı təxirəsalınmaz müalicə tələb edir?",
+    "options": {
+      "A": "Mukolitiklərin təyini",
+      "B": "Sedativ prepatların təyini",
+      "C": "Antibiotiklərin ə/d vurulması",
+      "D": "Adekvat dozalarda sürətli təsirə malik inhalyasion β2-aqonistlərin istifadəsi",
+      "E": "Döş qəfəsinə fizioterapiya"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "62",
+    "num": 62,
+    "q": "Ağciyər ödeminə hansı aid deyil?",
+    "options": {
+      "A": "Kardiogen ağciyər ödemi",
+      "B": "Toksiki ağciyər ödemi",
+      "C": "Fibrozlaşan alveolit",
+      "D": "Kəskin respirator distress - sindrom(qeyri - kardiogen)",
+      "E": "Nefrogen ağciyər ödemi"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "63",
+    "num": 63,
+    "q": "Ağciyər ödeminin müalicəsində ən effektiv diuretik hansıdır?",
+    "options": {
+      "A": "Amilorid",
+      "B": "Mannitol",
+      "C": "Furosemid",
+      "D": "Veroşpiron",
+      "E": "Hipotiazid"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "64",
+    "num": 64,
+    "q": "İdiopatik ağciyər fibrozunun müalicəsində istifadə edilən dərmanlar hansılardır?",
+    "options": {
+      "A": "Kortikosteroidlər + sitostatiklər",
+      "B": "Vitaminlər + immunokorrektorlar",
+      "C": "Diuretiklər + antifunqal preparatlar",
+      "D": "Antibiotiklər + immunostimulyatorlar",
+      "E": "Diuretiklər + antibiotiklər"
+    },
+    "correct": ["A"],
+    "note": "A yalnız köhnə testin cavabıdır. Stabil idiopatik ağciyər fibrozunda prednizolon və azatioprin istifadə edilməməlidir. Müasir antifibrotik preparatlardan pirfenidon və nintedanib siyahıda yoxdur. [17]",
+    "special": null
+  },
+  {
+    "id": "65",
+    "num": 65,
+    "q": "Ağciyərlərin interstisial xəstəliklərində nəyin hansı dərmanın istifadəsi daha məqsədəuyğundur?",
+    "options": {
+      "A": "A vitamini",
+      "B": "Kokarboksilaza",
+      "C": "Nikotinamid",
+      "D": "N - asetilsistein",
+      "E": "Askorbin turşusu"
+    },
+    "correct": ["D"],
+    "note": "D köhnə testin ehtimal olunan cavabıdır. Bütün interstisial xəstəliklər üçün vahid dərman yoxdur. [17]",
+    "special": null
+  },
+  {
+    "id": "66",
+    "num": 66,
+    "q": "Bronxial astmanın müalicəsində oksigen nə vaxt təyin edilir?",
+    "options": {
+      "A": "Hər boğulma tutması zamanı",
+      "B": "Oksigen saturasiyası 90% aşağı olduqda",
+      "C": "Xəstəliyin hər kəskinləşməsi zamanı",
+      "D": "Oksigen saturasiyası 90% yuxarı olanda",
+      "E": "Daimi"
+    },
+    "correct": ["B"],
+    "note": "B-dəki göstərici oksigenə ehtiyacı göstərir. GINA 2026 kəskin astmada SpO2 92%-dən aşağı olduqda əlavə oksigeni nəzərdə tutur. 90%-dən aşağı düşməsini gözləmək lazım deyil. [12]",
+    "special": null
+  },
+  {
+    "id": "67",
+    "num": 67,
+    "q": "Əl barmaqlarının “nağara çubuqları”na bənzər deformasiyası hansı xəstəliklər zamanı rast gəlinir?",
+    "options": {
+      "A": "Sadalananların hamısı zamanı",
+      "B": "Qeyri-spesifik interstisial pnevmoniya zamanı",
+      "C": "Bronxoektaziya xəstəliyi zamanı",
+      "D": "İdiopatik ağciyər fibrozu zamanı",
+      "E": "Emfizema zamanı"
+    },
+    "correct": ["B", "C", "D"],
+    "note": "B, C və D mümkündür. Təkcə emfizema bu dəyişikliyi izah etmir, ona görə A uyğun deyil.",
+    "special": null
+  },
+  {
+    "id": "68",
+    "num": 68,
+    "q": "Qeyri - spesifik interstisial pnevmoniyaların əsas rentgenoloji əlaməti hansıdır?",
+    "options": {
+      "A": "Bronxoektazların olması",
+      "B": "Durğunluq iltihab əlamətlərinin olması",
+      "C": "“Buzlu şüşə” simptomu",
+      "D": "Atelektazların olması",
+      "E": "Ağciyər şəklinin güclənməsi"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "69",
+    "num": 69,
+    "q": "Qırmızı qurdeşənəyi zamanı adətən hansı tip ağciyər zədələnməsi müşahidə olunmur?",
+    "options": {
+      "A": "Plevrit",
+      "B": "İdiopatik fibrozlaşan alveolit",
+      "C": "Xroniki interstisial pnevmonit",
+      "D": "Ağciyər arteriyası şaxələrinin tromboemboliyası",
+      "E": "Obliterəedici bronxiolit"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "70",
+    "num": 70,
+    "q": "Sarkoidoz xəstəliyi zamanı hansı orqanlar zədələnə bilər?",
+    "options": {
+      "A": "Dəri",
+      "B": "Qaraciyər",
+      "C": "Bütün orqan və sistemlər",
+      "D": "Ağciyərlər",
+      "E": "Gözlər"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  }
+]

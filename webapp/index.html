@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#2481cc" />
+  <title>Tibbi Quiz — İmtahana Hazırlıq</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="app">
+    <!-- Top Bar -->
+    <header class="topbar">
+      <button id="btn-back" class="icon-btn hidden" aria-label="Geri">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+      <div class="topbar-title-wrap">
+        <h1 id="topbar-title" class="topbar-title">Pulmonologiya</h1>
+        <span id="topbar-sub" class="topbar-sub">423 sual • İmtahana hazırlıq</span>
+      </div>
+      <button id="btn-admin" class="icon-btn hidden" aria-label="Admin panel" title="Admin panel">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="3"></circle>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+        </svg>
+      </button>
+      <button id="btn-bookmark" class="icon-btn hidden" aria-label="Yadda saxla" title="Yadda saxla">
+        <svg id="bookmark-icon" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+        </svg>
+      </button>
+    </header>
+
+    <!-- Main Views -->
+    <main class="main">
+      <!-- CATEGORIES VIEW -->
+      <section id="view-categories" class="view">
+        <div class="overall-banner">
+          <div class="overall-banner-top">
+            <span class="overall-label">Bütün kateqoriyalar üzrə</span>
+            <strong id="cat-overall-acc" class="overall-acc">0%</strong>
+          </div>
+          <div class="overall-banner-sub">
+            <span id="cat-overall-answered">0 cavab</span>
+            <span>•</span>
+            <span id="cat-overall-sessions">0 sessiya</span>
+            <span>•</span>
+            <span id="cat-overall-active">1 aktiv bölmə</span>
+          </div>
+        </div>
+
+        <div class="section-label">Fənlər / Kateqoriyalar</div>
+        <div id="category-list" class="category-list"></div>
+
+        <div class="info-note">
+          Yeni kateqoriya (Kardiologiya, Pediatriya, Nevrologiya və s.) əlavə etmək üçün <code>categories.js</code> faylına yeni bölmə əlavə etmək kifayətdir.
+        </div>
+      </section>
+
+      <!-- HOME VIEW (Active Category) -->
+      <section id="view-home" class="view active">
+        <button id="btn-switch-cat" class="cat-switcher" type="button">
+          <span id="switcher-icon" class="switcher-icon">🫁</span>
+          <div class="switcher-body">
+            <span class="switcher-lbl">Aktiv kateqoriya</span>
+            <strong id="switcher-name" class="switcher-name">Pulmonologiya</strong>
+          </div>
+          <span class="switcher-action">Dəyiş ▾</span>
+        </button>
+
+        <div class="hero-card">
+          <div class="hero-ring-wrap">
+            <svg class="progress-ring" viewBox="0 0 88 88">
+              <circle class="ring-bg" cx="44" cy="44" r="37" />
+              <circle id="hero-ring-fg" class="ring-fg" cx="44" cy="44" r="37" />
+            </svg>
+            <div class="hero-ring-text">
+              <span id="hero-pct" class="hero-pct">0%</span>
+              <span class="hero-pct-lbl">dəqiqlik</span>
+            </div>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat-row">
+              <span class="dot dot-blue"></span>
+              <span>Əhatə olunub</span>
+              <strong id="hero-covered">0 / 0</strong>
+            </div>
+            <div class="hero-stat-row">
+              <span class="dot dot-green"></span>
+              <span>Düzgün cavab</span>
+              <strong id="hero-correct">0</strong>
+            </div>
+            <div class="hero-stat-row">
+              <span class="dot dot-red"></span>
+              <span>Səhv cavab</span>
+              <strong id="hero-wrong">0</strong>
+            </div>
+            <div class="hero-stat-row">
+              <span class="dot dot-amber"></span>
+              <span>Cari seriya</span>
+              <strong id="hero-streak">0</strong>
+            </div>
+          </div>
+        </div>
+
+        <button id="btn-continue" class="primary-cta">
+          <div>
+            <div class="cta-title">Ardıcıl davam et</div>
+            <div id="continue-sub" class="cta-sub">Sual 1-dən başla</div>
+          </div>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+
+        <div class="section-label">Rejimlər</div>
+        <div class="mode-grid">
+          <button class="mode-card" data-mode="random20">
+            <span class="mode-emoji">⚡</span>
+            <span class="mode-name">Sürətli 20</span>
+            <span class="mode-desc">Təsadüfi sorğu</span>
+          </button>
+          <button class="mode-card" data-mode="exam50">
+            <span class="mode-emoji">📝</span>
+            <span class="mode-name">İmtahan 50</span>
+            <span class="mode-desc">Taymer + nəticə</span>
+          </button>
+          <button class="mode-card" data-mode="mistakes">
+            <span class="mode-emoji">🎯</span>
+            <span class="mode-name">Səhvlərim</span>
+            <span id="badge-mistakes" class="mode-desc">0 sual</span>
+          </button>
+          <button class="mode-card" data-mode="bookmarks">
+            <span class="mode-emoji">🔖</span>
+            <span class="mode-name">Seçilmişlər</span>
+            <span id="badge-bookmarks" class="mode-desc">0 sual</span>
+          </button>
+        </div>
+
+        <div id="home-ranges-label" class="section-label">Bölmə üzrə (Poll kimi sadə)</div>
+        <div id="range-list" class="range-list"></div>
+
+        <div class="section-label">Sual axtar</div>
+        <div class="search-wrap">
+          <input id="home-search" type="search" class="search-input" placeholder="Nömrə (məs. 252a) və ya söz yazın..." />
+        </div>
+        <div id="search-results" class="search-results hidden"></div>
+      </section>
+
+      <!-- QUIZ VIEW (Poll-style) -->
+      <section id="view-quiz" class="view">
+        <div class="quiz-progress-row">
+          <span id="quiz-counter" class="quiz-counter">1 / 20</span>
+          <span id="quiz-timer" class="quiz-timer hidden">00:00</span>
+          <div class="quiz-score-pills">
+            <span id="pill-ok" class="pill pill-green">✓ 0</span>
+            <span id="pill-bad" class="pill pill-red">✕ 0</span>
+          </div>
+        </div>
+        <div class="progress-bar">
+          <div id="quiz-progress-fill" class="progress-fill"></div>
+        </div>
+
+        <article class="poll-card">
+          <div class="poll-meta">
+            <span id="q-badge-num" class="q-badge">Sual #1</span>
+            <span id="q-badge-tag" class="q-tag hidden"></span>
+          </div>
+          <p id="q-text" class="poll-question"></p>
+          <div id="q-options" class="poll-options"></div>
+
+          <div id="q-special-wrap" class="special-wrap hidden">
+            <div class="special-hint">Bu sualın cavabı A–E variantlarından kənardır və ya xüsusi qeydlidir.</div>
+            <button id="btn-reveal-special" class="secondary-btn full">Cavabı və izahı göstər</button>
+            <div id="special-answer-box" class="special-answer hidden"></div>
+          </div>
+
+          <div id="q-note-box" class="note-box hidden">
+            <div class="note-title">💡 İzah</div>
+            <div id="q-note-text" class="note-text"></div>
+          </div>
+
+          <div id="q-feedback" class="feedback-line hidden"></div>
+        </article>
+
+        <div class="quiz-actions">
+          <button id="btn-prev" class="secondary-btn">Əvvəlki</button>
+          <button id="btn-next" class="primary-btn">Növbəti</button>
+        </div>
+
+        <div class="quiz-footer-links">
+          <button id="btn-shuffle-toggle" class="link-btn">Variantları qarışdır: Bağlı</button>
+          <button id="btn-finish-session" class="link-btn danger">Bitir və nəticəyə bax</button>
+        </div>
+      </section>
+
+      <!-- SUMMARY VIEW -->
+      <section id="view-summary" class="view">
+        <div class="summary-card">
+          <div id="summary-emoji" class="summary-emoji">🎉</div>
+          <h2 id="summary-title" class="summary-title">Sessiya bitdi!</h2>
+          <p id="summary-sub" class="summary-sub"></p>
+
+          <div class="summary-score">
+            <span id="summary-score-big" class="score-big">0 / 0</span>
+            <span id="summary-pct" class="score-pct">0%</span>
+          </div>
+
+          <div class="summary-mini-grid">
+            <div class="mini-stat">
+              <strong id="sum-ok" class="txt-green">0</strong>
+              <span>Düzgün</span>
+            </div>
+            <div class="mini-stat">
+              <strong id="sum-bad" class="txt-red">0</strong>
+              <span>Səhv</span>
+            </div>
+            <div class="mini-stat">
+              <strong id="sum-time">00:00</strong>
+              <span>Vaxt</span>
+            </div>
+          </div>
+
+          <div class="summary-btns">
+            <button id="btn-retry-wrong" class="primary-btn hidden">Səhvləri təkrar et</button>
+            <button id="btn-summary-home" class="secondary-btn">Ana səhifəyə qayıt</button>
+          </div>
+        </div>
+
+        <div class="section-label">Bu sessiyanın cavabları</div>
+        <div id="summary-list" class="history-list"></div>
+      </section>
+
+      <!-- STATS VIEW -->
+      <section id="view-stats" class="view">
+        <div class="segmented">
+          <button class="scope-btn active" data-sscope="active">Aktiv bölmə</button>
+          <button class="scope-btn" data-sscope="all">Bütün kateqoriyalar</button>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-lbl">Ümumi cavab</span>
+            <strong id="st-total" class="kpi-val">0</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-lbl">Dəqiqlik</span>
+            <strong id="st-acc" class="kpi-val txt-green">0%</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-lbl">Əhatə</span>
+            <strong id="st-cov" class="kpi-val">0 / 0</strong>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-lbl">Ən yaxşı seriya</span>
+            <strong id="st-best" class="kpi-val txt-amber">0</strong>
+          </div>
+        </div>
+
+        <div class="card-block">
+          <div id="st-progress-title" class="card-block-title">Ümumi irəliləyiş</div>
+          <div class="stacked-bar">
+            <div id="bar-ok" class="stack-ok"></div>
+            <div id="bar-bad" class="stack-bad"></div>
+          </div>
+          <div class="legend-row">
+            <span><i class="dot dot-green"></i> Mənimsənilib: <b id="leg-ok">0</b></span>
+            <span><i class="dot dot-red"></i> Səhv olan: <b id="leg-bad">0</b></span>
+            <span><i class="dot dot-gray"></i> Baxılmayıb: <b id="leg-unseen">0</b></span>
+          </div>
+        </div>
+
+        <div class="card-block">
+          <div id="st-breakdown-title" class="card-block-title">Bölmələr üzrə dəqiqlik</div>
+          <div id="section-bars" class="section-bars"></div>
+        </div>
+
+        <div class="card-block">
+          <div class="card-block-title">Ən çox səhv edilən suallar</div>
+          <div id="weak-list" class="history-list compact"></div>
+        </div>
+
+        <div class="card-block">
+          <div class="card-block-title">Məlumatların idarəsi (lokal yaddaş)</div>
+          <div class="data-btns">
+            <button id="btn-export" class="secondary-btn">Nüsxə çıxar (JSON)</button>
+            <button id="btn-import" class="secondary-btn">Nüsxə yüklə</button>
+            <input id="import-file" type="file" accept=".json,application/json" class="hidden" />
+          </div>
+          <button id="btn-reset" class="link-btn danger reset-btn">Bütün statistika və tarixçəni sıfırla</button>
+        </div>
+      </section>
+
+      <!-- ADMIN VIEW -->
+      <section id="view-admin" class="view">
+        <div class="info-note admin-banner">
+          <strong>Admin rejimi</strong> — Dəyişikliklər dərhal bu cihazda saxlanılır. Bütün Telegram istifadəçiləri üçün <b>Yayımla</b> bölməsindən hazır faylları endirib GitHub repo-ya yükləyin.
+        </div>
+
+        <div class="segmented admin-tabs">
+          <button class="adm-tab active" data-atab="cats">Kateqoriyalar</button>
+          <button class="adm-tab" data-atab="qs">Suallar</button>
+          <button class="adm-tab" data-atab="pub">Yayımla</button>
+        </div>
+
+        <!-- Admin: Categories -->
+        <div id="atab-cats" class="atab-panel active">
+          <button id="btn-adm-new-cat" class="primary-btn full" style="margin-bottom:12px">+ Yeni kateqoriya yarat</button>
+          <div id="adm-cat-list" class="history-list"></div>
+        </div>
+
+        <!-- Admin: Questions -->
+        <div id="atab-qs" class="atab-panel">
+          <div class="form-row">
+            <label class="form-lbl" for="adm-q-cat">Kateqoriya seçin</label>
+            <select id="adm-q-cat" class="form-input"></select>
+          </div>
+          <div class="adm-q-toolbar">
+            <input id="adm-q-search" type="search" class="search-input" placeholder="Sual # və ya söz axtar..." />
+            <button id="btn-adm-new-q" class="primary-btn adm-add-btn">+ Yeni</button>
+          </div>
+          <div id="adm-q-count" class="adm-meta-line">0 sual</div>
+          <div id="adm-q-list" class="history-list"></div>
+        </div>
+
+        <!-- Admin: Publish / Export -->
+        <div id="atab-pub" class="atab-panel">
+          <div class="card-block">
+            <div class="card-block-title">1. Kateqoriya siyahısını endir</div>
+            <p class="adm-desc">GitHub repo-nun kökünə (<code>categories.js</code>) yükləyin.</p>
+            <button id="btn-adm-dl-cats" class="primary-btn full">categories.js endir</button>
+          </div>
+
+          <div class="card-block">
+            <div class="card-block-title">2. Sual faylını endir</div>
+            <div class="form-row">
+              <label class="form-lbl" for="adm-pub-cat">Hansı kateqoriya?</label>
+              <select id="adm-pub-cat" class="form-input"></select>
+            </div>
+            <p id="adm-pub-path" class="adm-desc"></p>
+            <div class="data-btns">
+              <button id="btn-adm-dl-qjs" class="primary-btn">JS faylı endir</button>
+              <button id="btn-adm-dl-qjson" class="secondary-btn">JSON endir</button>
+            </div>
+          </div>
+
+          <div class="card-block">
+            <div class="card-block-title">3. Toplu sual idxalı (JSON)</div>
+            <p class="adm-desc">Seçilmiş kateqoriyaya JSON massivini (<code>[{"id","q","options","correct"}]</code>) yükləyin.</p>
+            <button id="btn-adm-import-q" class="secondary-btn full">JSON faylı seç və idxal et</button>
+            <input id="adm-import-q-file" type="file" accept=".json,application/json" class="hidden" />
+          </div>
+
+          <div class="card-block">
+            <div class="card-block-title">Lokal admin dəyişiklikləri</div>
+            <p class="adm-desc">Bu cihazdakı bütün admin dəyişikliklərini silib əsas fayllara qayıdın (statistika qalır).</p>
+            <button id="btn-adm-reset-overrides" class="link-btn danger reset-btn">Admin dəyişikliklərini sıfırla</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- HISTORY VIEW -->
+      <section id="view-history" class="view">
+        <div class="filter-chips history-scope-chips">
+          <button class="chip scope-chip active" data-hscope="all">Bütün kateqoriyalar</button>
+          <button id="hscope-active-chip" class="chip scope-chip" data-hscope="active">Aktiv bölmə</button>
+        </div>
+
+        <div class="segmented">
+          <button class="seg-btn active" data-htab="sessions">Sessiyalar</button>
+          <button class="seg-btn" data-htab="answers">Bütün cavablar</button>
+        </div>
+
+        <div id="htab-sessions" class="htab-panel active">
+          <div id="sessions-list" class="history-list"></div>
+        </div>
+
+        <div id="htab-answers" class="htab-panel">
+          <div class="filter-chips">
+            <button class="chip active" data-af="all">Hamısı</button>
+            <button class="chip" data-af="wrong">Səhvlər</button>
+            <button class="chip" data-af="correct">Düzgün</button>
+          </div>
+          <div id="answers-list" class="history-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Tab Navigation -->
+    <nav id="tabbar" class="tabbar">
+      <button class="tab-btn" data-tab="categories">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+          <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+          <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+          <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+        </svg>
+        <span>Kateqoriya</span>
+      </button>
+      <button class="tab-btn active" data-tab="home">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path>
+        </svg>
+        <span>Quiz</span>
+      </button>
+      <button class="tab-btn" data-tab="stats">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="20" x2="18" y2="10"></line>
+          <line x1="12" y1="20" x2="12" y2="4"></line>
+          <line x1="6" y1="20" x2="6" y2="14"></line>
+        </svg>
+        <span>Statistika</span>
+      </button>
+      <button class="tab-btn" data-tab="history">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9"></circle>
+          <polyline points="12 7 12 12 15.5 14"></polyline>
+        </svg>
+        <span>Tarixçə</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Session Detail Modal -->
+  <div id="session-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <div>
+          <h3 id="modal-title" class="modal-title">Sessiya</h3>
+          <span id="modal-sub" class="modal-sub"></span>
+        </div>
+        <button id="btn-close-modal" class="icon-btn" aria-label="Bağla">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Admin Editor Modal -->
+  <div id="admin-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <div>
+          <h3 id="adm-modal-title" class="modal-title">Redaktə et</h3>
+          <span id="adm-modal-sub" class="modal-sub"></span>
+        </div>
+        <button id="btn-close-adm-modal" class="icon-btn" aria-label="Bağla">✕</button>
+      </div>
+      <div id="adm-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="categories.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

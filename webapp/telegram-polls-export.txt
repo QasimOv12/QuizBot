@@ -1,0 +1,3286 @@
+Telegram native Quiz Poll limitlerine (sual <=300, variant <=100, izah <=200, 1 cavab) uyan 400 / 423 sual.
+Kecilen 23 sual: 32, 42, 67, 92, 122, 140, 176, 185, 201, 210, 214, 218, 260, 265, 282, 309, 311, 322, 328, 331, 347, 360, 384
+
+=== Sual #1 ===
+Ağciyərlərin diffuz xəstəlikləri zamanı hansı rentgenoloji müayinə üsulu daha informativdir?
+A) Rəqəmsal rentgenoqrafiya
+B) İcmal Rentgenoqrafiya (ön və yan proyeksiyada)
+C) Yüksək keyfiyyətli kompüter tomoqrafiyası (KT) [DUZGUN]
+D) Radioizotop müayinəsi
+E) Maqnit - rezonans tomoqrafiya
+
+=== Sual #2 ===
+Daha çox iri bronxların selikli qişasının zədələnməsi (traxeobronxit) ilə keçən kəskin bronxitin I mərhələsində (bəlğəm əmələ gələnə qədər) hansı qrup dərman preparatlarının təyin edilməsi məsləhət görülmür?
+A) İltihab əleyhinə preparatların
+B) Hərarətsalıcı preparatların
+C) Öskürək əleyhinə preparatların
+D) Ağrıkəsicilərin
+E) Mukolitiklərin, surfaktant sistemin stimulyatorlarının [DUZGUN]
+
+=== Sual #3 ===
+Daha çox iri bronxların selikli qişasının zədələnməsi (traxeobronxit) ilə keçən kəskin bronxitin II mərhələsində (bəlğəm ifrazı başlandıqdan sonra) hansı qrup dərman preparatları təyin olunmur?
+A) İltihab əleyhinə preparatların
+B) Antibakterial preparatların və antiseptiklərin
+C) Hayxırmanı stimullaşdıran vasitələrin
+D) Bəlğəmi durulaşdıran preparatların (mukolitiklər)
+E) Öskürək əleyhinə preparatların [DUZGUN]
+Izah: E məhsuldar öskürəyi boğa bilər. Ağırlaşmamış kəskin bronxitdə B də rutin təyin edilmir. [22]
+
+=== Sual #4 ===
+Kəskin bronxit zamanı hansı halın simptomun mövcudluğu dərhal antibakterial terapiyanın keçirilməsinə başlanmasına göstəriş deyil?
+A) İrinli bəlğəmin əmələ gəlməsi
+B) Hərarətin yüksəlməsi [DUZGUN]
+C) Təngnəfəsliyin əmələ gəlməsi
+D) Ağır intoksikasiya
+E) Xəstəliyin ağır kliniki gedişatı
+Izah: Təkcə qızdırma antibiotikə başlamaq üçün əsas deyil. İrinli bəlğəm də təkbaşına bakterial infeksiyanı sübut etmir. Buna görə A da müdafiə oluna bilər. [22]
+
+=== Sual #5 ===
+Xırda bronxların selikli qişasının zədələnməsi ilə müşayiət olunan xroniki bronxitin aparıcı simptomu hansıdır?
+A) Bəlğəmli öskürək
+B) Leykositoz və EÇS - nin artması
+C) Dodağın selikli qişasının sianozu
+D) Güclü üzücü quru öskürək
+E) Təngnəfəslik [DUZGUN]
+
+=== Sual #6 ===
+Bronxial astma aşağıdakılardan hansı ilə hansı müayinə ilə müəyyən edilir?
+A) Bronxoskopiya
+B) Spiroqrafiya, pnevmotaxoqrafiya [DUZGUN]
+C) Qanın tərkibindəki qazların tədqiqi
+D) Ağciyərlərin rentgenoqrafiyası
+E) Angiopulmonoqrafiya
+
+=== Sual #7 ===
+Bronx ağacının reseptorlarına təsir edən və ən az əlavə təsir verən bronxospazmı aradan götürən xolinolitik hansıdır?
+A) Metasin
+B) İpratropium bromid [DUZGUN]
+C) Atropin
+D) Propantelin bromid
+E) Aprofen
+
+=== Sual #8 ===
+Uzun təsir müddətli uzun müddətli təsirə malik metilksantin qrupuna aid olan bronx genişləndirici preparat hansıdır?
+A) Eufillin
+B) Teopek [DUZGUN]
+C) Teofillin
+D) Ventolin
+E) Teofedrin
+
+=== Sual #9 ===
+Bronxial astmanın müalicəsində istifadə olunan əsas dərman preparatlarına hansı aid deyil?
+A) Membranstabilləşdirici preparatlar
+B) β2 - adrenoreseptorların aqonistləri
+C) Metilksantinlər
+D) Qlükokortikoid hormonlarının inhalyasiyası
+E) β2 - adrenoreseptorların blokatorları [DUZGUN]
+
+=== Sual #10 ===
+Salbutamol (ventolin) bronxları hansı yolla genişləndirir?
+A) Bilavasitə bronxların saya əzələsinə təsir edir
+B) Bronxların β2-adrenoreseptorları selektiv oyandırır [DUZGUN]
+C) Histamin ifrazını blokada edir
+D) Azan sinirin tonusunu azaldır
+E) Bronxial ağacın α-reseptorlarını blokada edir
+
+=== Sual #11 ===
+Astmatik statusun I mərhələdən II mərhələyə keçməsini göstərən əsas klinik əlamət hansıdır?
+A) Arterial təzyiqin yüksəlməsi
+B) Təngnəfəsliyin artması
+C) Sianozun artması
+D) Taxikardiya
+E) Statusun əvvəlində eşidilən quru xırıltıların yox olması [DUZGUN]
+
+=== Sual #12 ===
+Xəstəxanadan kənar pnevmoniyanın törədiciləri törədicisi adətən hansıdır?
+A) Klebsiella
+B) Bağırsaq çöpü
+C) Streptokok
+D) Pnevmokok [DUZGUN]
+E) Stafilokok
+
+=== Sual #13 ===
+Qazanılmış immun defisiti sindromu olan xəstələrdə pnevmoniya törədicisi hansı ola bilər?
+A) Pnevmosista pnevmosist [DUZGUN]
+B) Pnevmokok
+C) Klebsiella
+D) Bağırsaq çöpü
+E) Mikoplazma
+Izah: QİÇS zamanı klassik fürsətçi törədici Pneumocystis jirovecii-dir. Başqa törədicilər də mümkündür. [28]
+
+=== Sual #14 ===
+Mikoplazmalı Törədicisi mikoplazma olan pnevmoniya zamanı nə hansı antibiotik təyin etmək lazımdır?
+A) Streptomisin
+B) Levomisetin
+C) Penisillin
+D) Eritromisin [DUZGUN]
+E) Seporin
+
+=== Sual #15 ===
+Pnevmoniyanın antibiotiklərlə müalicəsi nə vaxt dayandırılır?
+A) Bədən hərarətinin normallaşmasından 2 gün sonra [DUZGUN]
+B) Xəstəliyin kliniki və rentgenoloji əlamətlərinin itməsindən sonra
+C) EÇS - nin normallaşmasından sonra
+D) Ağciyərlərdə xırıltılar yox olandan sonra
+E) Müalicəyə başlayandan 1 həftə sonra
+Izah: A köhnə testdəki ən yaxın cavabdır. Qızdırmanın 48–72 saat olmaması yalnız bir meyardır. Xəstənin klinik stabilliyi və müalicə müddəti də nəzərə alınır. [21, 9]
+
+=== Sual #16 ===
+Aşağıdakılardan hansı ağciyər xərçənginə şərait yaradır?xərçənginin risk faktorudur?
+A) Xroniki soyuqdəymə
+B) Narkomaniya və toksikomaniya
+C) Tütün çəkmə [DUZGUN]
+D) Psixo - emosional gərginlik
+E) Alkoqolizm və məişət sərxoşluğu
+
+=== Sual #17 ===
+Ağciyər xərçəngi çox vaxt hansı xəstəlikdən əziyyət çəkən xəstələrdə müşahidə olunur?
+A) Şəkərli diabet
+B) Xroniki alkoqolizm
+C) Bronxial astma
+D) Ağciyərlərin xroniki qeyri-spesifik xəstəliyi obstruktiv xəstəliyi [DUZGUN]
+E) Mədə və 12-barmaq bağırsağın xora xəstəliyi
+
+=== Sual #18 ===
+40 yaşından yuxarı kişilərdə ağciyərlərdə simptomsuz kölgəliklərin əmələ gəlməsi zamanı həkim ilk növbədə hansı xəstəliyi istisna etməlidir?
+A) Ağciyərin periferik xərçəngini [DUZGUN]
+B) Ağciyər tuberkulomasını
+C) Plevriti
+D) Pnevmosirrozu
+E) Ocaqlı pnevmoniyanı
+
+=== Sual #19 ===
+Vezikulyar tənəffüs nə vaxt eşidilir?
+A) Nəfəsalmada
+B) Bütün nəfəsalmada və nəfəsvermədə
+C) Nəfəsalmada və nəfəsvermənin ikinci üçdə ikisində
+D) Nəfəsvermədə
+E) Nəfəsalmada və nəfəsvermənin birinci üçdə birində [DUZGUN]
+
+=== Sual #20 ===
+Bronxial tənəffüs nə vaxt eşidilir?
+A) Nəfəsalmada və nəfəsvermənin birinci üçdə birində
+B) Bütün nəfəsalmada və nəfəsvermədə [DUZGUN]
+C) Nəfəsalmada
+D) Nəfəsalmada və nəfəsvermənin birinci üçdə ikisində
+E) Nəfəsvermədə
+
+=== Sual #21 ===
+Amforik tənəffüs nə zaman hansı xəstəlikdə müşahidə olunur?
+A) Ocaqlı pnevmoniyada
+B) Ağciyər absesində [DUZGUN]
+C) Ağciyərin emfizemasında
+D) Bronxitdə
+E) Bronxial astmada
+
+=== Sual #22 ===
+“Auqmentin” preparatının tərkibi nədir?
+A) Ampisillin + Oksasillin
+B) Amoksisillin + Klavulan turşusu [DUZGUN]
+C) Ampisillin + Na sulbaktam
+D) Ampisillin + Klavulan turşusu
+E) Oleandomisin + Tetrasiklin
+
+=== Sual #23 ===
+İrinli xoşa gəlməz üfunətli iyi olan bəlğəm hansı xəstəlik üçün xarakterikdir?
+A) Bronxit
+B) Ağciyər xərçəngi
+C) Ağciyərin qanqrenası [DUZGUN]
+D) Bronxial astma
+E) Krupoz pnevmoniya
+
+=== Sual #24 ===
+Bəlğəmdə elastiki liflər hansı xəstəliklər zamanı aşkar edilir?
+A) Krupoz pnevmoniya
+B) Ağciyər absesi [DUZGUN]
+C) Xroniki bronxit
+D) Bronxial astma
+E) Ağciyər ürəyi
+
+=== Sual #25 ===
+Ağır gedişli ağciyərlərin xroniki obstruktiv xəstəliyi zamanı aşağıdakılardan hansı müşahidə edilmir?
+A) Çəkinin azalması, anoreksiya
+B) Fiziki gərginlik zamanı hiperkapniya
+C) Öskürək bayılmaları (sinkope) və öskürək nəticəsində qabırğaların sınığı
+D) İnspirator təngnəfəslik [DUZGUN]
+E) Ağciyər hipertenziyası
+
+=== Sual #26 ===
+Ev şəraitində eksudativ plevrit diaqnozu müəyyən olunmuş, lakin etiologiyası tam aydınlaşdırılmamış, xəstənin ümumi vəziyyəti nisbi kafidir. Sizin taktikanız nədən ibarətdir?
+A) Ev şəraitində geniş spektrli antibiotiklər və kortikosteroid hormonlarla müalicə aparmaq
+B) Pasiyenti növbə ardıcıllığı ilə terapiya şöbəsinə hospitalizasiya etmək
+C) Plevra boşluğuna plevral punksiya ilə antibiotiklərin yeridilməsi ilə ambulator müalicə etmək
+D) Ev şəraitində geniş spektrli antibiotiklərlə müalicənin aparılması və xəstələri nəzarətdə saxlamaq
+E) Pasiyenti təcili olaraq pulmonologiya şöbəsinə hospitalizasiya etmək [DUZGUN]
+Izah: E köhnə testin məntiqinə uyğundur. Səbəbi bilinməyən ekssudat araşdırılmalıdır. Stabil xəstənin təcili hospitalizasiyası yalnız bu məlumatla müəyyən edilmir.
+
+=== Sual #27 ===
+Aşağıdakılardan hansı ağciyərlərin xroniki obstruktiv xəstəliyinin müalicəsinin məqsədlərinə aid deyil?
+A) Ölüm hallarının azaldılması
+B) Simptomların yüngülləşdirilməsi
+C) Xəstəliyin tam müalicəsi [DUZGUN]
+D) Xəstəliyin inkişaf etməsinin qarşısının alınması
+E) Fiziki gərginliyə tolerantlığın artması
+
+=== Sual #28 ===
+Ağciyərlərin xroniki obstruktiv xəstəliyinin müalicəsində istifadə olunan qısamüddətli β2-aqonistlərə hansı aid deyil?
+A) Formoterol [DUZGUN]
+B) Terbutalin
+C) Levabuterol
+D) Fenoterol
+E) Salbutamol
+
+=== Sual #29 ===
+Xəstəxanadan kənar pnevmoniya xəstəliyinin diaqnozu qoyulması üçün simptomların başlanmasından neçə gün əvvəl pasiyentin xəstəxanada olmaması şərtdir?
+A) 7 gün
+B) 10 gün
+C) 5 gün
+D) 14 gün [DUZGUN]
+E) 2 gün
+Izah: Bu müddət Azərbaycan üzrə 2009-cu il protokolundakı tərifə aiddir. [21]
+
+=== Sual #30 ===
+Xəstəxanadan kənar pnevmoniyanın müalicəsi zamanı antibakterial müalicənin müddəti minimum neçə gün tövsiyyə edilir?
+A) 2 gün
+B) 7 gün
+C) 15 gün
+D) 10 gün
+E) 5 gün [DUZGUN]
+Izah: E yerli protokola uyğundur. ATS-in yeni tövsiyəsində klinik stabilliyə çatmış, ağır olmayan bəzi hallarda daha qısa kurs mümkündür. [21, 9]
+
+=== Sual #31 ===
+Aşağıdakı klinik formalardan hansı birincili vərəmə aiddir?
+A) Fibroz kavernoz ağciyər vərəmi
+B) Tuberkuloma
+C) İnfiltrativ vərəm
+D) İlkin vərəm kompleksi [DUZGUN]
+E) Uşaq və yeniyetmələrdə vərəm intoksikasiyası Ocaqlı vərəm
+Izah: E-də iki fərqli forma birləşdirilib. İlkin vərəm kompleksi birmənalı olaraq birincili vərəmə aiddir.
+
+=== Sual #33 ===
+Kəskin respirator infeksiyaların müalicəsində antibiotiklər nə zaman təyin olunur?
+A) Xəstəlik başlanan kimi
+B) Xəstəliyin 2 - ci günü
+C) Hərarət 38 °C yuxarı olduqda
+D) Burundan irinli ifrazat olarkən
+E) Bakterial fəsadlaşma olduqda [DUZGUN]
+
+=== Sual #34 ===
+Aşağıdakı hansı dərman bilavasitə virus əleyhinə təsir göstərmir?
+A) Zanamivir
+B) Oseltamivir
+C) Siprofloksasin [DUZGUN]
+D) Rimantadin
+E) Amantadin
+
+=== Sual #35 ===
+Nazokomial pnevmoniya nə deməkdir?
+A) Aspirasion pnevmoniya
+B) İmmun sistemi zədələnmiş pasiyentlərdə pnevmoniya
+C) Xəstəxana daxili pnevmoniya [DUZGUN]
+D) Xəstəxanadan kənar pnevmoniya
+E) Durğunluq pnevmoniyası
+
+=== Sual #36 ===
+Pnevmoniya üçün əsas diaqnostik müayinələr hansılardır?
+A) Fizikal müayinə, pulsoksimetriya, rentgen
+B) Rentgen, qanın ümumi və biokimyəvi analizi
+C) Anamnez, fizikal müayinə, bəlğəmin bakterioloji müayinəsi
+D) Anamnez, fizikal müayinə, rentgen [DUZGUN]
+E) Anamnez, fizikal müayinə, qanın ümumi analizi
+
+=== Sual #37 ===
+Hansı simptom (lar) pnevmoniya üçün xarakter deyil?
+A) Oynaqlarda ağrı, hərəkətin məhdudlaşması [DUZGUN]
+B) Yeni öskürəyin əmələ gəlməsi
+C) Yorğunluq, baş ağrısı, ürəkbulanma, qarın ağrısı, mialgiya
+D) Hərarət +/- titrətmə
+E) Döş qəfəsində plevral ağrıların olması
+
+=== Sual #38 ===
+Vərəmlə pnevmoniyanın differensiasiyasında hansı müayinə daha vacibdir?
+A) Bəlğəmin bakterioloji müayinəsi [DUZGUN]
+B) Mantu testi
+C) EKQ
+D) Rentgen
+E) Qanın ümumi analizi
+
+=== Sual #39 ===
+Hansı müalicə prinsipi pnevmoniyada tövsiyyə olunmur?
+A) Öskürək supressorlarından istifadə [DUZGUN]
+B) Adekvat hidratasiya
+C) Ağrını və yüksək hərarəti azaltmaq üçün adekvat analgeziya
+D) Həcmi çox olan plevral ekssudatın xaric olunması
+E) Hipoksemiya hallarında oksigenlə müalicə
+
+=== Sual #40 ===
+Pnevmoniyanın müalicəsində antibiotiklərin ilkin təyini adətən necə olur?
+A) Törədicinin verifikasiyasından sonra olur
+B) Xəstəlik başlanandan 3 sutka sonra təyin edilir
+C) Xəstənin yaşından asılıdır
+D) Empirik olur [DUZGUN]
+E) Xəstənin vəziyyətindən asılıdır
+
+=== Sual #41 ===
+Əvvəl sağlam olmuş və Streptococcus pneumoniae qarşı rezistentlik riski olmayan pasiyentlərə hansı qrup antibiotiklərin təyini tövsiyə olunur?
+A) β - laktamlar + ftorxinolonlar
+B) β - laktamlar + makrolidlər
+C) Makrolidlər (azitromisin, klaritromisin və s.) və ya β - laktamlar (amoksisillin, sefotaksim və s.) [DUZGUN]
+D) Ftorxinolonlar
+E) β - laktamlar + aminoqlikozidlər
+Izah: Köhnə protokolun seçimidir. Makrolidlə təkbaşına müalicə yerli antibiotik rezistentliyindən asılıdır. [21]
+
+=== Sual #43 ===
+Xəstəxanadan kənar yoluxmuş metisillin-rezistentli Staphylococcus aureus infeksiyası zamanı hansı qrup antibiotiklər daha effektivdir?
+A) Makrolidlər və sefalosporinlər
+B) Aminoqlikozidlər
+C) Ftorxinolonlar
+D) Qorunmuş penisillinlər
+E) Vankomisin və lizenolid [DUZGUN]
+
+=== Sual #44 ===
+Pseudomonas (göy irin verici çöplər) infeksiyası zamanı antibiotiklərin hansı kombinasiyasının istifadəsi tövsiyyə edilmir?
+A) Seftazidim + aminoqlikozidlər
+B) İpinem + aminoqlikozidlər + antipnevmokok ftorxinolonlar
+C) Ampisillin sulbaktam + tetrasiklinlər [DUZGUN]
+D) Seftazidim + siprofloksasin
+E) Sefepim + levofloksasin
+
+=== Sual #45 ===
+Pnevmosist pnevmoniyası zamanı hansı preparatların istifadəsi tövsiyyə olunur?
+A) Virus əleyhinə preparatlar
+B) Biseptol [DUZGUN]
+C) Sitostatiklər
+D) Antibiotiklər
+E) Antifunqal preparatlar
+
+=== Sual #46 ===
+Aspergillyoz xəstəliyinin törədicisi hansı qrup mikroorqanizmlərə aiddir?
+A) Bakteriyalara
+B) Bakteriya və ibtidai kompleksinə
+C) Viruslara
+D) Mikozlara [DUZGUN]
+E) İbtidailərə
+
+=== Sual #47 ===
+Aspergilyozun müalicəsində hansı preparat effektlidir?
+A) Albendazol
+B) Trixopol
+C) Biseptol
+D) İntrakonazol itrakonazol [DUZGUN]
+E) Levofloksasin
+
+=== Sual #48 ===
+Obliterəedici bronxiolitlərin diaqnostikasında daha dəqiq məlumat verən müayinə üsulu hansıdır?
+A) İcmal Rentgen müayinəsi
+B) Bəlğəmin sitoloji müayinəsi
+C) Yüksək görüntülü (imkanlı) kompüter tomoqrafiya [DUZGUN]
+D) Bronxoskopiya
+E) USM
+
+=== Sual #49 ===
+Ağciyər arteriyasının tromboemboliyasını yaradan tromb 85% qədər hallarda hansı istiqamətdən gəlir?
+A) Daxili yuxu arteriyasından
+B) Ürəyin sağ hissəsindən
+C) Xarici yuxu arteriyasından
+D) Aşağı boş vena sistemindən [DUZGUN]
+E) Yuxarı boş vena sistemindən
+
+=== Sual #50 ===
+Ağciyər arteriyasının tromboemboliyasının əsas və daha tez-tez rast gəlinən klinik təzahürləri hansılardır?
+A) Təngnəfəslik, döş qəfəsində ağrı, taxikardiya, qanhayxırma [DUZGUN]
+B) Döş qəfəsində və qarın nahiyəsində ağrı, hərarət
+C) Quru öskürək, xışıltılı tənəffüs, boğulma tutması
+D) Yüksək hərarət, irinli bəlğəmlə öskürək, döş qəfəsində ağrı
+E) Yüksək hərarət, qanhayxırma, taxikardiya
+
+=== Sual #51 ===
+Ağciyər arteriyasının tromboemboliyası zamanı baş verən qanhayxırmada müalicəsində hansı preparatın istifadəsi tövsiyyə olunmur?
+A) Kleksan
+B) Heparin
+C) Fibrinolizin
+D) Streptokinaza
+E) Aminokapron turşusu [DUZGUN]
+Izah: E antifibrinolitikdir. Aktiv ciddi qanaxmada tromboliz də təhlükəli ola bilər.
+
+=== Sual #52 ===
+Ağ ciyər arteriyasının tromboemboliyası zamanı hansı pnevmoniya yarana bilər?
+A) Ocaqlı pnevmoniya
+B) İnterstisial pnevmoniya
+C) Krupoz pnevmoniya
+D) Kazeoz pnevmoniya
+E) İnfarkt pnevmoniya [DUZGUN]
+
+=== Sual #53 ===
+Bronxial astmalı xəstələrdə adətən hansı əlamət müşahidə olunmur?
+A) Döş qəfəsində ağrı hissinin təkrarlanması [DUZGUN]
+B) Tənəffüs çətinləşməsinin təkrar epizodları
+C) Döş qəfəsində sıxılma hissinin təkrarlanması
+D) Fışıltılı xırıltıların təkrarlanması
+E) Əsasən gecə vaxtı güclənən öskürək
+
+=== Sual #54 ===
+Bronxial astmaya şübhə olduqda hansı ilkin diaqnostik müayinədən istifadə edilməlidir?
+A) Qanın ümumi analizi
+B) Pikfloumetriya
+C) Spirometriya [DUZGUN]
+D) Rentgenoqrafiya
+E) İmmunoloji müayinə
+
+=== Sual #55 ===
+Bronxial astmanın tutması zamanı ilk yardım kimiolaraq hansı qrup dərmanlardan istifadə etmək lazımdır?
+A) İnhalyasion kortikosteroidlər
+B) Sürətli təsirə malik β2 aqonistlər [DUZGUN]
+C) Teofillinlər
+D) Kromonlar
+E) Uzunmüddətli təsirə malik β2 aqonistlər
+Izah: Bu, tutmanı tez yüngülləşdirən vasitədir. Astmanın uzunmüddətli müalicəsində təkcə qısatəsirli β2-aqonist kifayət etmir. [12]
+
+=== Sual #56 ===
+Bronxların hiperreaktivliyini və obstruksiyanı təyin edən müayinə hansıdır?
+A) Qanın ümumi analizi
+B) İmmunoloji müayinə
+C) Rentgenoqrafiya
+D) Allerqoloji sınaqlar
+E) Spirometriya [DUZGUN]
+
+=== Sual #57 ===
+Bronxial astmaya nəzarət edən əsas bazis dərmanlar hansılardır?
+A) Kromonlar
+B) Sürətli təsirə malik β2 aqonistlər
+C) Teofillinlər
+D) Uzunmüddətli təsirə malik β2 aqonistlər
+E) İnhalyasion kortikosteroidlər [DUZGUN]
+
+=== Sual #58 ===
+Astmanın Bronxial astmanın müalicəsində dərman vasitələrinin hansı qəbul formasına üstünlük verilir?
+A) Həblərə
+B) Parenteral preparatlar
+C) Məlhəmlərə
+D) İnhalyasion preparatlara [DUZGUN]
+E) Siroplara
+
+=== Sual #59 ===
+Bronxial Astmanın müalicəsində hansı dərman preparatlarının istifadəsi tövsiyyə olunmur?
+A) Kromonlar
+B) Teofillinlər
+C) Antibiotiklər [DUZGUN]
+D) Kortikosteroidlər
+E) Antileykotriyenlər
+
+=== Sual #60 ===
+Bronxial Astmanın ağır kəskinləşməsi zamanı auskultasiyada xırıltı eşidilmədikdə hansı tədbir görülməlidir?
+A) β2 aqonistlərin dozası artırılmalıdır
+B) Xəstə bir neçə saat ərzində nəzarət altında qalmalıdır
+C) Xəstə təcili hospitalizasiya olunmalıdır [DUZGUN]
+D) Dərmanların dozası azaldıla bilər
+E) Xəstə evə gedə bilər
+
+=== Sual #61 ===
+Astma tutmaları hansı təxirəsalınmaz müalicə tələb edir?
+A) Mukolitiklərin təyini
+B) Sedativ prepatların təyini
+C) Antibiotiklərin ə/d vurulması
+D) Adekvat dozalarda sürətli təsirə malik inhalyasion β2-aqonistlərin istifadəsi [DUZGUN]
+E) Döş qəfəsinə fizioterapiya
+
+=== Sual #62 ===
+Ağciyər ödeminə hansı aid deyil?
+A) Kardiogen ağciyər ödemi
+B) Toksiki ağciyər ödemi
+C) Fibrozlaşan alveolit [DUZGUN]
+D) Kəskin respirator distress - sindrom(qeyri - kardiogen)
+E) Nefrogen ağciyər ödemi
+
+=== Sual #63 ===
+Ağciyər ödeminin müalicəsində ən effektiv diuretik hansıdır?
+A) Amilorid
+B) Mannitol
+C) Furosemid [DUZGUN]
+D) Veroşpiron
+E) Hipotiazid
+
+=== Sual #64 ===
+İdiopatik ağciyər fibrozunun müalicəsində istifadə edilən dərmanlar hansılardır?
+A) Kortikosteroidlər + sitostatiklər [DUZGUN]
+B) Vitaminlər + immunokorrektorlar
+C) Diuretiklər + antifunqal preparatlar
+D) Antibiotiklər + immunostimulyatorlar
+E) Diuretiklər + antibiotiklər
+Izah: A yalnız köhnə testin cavabıdır. Stabil idiopatik ağciyər fibrozunda prednizolon və azatioprin istifadə edilməməlidir. Müasir antifibrotik preparatlardan pirfenidon və nintedanib siyahıda yoxdur. [17]
+
+=== Sual #65 ===
+Ağciyərlərin interstisial xəstəliklərində nəyin hansı dərmanın istifadəsi daha məqsədəuyğundur?
+A) A vitamini
+B) Kokarboksilaza
+C) Nikotinamid
+D) N - asetilsistein [DUZGUN]
+E) Askorbin turşusu
+Izah: D köhnə testin ehtimal olunan cavabıdır. Bütün interstisial xəstəliklər üçün vahid dərman yoxdur. [17]
+
+=== Sual #66 ===
+Bronxial astmanın müalicəsində oksigen nə vaxt təyin edilir?
+A) Hər boğulma tutması zamanı
+B) Oksigen saturasiyası 90% aşağı olduqda [DUZGUN]
+C) Xəstəliyin hər kəskinləşməsi zamanı
+D) Oksigen saturasiyası 90% yuxarı olanda
+E) Daimi
+Izah: B-dəki göstərici oksigenə ehtiyacı göstərir. GINA 2026 kəskin astmada SpO2 92%-dən aşağı olduqda əlavə oksigeni nəzərdə tutur. 90%-dən aşağı düşməsini gözləmək lazım deyil. [12]
+
+=== Sual #68 ===
+Qeyri - spesifik interstisial pnevmoniyaların əsas rentgenoloji əlaməti hansıdır?
+A) Bronxoektazların olması
+B) Durğunluq iltihab əlamətlərinin olması
+C) “Buzlu şüşə” simptomu [DUZGUN]
+D) Atelektazların olması
+E) Ağciyər şəklinin güclənməsi
+
+=== Sual #69 ===
+Qırmızı qurdeşənəyi zamanı adətən hansı tip ağciyər zədələnməsi müşahidə olunmur?
+A) Plevrit
+B) İdiopatik fibrozlaşan alveolit [DUZGUN]
+C) Xroniki interstisial pnevmonit
+D) Ağciyər arteriyası şaxələrinin tromboemboliyası
+E) Obliterəedici bronxiolit
+
+=== Sual #70 ===
+Sarkoidoz xəstəliyi zamanı hansı orqanlar zədələnə bilər?
+A) Dəri
+B) Qaraciyər
+C) Bütün orqan və sistemlər [DUZGUN]
+D) Ağciyərlər
+E) Gözlər
+
+=== Sual #71 ===
+Sarkoidoz xəstəliyinin sinonimi hansıdır?
+A) Xodjkin limfoması
+B) Bexçet xəstəliyi
+C) Xammen-Riç sindromu
+D) Benye-Bek-Şaumann sindromu [DUZGUN]
+E) Qudpasçer sindromu
+
+=== Sual #72 ===
+Sarkoidoz hansı qrup xəstəliklərə aiddir?
+A) Onkoloji (bədxassəli) xəstəliklərə
+B) Birləşdirici toxumanın sistem xəstəliklərinə
+C) İnfeksion xəstəliklərə
+D) Xoş xassəli (qorxusuz) sistem qranulomatoz xəstəliklərə [DUZGUN]
+E) İnterstisial xəstəliklərə
+Izah: D xəstəliyin ümumi təsnifatıdır. Ağciyər sarkoidozu interstisial xəstəliklərə də daxildir.
+
+=== Sual #73 ===
+Sarkoidoz xəstəliyinin IV - cü mərhələsi hansı rentgenoloji dəyişikliklərlə xarakterizə olunur?
+A) Döş qəfəsi daxili limfa düyünlərinin böyüməsi, ağciyər parenximası zədəsiz
+B) Döş qəfəsi daxili limfa düyünlərinin böyüməsi ilə ağciyər parenximasının patoloji dəyişiklikləri
+C) Ağciyər parenximasının patologiyası, döş qəfəsi daxili limfa düyünlər böyüməyib
+D) Geri dönməyən ağciyər fibrozu [DUZGUN]
+E) Döş qəfəsi orqanlarının rentgenoqrafiyasında dəyişikliklər aşkarlanmır
+
+=== Sual #74 ===
+Sarkoidoz xəstəliyinin yüngül formalarında hansı dərman preparatının istifadəsi tövsiyyə olunur?
+A) Prednizolon
+B) Vitamin E [DUZGUN]
+C) Azatioprin
+D) Xloroxin
+E) Metotreksat
+Izah: B köhnə mənbələrdə rast gəlinən cavabdır. Simptomsuz yüngül sarkoidozda çox vaxt müşahidə kifayətdir. E vitamini standart müalicə deyil. [24]
+
+=== Sual #75 ===
+Histiositoz X xəstəliyi ağciyərlərdən başqa nəyihansı orqanı daha çox zədələyir?
+A) Ürək-qan-damar sistemini
+B) Dəri və selikli qişaları
+C) Əzələləri
+D) Mədə - bağırsaq sistemi orqanlarını
+E) Sümükləri [DUZGUN]
+
+=== Sual #76 ===
+Qudpasçer sindromu nə ilə xarakterizə edirolunur ?
+A) Ağ ciyər ödemi və hepato-splenomeqaliya
+B) Ağciyər hemosiderozu və pielonefrit
+C) Ağciyər hemosiderozu və qlomerulonefrit [DUZGUN]
+D) Ağciyər fibrozu və qlomerulonefrit
+E) Ağciyər hemosiderozu və splenit
+
+=== Sual #77 ===
+Qudpasçer sindromunun əsas kliniki simptomu nədir?
+A) İshal
+B) Təngnəfəslik
+C) Döş qəfəsində güclü ağrı
+D) Qanhayxırma [DUZGUN]
+E) İrinli bəlğəmlə öskürək
+
+=== Sual #78 ===
+Qudpasçer sindromunun müalicəsi hansı preparatlarla aparılır?
+A) Simptomatik müalicə
+B) Antibiotiklər və vitaminlər
+C) Kortikosteroidlər və immunodepressantlar [DUZGUN]
+D) Kimyəvi və radioterapiya
+E) Hemostatiklər və dəmir preparatları
+
+=== Sual #79 ===
+Ağciyərlərin limfangioleyomiomatozu adətən rast gəlinir:
+A) 65 yaşdan yuxarı şəxslərdə
+B) Kişilərdə
+C) Qadınlarda (uşaq doğmaq qabiliyyəti dövründə) [DUZGUN]
+D) 15 yaşadək oğlanlarda
+E) 15 yaşadək qızlarda
+
+=== Sual #80 ===
+Ağciyərlərin dərman zədələnməsinin variantına aşağıdakılardan hansı aid deyil?
+A) Ağciyər vaskulopatiyaları
+B) Ağciyər ödemi
+C) Eozinofil infiltratlar
+D) Ağciyərlərin interstisial xəstəliyi
+E) Bronxoektazlar [DUZGUN]
+
+=== Sual #81 ===
+Bronxial astmalı xəstələrdə yanaşı hipertoniya varsa, hansı preparatlardan istifadə məsləhət deyil?
+A) Diuretiklər
+B) AÇF (angiotenzin çevirici fermentin) inhibitorları
+C) Spazmolitiklər
+D) β - adrenoblokatorlar [DUZGUN]
+E) Ca kanallarının blokatorları
+
+=== Sual #82 ===
+Aspirin triadası hansı xəstəliklə əlaqəlidir?
+A) Mukovissidoz
+B) Bronxoektaziya xəstəliyi
+C) Bronxial astma [DUZGUN]
+D) Sarkoidoz
+E) Ağciyərlərin xroniki obstruktiv xəstəliyi
+
+=== Sual #83 ===
+Hansı qrup dərman vasitələri öskürəyin səbəbi ola bilərlər?
+A) Diuretiklər
+B) Ca kanallarının blokatorları
+C) AÇF (angiotenzin çevirici fermentin) inhibitorları [DUZGUN]
+D) Metilksantinlər
+E) Antihistamin preparatları
+
+=== Sual #84 ===
+Dərman mənşəli ağır interstisial pnevmoniti və kəskin respirator distress - sindromu ən əsas yaradan preparat hansıdır?
+A) Aspirin
+B) Azatioprin
+C) Metotreksat
+D) Penisillin
+E) Amiodaron [DUZGUN]
+Izah: Amiodaron klassik səbəbdir. Metotreksat da ağır pnevmonit törədə bilər.
+
+=== Sual #85 ===
+Plevral maye hansı xəstəliklər zamanı transudat xarakterli olur?
+A) Ağciyər arteriyasının tromboemboliyası zamanı
+B) Parazitar infeksiyalarda
+C) Vərəm zamanı
+D) Plevranın şişləri zamanı
+E) Durğunluq ürək çatışmazlığı zamanı [DUZGUN]
+
+=== Sual #86 ===
+Plevral maye hansı xəstəliklər zamanı ekssudat xarakterli olur?
+A) Nefrotik sindrom
+B) Peritoneal dializ
+C) Miksedema
+D) Qara ciyər sirrozu
+E) Metastatik plevrit (bədxassəli) [DUZGUN]
+
+=== Sual #87 ===
+Ekssudativ plevritlərdə torakosentez zamanı bir dəfəyə maksimal nə qədər maye xaric etmək tövsiyə olunur?
+A) 3000 ml
+B) 1500 ml [DUZGUN]
+C) 2000 ml
+D) 500 ml
+E) 1000 ml
+
+=== Sual #88 ===
+Empiyema nədir?
+A) İrinli plevrit [DUZGUN]
+B) Parapnevmonik plevrit
+C) Hidrotoraks
+D) Adgeziv plevrit
+E) Transudativ plevrit
+
+=== Sual #89 ===
+Ekssudativ plevritlərdə torakosentezə göstəriş hansıdır? nəyə əsasən aparılmalıdır?
+A) Auskultativ plevranın sürtünmə küyü eşidildikdə
+B) Rentgen lateral pozisiyada mayenin dərinliyi 10 mm - dən artıq olduqda [DUZGUN]
+C) Plevral mayenin səviyyəsi bilinmədikdə
+D) Rentgen lateral pozisiyada mayenin dərinliyi 10 mm - dən az olduqda
+E) Rentgenoloji maye 7 - ci qabırğa səviyyəsinə kimi olduqda
+Izah: Köhnə rentgen meyarıdır. Təhlükəsiz punksiya sahəsi ultrasəs müayinəsi ilə seçilir. [26]
+
+=== Sual #90 ===
+Ekssudativ plevritlərdə rentgenoloji olaraq maye səviyyəsi nə zaman üfuqi olur?
+A) Xilotoraksda
+B) Hemotoraksda
+C) Adi ekssudativ plevritdə
+D) Kisələşmiş plevritlərdə
+E) Hidro(pio)pnevmotoraksda [DUZGUN]
+
+=== Sual #91 ===
+Empiyemada plevral ekssudatın xarakterinə aşağıdakılardan hansı aid deyil?
+A) İrinli
+B) Fibrinoz
+C) Seroz - irinli
+D) Seroz - fibrinoz
+E) Seroz [DUZGUN]
+Izah: E ən aydın istisnadır. Empiyema plevrada irin toplanmasıdır. İrinsiz fibrinli və seroz-fibrinli maye də özlüyündə empiyema demək deyil. [35]
+
+=== Sual #93 ===
+Empiyemanın cərrahi müalicəsinə göstəriş deyil?
+A) 2 aylıq effektsiz müalicə
+B) Ağciyərin əhəmiyyətli kollapsı
+C) Total empiyema
+D) Bronxoplevral fistullada qalıq boşluğun empiyeması
+E) Kəskin empiyema [DUZGUN]
+
+=== Sual #94 ===
+Hansı mənşəli ekssudativ plevritdə maye “şokolad sousuna” bənzəyir?
+A) Paraqonimozda
+B) Exinokokkozda
+C) Pnevmoniyada
+D) Vərəmdə
+E) Amöbiozda [DUZGUN]
+
+=== Sual #95 ===
+Gərgin pnevmotoraks nə zaman yaranır?
+A) Hemopnevmotoraksda
+B) Açıq pnevmotoraksda
+C) Qapalı pnevmotoraksda
+D) Piopnevmotoraksda
+E) Klapanlı pnevmotoraksda [DUZGUN]
+
+=== Sual #96 ===
+Spontan pnevmotoraksda zədələnmiş tərəfdə auskultasiyada nə eşidilir?
+A) Tənəffüs küyləri eşidilmir [DUZGUN]
+B) Sərt tənəffüs
+C) Plevranın sürtünmə küyü
+D) Quru xırıltılar
+E) Krepitasiyalar
+
+=== Sual #97 ===
+İnterstisial pnevmoniyaların əsas auskultativ əlaməti nədir?
+A) Quru xırıltılar
+B) Yaş xırıltılar
+C) Bronxial tənəffüs
+D) Krepitasiyalar [DUZGUN]
+E) Vezikulyar tənəffüs
+
+=== Sual #98 ===
+Hemotoraks daha çox nəyin nəticəsi olur?
+A) Plevranın infeksion xəstəlikləri
+B) Metastazlar
+C) Krupoz pnevmoniya
+D) Travma [DUZGUN]
+E) Ağ ciyər arteriyasının tromboemboliyası
+
+=== Sual #99 ===
+Xilotoraksda ekssudatın xarakteri necə olur?
+A) İrin
+B) Seroz maye
+C) Qan
+D) Seroz - hemorragik maye
+E) Limfa [DUZGUN]
+
+=== Sual #100 ===
+Xilotoraks hansı xəstəlikdə yaranmır?
+A) Filyarioz
+B) Ağciyər limfangiomatozu
+C) Vərəm mənşəli limfangit
+D) Qeyri - spesifik mediastinit
+E) Kəskin pnevmoniya [DUZGUN]
+
+=== Sual #101 ===
+Xilotoraks hansı vəziyyətlərdə yaranmır?
+A) Travma
+B) Torakal cərrahi müdaxilələr
+C) Boyunun radikal limfodisseksiyası
+D) Fəqərəarası protruziyalar [DUZGUN]
+E) Ezofaqoskopiya
+
+=== Sual #102 ===
+Fibrotoraks nədir?
+A) Qanlı plevrit
+B) Plevra boşluğunda fibrinli ekssudat
+C) Travmatik plevrit
+D) İrinli plevrit
+E) Plevra üzərində fibroz qatın yaranması [DUZGUN]
+
+=== Sual #103 ===
+Plevranın bədxassəli mezoteliomasının yaranmasında təxminən 90% hallarda nə səbəb olur?
+A) Duru parafin
+B) Asbest [DUZGUN]
+C) Berillium
+D) Nikel
+E) Mis
+
+=== Sual #104 ===
+Metastatik plevrit hansı xəstəlik zamanı müşahidə olunmur?
+A) Kazeoz pnevmoniya [DUZGUN]
+B) Mədə - bağırsaq orqanlarının şişləri
+C) Sidik - ifrazat orqanlarının şişləri
+D) Ağciyər xərçəngi
+E) Süd vəzi xərçəngi
+
+=== Sual #105 ===
+Obsrtuktiv yuxu apnoe səbəbi aşağıdakılardan hansı ola bilər?
+A) Orta tənəffüs yollarının oklüziyası
+B) Aşağı tənəffüs yollarının oklüziyası
+C) Traxeya və iri bronxların oklüziyası
+D) Ağız - qırtlaq səviyyəsində yuxarı tənəffüs yollarının oklüziyası [DUZGUN]
+E) Tənəffüs əzələlərinə sinir impulslarının çatdırılmasının dayanması
+
+=== Sual #106 ===
+Yuxu apnoe sindromu hansı xəstəliklərdə və ya patoloji hallarda adətən müşahidə edilmir?
+A) Faringeal limfoid toxumanın hiperplaziyaları
+B) Qırtlağın şiş və kistalarında
+C) Arterial hipertenziyada
+D) Ağciyər kistasında [DUZGUN]
+E) Ağciyərlərin xroniki obstruktiv xəstəliyi
+
+=== Sual #107 ===
+Hiperkapnik (ventilyasion) tənəffüs çatışmazlığı əsasən hansı patologiyada müşahidə olunur?
+A) Ağciyər ödemi
+B) Ağciyərlərin xroniki obstruktiv xəstəliyi [DUZGUN]
+C) İdiopatik ağciyər fibrozu
+D) Pnevmoniya
+E) Kəskin respirator distress - sindrom
+
+=== Sual #108 ===
+Hansı ağciyər zədələnmələrində Kəskin respirator distress-sindrom yaratmır?yaranmır?
+A) Suda boğulma
+B) Toksik qazların inqalyasiyası
+C) Ağır torakal travma
+D) Diffuz ağciyər infeksiyası
+E) ACXOX (ağciyərlərin xroniki obstruktiv xəstəliyi) [DUZGUN]
+
+=== Sual #109 ===
+Hansı ağciyərdən kənar vəziyyətlər Kəskin respirator distress - sindrom yaranmasında rol oynamır?
+A) Ağır sepsis
+B) Massiv hemotransfuziya
+C) Kəskin pankreatit
+D) Kəskin xolesistit [DUZGUN]
+E) Hipovolemik şok
+
+=== Sual #110 ===
+Sağlam, yaşayan donordan ağciyər payını adətən hansı xəstəliyi olan insana transplantasiya edirlər?
+A) Limfangioleyomiomatoz
+B) Histiositoz X
+C) Mukovissidoz [DUZGUN]
+D) Bronxoalveolyar xərçəng
+E) Sarkoidoz
+
+=== Sual #111 ===
+Atrovent preparatı hansı qrup dərmanlara aiddir?
+A) Antixolinergik preparatlara [DUZGUN]
+B) Kromonlara
+C) Qısamüddətli təsirə malik β2 - aqonistlərə
+D) Uzunmüddətli təsirə malik β2 - aqonistlərə
+E) İnhalyasion qlükokortikosteroidlərə
+
+=== Sual #112 ===
+Antileykotriyen preparatlarına hansı aiddir?
+A) Telfast
+B) Aminofillin
+C) Motelukast [DUZGUN]
+D) Loratadin
+E) Ketotifen
+
+=== Sual #113 ===
+Bronxial astmanın müalicəsində anti - İgE terapiyası məqsədi ilə nə istifadə edilir?
+A) Loratadin
+B) Motelukast
+C) Ketotifen
+D) Omalizumab [DUZGUN]
+E) Zafirlukast
+
+=== Sual #114 ===
+Bronxoektazların aparıcı kliniki simptomu nədir?
+A) Boğulma tutmaları
+B) Arıqlama
+C) İrinli bəlğəmlə öskürək [DUZGUN]
+D) Selikli bəlğəmlə öskürək
+E) Qanhayxırma
+
+=== Sual #115 ===
+Bronxoektazların yüksək həssaslığı və spesifikliyi ilə fərqlənən müasir qeyri - invaziv diaqnostika üsulu hansıdır?
+A) Bronxoskopiya
+B) Bronxoqrafiya
+C) Kompüter tomoqrafiya [DUZGUN]
+D) Angioqrafiya
+E) Rentqenqrafiya
+
+=== Sual #116 ===
+Kartagener sindromunun xüsusiyyətləri hansılardır?
+1. Orqanların transpozisiyası, 2. Bronxoektazlar, 3. Xroniki sinusit, 4. Mukovissidoz, 5. Ağ ciyər seqmentinin və ya payının hipoplaziyası
+A) 1,2,3 [DUZGUN]
+B) 3,4,5
+C) 2,3
+D) 2,3,5
+E) 1,3
+
+=== Sual #117 ===
+Bronxoektazların əsas auskultativ əlamətlərinə aşağıdakılardan hansı aiddir?
+A) Zəif sərt tənəffüs
+B) Plevranın sürtünmə küyü
+C) Müxtəlif həcmli yaş xırıltılar, ara bir quru xırıltılarla [DUZGUN]
+D) Yayılmış quru xırıltılar, ara bir yaş xırıltılarla
+E) Krepitasiyalar
+
+=== Sual #118 ===
+Bronxoektazların dəqiq, yüksək həssaslığı və spesifikliyi ilə fərqlənən, invaziv diaqnostika üsulu hansıdır?
+A) Kompüter tomoqrafiya
+B) Angioqrafiya
+C) Bronxoqrafiya [DUZGUN]
+D) Bronxoskopiya
+E) Ağ ciyərlərin icmal rentgenoqrafiyası
+Izah: Bronxoqrafiya tarixi invaziv üsuldur. Hazırda diaqnoz nazik kəsikli KT ilə təsdiqlənir. [6]
+
+=== Sual #119 ===
+Mukovissidoz xəstəliyi tənəffüs orqanlarından başqa hansı sistemi zədələyir?
+A) Sümük sistemini
+B) Əzələlə sistemini
+C) Həzm sistemini [DUZGUN]
+D) Damar sistemini
+E) Sinir sistemini
+
+=== Sual #120 ===
+Mukovissidozun spesifik diaqnostik müayinəsi hansıdır?
+A) Tər testi [DUZGUN]
+B) Bronxoqrafiya
+C) Bəlğəmin müayinəsi
+D) Bronxodilatasion test
+E) Qanın müayinəsi
+
+=== Sual #121 ===
+Emfizema zamanı döş qəfəsində vizual nə müşahidə etmək olar?
+A) Döş qəfəsi dəyişikliksiz olur
+B) Döş sümüyünün qıfvari deformasiyası
+C) Çəlləkvari döş qəfəsi [DUZGUN]
+D) Kaxektik döş qəfəsi
+E) Döş sümüyünün qabarması
+
+=== Sual #123 ===
+Amforik tənəffüs hansı patologiyada eşidilə bilər?
+A) Emfizema
+B) Ağciyər absesi [DUZGUN]
+C) Bronxoektazlar
+D) Krupoz pnevmoniya
+E) Bronxial astma
+
+=== Sual #124 ===
+Ağciyər absesinin rentgenoloji şəkli necə olur?
+A) Ağciyərin qeyri homogen kölgəliyi
+B) Rentgenoloji təyin edilmir
+C) Daxilində üfuqi maye səviyyəsi olan dairə [DUZGUN]
+D) Nazik divarlı boş dairə
+E) Üçbucaq şəkilli infiltrasiya
+
+=== Sual #125 ===
+Ağciyər absesini ilk növbədə hansı xəstəliklə differensasiya etmək tövsiyyə olunur?
+A) Kavernoz vərəm [DUZGUN]
+B) Ağciyər exinokokkozu
+C) Ağ ciyər xərçəngi
+D) Tuberkulyoma
+E) Asperqillyoma
+Izah: Kavernoz vərəm klassik müqayisədir. Boşluq əmələ gətirən ağciyər xərçəngi də istisna edilməlidir. [29]
+
+=== Sual #126 ===
+Ağciyərlərin xroniki obstruktiv xəstəliyinin risk faktorları içərisində ilk növbədə aşağıdakılardan hansının rolu daha böyükdür?
+A) Tütün tüstüsü [DUZGUN]
+B) Peşə tozları
+C) Oksidləşdirici stress
+D) Respirator infeksiyalar
+E) Genetik meyillik
+
+=== Sual #127 ===
+Ağ ciyərlərin xroniki obstruktiv xəstəliyinin ağırlıq mərhələləri adətən nəyə əsasən müəyyən olunur?
+A) Klinik simptomlara əsasən
+B) Bəlğəmin müayinəsinə əsasən
+C) Spirometriya nəticəsinə əsasən [DUZGUN]
+D) Qanın müayinəsinə əsasən
+E) Rentgenoloji müayinələrə əsasən
+
+=== Sual #128 ===
+Hansı preparatlar ağ ciyərlərin xroniki obstruktiv xəstəliyinin müalicəsində əsas rol oynayır?
+A) Bəlğəm mukokinetikləri
+B) Kortikosteroidlər
+C) Bronxolitiklər [DUZGUN]
+D) Antioksidantlar
+E) Antibiotiklər
+
+=== Sual #129 ===
+Hamilə qadınlarda hansı antibiotikin istifadəsi döl üçün tam təhlükəsizdir?
+A) Ofloksasin
+B) Vilprafen (Jozamisin)
+C) Seftriakson [DUZGUN]
+D) Gentamisin
+E) Tetrasiklin
+Izah: C ən əsaslandırılmış seçimdir. Seftriakson sefalosporindir. Bu qrupa aid dərmanlar göstəriş olduqda hamiləlikdə işlədilə bilər. «Tam təhlükəsiz» ifadəsi elmi baxımdan dəqiq deyil. [8]
+
+=== Sual #130 ===
+Membranstabilizatorlarına hansı preparat aid deyil?
+A) Na kromoqlikat
+B) Anaprilin [DUZGUN]
+C) Na nedokromil
+D) Ketotifen
+E) Ca antaqonistləri
+
+=== Sual #131 ===
+Qlisiram preparatı hansı bitkidən alınıb?
+A) Dazıotu
+B) Biyan kökü [DUZGUN]
+C) Çobanyastığı
+D) Bağayarpağı
+E) Andız
+
+=== Sual #132 ===
+Ağciyər arteriyasının hipertenziyasının qiymətləndirilməsində ən informativ qeyri-invaziv müayinə üsulu hansıdır?
+A) Rentgenqrafiya
+B) Spirometriya
+C) Elektokardioqrafiya
+D) Exokardioqrafiya [DUZGUN]
+E) Kompüter tomoqrafiya
+
+=== Sual #133 ===
+İdiopatik fibrozlaşan alveolitdə, pnevmokoniozlarda ağciyərlərdə gedən fibrozlaşma prosesinin müalicəsində ilk növbədə hansı preparat istifadə olunmalıdır?
+A) Aminoqlikozidlər
+B) Vitamin E
+C) İzoniazid
+D) Prednizolon [DUZGUN]
+E) Delagil
+Izah: D köhnə yanaşmadır. Prednizolon stabil idiopatik ağciyər fibrozunun standart müalicəsi deyil. [17]
+
+=== Sual #134 ===
+Hansı bağırsaq paraziti inkişaf dövründə ağ ciyər toxumasını və nəfəs yollarını zədələyir?
+A) Enterobioz
+B) Blastositoz
+C) Teniarinxoz
+D) Strongiloidoz [DUZGUN]
+E) Lyamblioz
+
+=== Sual #135 ===
+Ağ ciyər exinokokkozuna aid rentgenoloji xüsusiyyət nədir?
+A) Dairəvi kistanın kənarında oraqvari işıqlı xəttin olması [DUZGUN]
+B) Yayılmış infiltrasiya daxilində işıqlı sahələrin olması
+C) Qeyrihomogen kölgəlik
+D) Daxilində üfuqi maye səviyyəsi olan dairə
+E) Nazik divarlı kistoz boşluq
+
+=== Sual #136 ===
+Kəskin respirator infeksiyaların ağırlıq əlaməti hansıdır?
+A) Hemorragik simptom
+B) Sadalananların hamısı [DUZGUN]
+C) İlk dəfə baş vermiş qıcolmalar
+D) Tənəffüs çatışmazlığı
+E) Parenteral rehidratasiya tələb edən susuzlaşma
+
+=== Sual #137 ===
+Qrip infeksiyasından sonra yorğunluq, zəiflik və s. postinfeksion asteniya əlamətləri neçə müddət davam edə bilər?
+A) 1 həftə
+B) 10 gün
+C) 3 - 4 gün
+D) 2 - 3 həftə [DUZGUN]
+E) 1 ay
+
+=== Sual #138 ===
+Kəskin respirator infeksiya zamanı hamilələrdə əsasən hərarəti endirmək məqsədilə aşağıdakı preparatların hansının istifadəsi nisbətən təhlükəsizdir?
+A) Amidopirin
+B) İbuprofen
+C) Analgin
+D) Aspirin
+E) Parasetamol [DUZGUN]
+
+=== Sual #139 ===
+Hansı profilaktik vasitə qrip infeksiyasına qarşı tam müdafiəni təmin etməyə imkan verir?
+A) Virus əleyhinə preparatların qəbulu
+B) Qripə qarşı vaksinasiya
+C) Qrip infeksiyasına qarşı tam müdafiəni təmin edən vasitə yoxdur [DUZGUN]
+D) Şəxsi gigiyenaya riayət
+E) Vitamin C və Exinaseya preparatları
+
+=== Sual #141 ===
+Hansı bronx-ağ ciyər patologiyası döş qəfəsində ağrı ilə müşayiət ola bilər?
+A) Şiş xəstəlikləri
+B) Pnevmotoraks
+C) Traxeobronxit
+D) Sadalananların hamısı [DUZGUN]
+E) Plevrit
+
+=== Sual #142 ===
+Bəlğəmli öskürəkdə hansı preparatı təyin etmək tövsiyyə olunmur?
+A) Libeksin [DUZGUN]
+B) Mukaltin
+C) Asetilsistein
+D) Ambroksol
+E) Karbosistein
+
+=== Sual #143 ===
+İnhalyasion kortikosteroidlərin yaratdığı orofaringeal kandidozun qarşısını nə ilə almaq mümkündür?
+A) Preparatları nebulayzerlə qəbul etmək
+B) Ağız boşluğunu yaxalamaq [DUZGUN]
+C) Preparatı yeməkdən öncə istifadə etmək
+D) Antifunqal preparatları qəbul etmək
+E) Preparatı yeməkdən sonra istifadə etmək
+
+=== Sual #144 ===
+İnhalyasion kortikosteroid hansıdır?
+A) Beklametazon [DUZGUN]
+B) Formoterol
+C) Ksolar
+D) İpratropium
+E) Terbutalin
+
+=== Sual #145 ===
+Bəlğəmdə Şarko-Leyden kristalları və Kurşman spiralları hansı xəstəlik üçün xarakterdir?
+A) Mukovissidoz
+B) Pnevmoniya
+C) Bronxial astma [DUZGUN]
+D) Sarkoidoz
+E) Ağ ciyərlərin xroniki obstruktiv xəstəliyi
+
+=== Sual #146 ===
+Əvvəlcə hansı müayinə olmadan bronxoskopiya aparmaq tövsiyyə olunmur?
+A) Bəlğəmin müayinəsi
+B) Qanın müayinəsi
+C) Döş qəfəsinin rentgenqrafiyası [DUZGUN]
+D) Elektrokardioqrafiya
+E) Spirometriya
+
+=== Sual #147 ===
+Ağciyərlərin morfofunksional vahidi nədir?
+A) Bronxiollar
+B) Surfaktant
+C) Asinus [DUZGUN]
+D) Ağciyər seqmentləri
+E) Alveollar
+
+=== Sual #148 ===
+Surfaktant sekresiyasını tormozlayan preparat hansıdır?
+A) Qlükokortikosteroidlər
+B) Tiroksin
+C) β - adrenomimetiklər
+D) Estrogenlər
+E) Androgenlər [DUZGUN]
+
+=== Sual #149 ===
+Surfaktant sekresiyasını artıran preparat hansıdır?
+A) Propranolol
+B) İnsulin
+C) Karnitin [DUZGUN]
+D) Surfaktant lipidləri
+E) Atropin
+Izah: C eksperimental tədqiqatlarda surfaktant sintezi ilə əlaqələndirilir. Sintez və sekresiya fərqli proseslərdir. [32]
+
+=== Sual #150 ===
+Bronxial astma üçün xarakter olan əlamətlər varsa, lakin ventilyasiya pozuntuları aşkar edilməyibsə, hansı testin aparılması əhəmiyyətsizdir?
+A) Bronxodilyatasion test
+B) Fiziki gərginlik testi
+C) Metaxolinlə bronxoprovokasion test
+D) Histaminlə bronxoprovokasion test
+E) Aşner - Danini testi [DUZGUN]
+
+=== Sual #151 ===
+Patoloji materialda sitoloji müayinə zamanı Piroqov-Lanqhans hüceyrələri hansı xəstəlikdə aşkarlanır?
+A) Ağciyərin iltihabı
+B) Histiositoz X
+C) Vərəm [DUZGUN]
+D) Pnevmomikozlar
+E) Pnevmokonioz
+
+=== Sual #152 ===
+Aktinomikozun spesifik müalicəsi nə ilə aparılır?
+A) İntrakanazol
+B) Gentamisin
+C) Amfoterisin B
+D) Metronidazol
+E) Aktinolizat [DUZGUN]
+Izah: E tarixi spesifik immunoterapiyadır. Müasir əsas müalicə adətən penisillin qrupundan antibiotikdir. [27]
+
+=== Sual #153 ===
+İnsanlarda ağciyər vərəminin əsas törədicisi nədir?
+A) Mycobacterium avium
+B) Mycobacterium bovis
+C) Mycobacterium kansasii
+D) Mycobacterium africanum
+E) Mycobacterium tuberculosis [DUZGUN]
+
+=== Sual #154 ===
+Vərəmin hansı klinik forması ÜST təsnifatına görə ağciyərdən kənar vərəmə aiddir?
+A) Miliar vərəm
+B) Ocaqlı vərəm
+C) Birincili vərəm kompleksi
+D) Vərəmli plevrit [DUZGUN]
+E) Tuberkuloma
+
+=== Sual #155 ===
+Mantu sınağı hansı məqsədlə aparılmır?
+A) Tuberkulinə individual həssaslığın təyini
+B) Vərəm və digər xəstəliklərin differensial diaqnostikası
+C) Vərəm prosesinin aktivliyinin təyini
+D) Müalicəyə nəzarət [DUZGUN]
+E) Tuberkulinə qarşı postvaksinal və infeksion allergiyanın differensial diaqnostikası
+Izah: D ən münasib seçimdir. Mantu sınağı təkbaşına aktiv vərəmi latent infeksiyadan da ayırmır.
+
+=== Sual #156 ===
+Vərəmli xəstə ilə təmasda olmuş kliniki sağlam şəxsdə tuberkulin sınağı mənfi və ya şübhəlidirsə, müvafiq müşahidədən sonra təkrar sınaq nə vaxt aparılmalıdır?
+A) 2 aydan sonra [DUZGUN]
+B) 1 aydan sonra
+C) 3 aydan sonra
+D) 6 aydan sonra
+E) 1 ildən sonra
+Izah: İki ay ən yaxın variantdır. Təkrar test son təmasdan 8–10 həftə sonra aparılır. [34]
+
+=== Sual #157 ===
+Hansı preparatların uzunmüddətli qəbulu fonunda vərəm xəstəliyi yarana bilər?
+A) Kortokosteroidlərin [DUZGUN]
+B) Qeyri - steroid iltihab əleyhinə preparatların
+C) Antibiotiklərin
+D) Vitaminlərin
+E) Hipotenziv preparatların
+
+=== Sual #158 ===
+Birinci sıra vərəm əleyhinə dərman vasitəsi hansıdır?
+A) Kapreomisin
+B) Kanamisin
+C) Amikasin
+D) Streptomisin [DUZGUN]
+E) Sikloserin
+Izah: Streptomisin köhnə təsnifatda birinci sıraya daxildir. Müasir standart ilkin sxemdə rutin istifadə edilmir. [20, 23]
+
+=== Sual #159 ===
+İkinci sıra vərəm əleyhinə dərman vasitəsi hansıdır?
+A) Etambutol
+B) İzoniazid
+C) Rifampisin
+D) Pirazinamid
+E) Levofloksasin [DUZGUN]
+
+=== Sual #160 ===
+Vərəmin məhdudlaşmış forması ilə vərəm mikobakteriyasının dərmanlara qarşı qorunmuş həssaslığı olan ilk dəfə aşkar olunmuş xəstələrin müalicə müddəti nə qədərdir?
+A) 8 ay
+B) 1 il
+C) 6 ay [DUZGUN]
+D) 4 ay
+E) 2 ay
+
+=== Sual #161 ===
+Vərəmin yayılmış forması ilə ilk dəfə aşkar olunmuş xəstələrin müalicə müddəti nə qədərdir?
+A) 4 ay
+B) 1 il
+C) 2 ay
+D) 8 ay [DUZGUN]
+E) 6 ay
+Izah: 8 ay köhnə milli protokolun II kateqoriyasına aiddir. Müasir sxemlər dərman həssaslığına görə seçilir. [20, 23]
+
+=== Sual #162 ===
+İlk dəfə aşkar olunmuş və ya əvvəllər müalicə almış və ağciyərlərdə hər növ yayılma prosesi olan, vərəm mikobakteriyalarının mono- və polidavamlı formaları olan vərəm xəstələrinin müalicə müddəti nə qədərdir?
+A) 1 il [DUZGUN]
+B) 6 ay
+C) 4 ay
+D) 8 ay
+E) 2 ay
+Izah: Köhnə milli protokolda H və ya R ilə bağlı göstərilən hallar üçün 12 ay nəzərdə tutulur. Bütün davamlılıq formalarına şamil edilmir. [20, 23]
+
+=== Sual #163 ===
+Vərəm əleyhinə dərman vasitələrinə həssaslığı qorunmuş və streptomisinə qarşı mono-davamlı VM xəstələrin II kateqoriya üzrə təkrar bəlğəm müayinəsi nə zaman aparılmalıdır?
+A) 3, 5 və 8 - ci aylarda [DUZGUN]
+B) 2, 5 və 6 - cı aylarda
+C) 2, 6 və 8 - ci aylarda
+D) 2 və 5 - ci aylarda
+E) 1 və 4 - cü aylarda
+Izah: Bu təqvim sualda göstərilən tarixi II kateqoriya rejiminə aiddir. [20]
+
+=== Sual #164 ===
+Tütünçəkmədən imtina etdikdən neçə il sonra ağ ciyər xərçəngi riski tütün çəkən insanlara nisbətən 70% - dən çox azalır?
+A) 5 - 9 il [DUZGUN]
+B) 10 - 15 il
+C) 5 il
+D) 2 - 4 il
+E) 1 il
+Izah: Bu rəqəm yerli protokoldakı cədvəldəndir. Fərdi siqaretçəkmə tarixçəsindən asılıdır. [19]
+
+=== Sual #165 ===
+Tütünçəkmədən imtina etdikdən neçə il sonra ağciyərlərin funksiyaları tütün çəkməyən insanlarda olduğu vəziyyətə gəlir?
+A) 2 - 4 il
+B) 5 - 9 il
+C) 5 il [DUZGUN]
+D) 1 il
+E) 10 - 15 il
+Izah: Yerli protokoldakı müddətdir. Artıq yaranmış emfizema və sabit obstruksiya tam geriyə dönməyə bilər. [19]
+
+=== Sual #166 ===
+Tütünçəkmədən imtina etmək üçün dərman vasitəsinə aşağıdakılardan hansı deyil?
+A) 1%- li Nikotin turşusu inyeksiya şəklində [DUZGUN]
+B) Nikotin tərkibli saqqız
+C) Nikotin tərkibli sorulan həb
+D) Nikotin tərkibli plastır (dəriüstü istifadə üçün)
+E) Nikotin tərkibli inhalyator
+
+=== Sual #167 ===
+Tütünçəkmədən imtina edən pasientlərin müalicəsində hansı dərman vasitələrinin istifadəsi tövsiyyə olunmur?
+A) Opioid antaqonistləri
+B) β - blokatorlar
+C) Sadalananların hamısı [DUZGUN]
+D) Anksiolitiklər
+E) Benzodiazepinlər
+
+=== Sual #168 ===
+Passiv tütünçəkmə nədir?
+A) Sadalananların hamısı
+B) Günə 5-10 siqaret çəkmək
+C) Siqaretçəkməyənlərin tütünün təsirinə məruz qalması [DUZGUN]
+D) Günə 1-2 siqaret çəkmək
+E) Ara bir, nadir halda siqaret çəkmək
+
+=== Sual #169 ===
+İdiopatik ağciyər hipertenziyasının müalicəsində hansı qrup dərmanlar az və ya effektsizdir?
+A) Endotelin reseptorlarının antaqonistləri
+B) Ca antaqonistləri
+C) Antikoaqulyantlar və dezaqreqantlar
+D) Prostaqlandinlər
+E) Teofillinlər [DUZGUN]
+
+=== Sual #170 ===
+Ağciyər arteriyası tromboemboliyasında ağrı sindromunun səbəbi hansıdır?
+A) Ağciyər arteriyasının başlanğıcının kəskin dartılması, miokardın işemiyası [DUZGUN]
+B) Ağciyərlərin hipoksiyası, öskürək
+C) Aritmiya, tənəffüs çatışmazlığı
+D) Kəskin bronxosparm, hərarətin qalxması
+E) Hərarətin enməsi, hipotenziya
+
+=== Sual #171 ===
+Ağciyər arteriyasının massiv tromboemboliyası zamanı vacib proqnostik əlamətlərə aid deyildir?
+A) ağrı sindromu, öskürək, hərarətin qalxması
+B) təngənəfəslik, taxipnoe –dəq. 50 - 70
+C) arterial hipotenziya, beyin perfuziyasının pozulması
+D) hipertenziya, baş qicəllənmə, taxikardiya –dəq. 100 - 130 vurgu [DUZGUN]
+E) kəskin sağ mədəcik çatışmazlığı, sianoz, Ağciyər arteriyası üzərində II tonun aksenti
+Izah: D-də hipertenziya göstərilib, halbuki yüksək riskli emboliyada arterial hipotenziya önəmlidir. A-dakı əlamətlər də spesifik proqnostik meyar sayılmır. [4]
+
+=== Sual #172 ===
+Vərəm əleyhinə I sıra dərman vasitələrinə aşağıdakılardan hansı aid deyil?
+A) Kanamisin [DUZGUN]
+B) Pirazinamid
+C) İzoniazid
+D) Etambutol
+E) Streptomisin
+
+=== Sual #173 ===
+Vərəm əleyhinə II sıra dərman vasitələrinə aşağıdakılardan hansı aiddir?
+1. Etionamid 2. Rifampisin 3. İzoniazid 4. Klaritromisin 5. Amoksasillin/klavulon turşusu
+A) 1, 4, 5 [DUZGUN]
+B) 2, 3, 4
+C) 1, 2, 5
+D) 1, 2, 3
+E) 3, 4, 5
+Izah: A köhnə dərman təsnifatına əsaslanır. Bu kombinasiya müasir müalicə sxemi deyil. [20, 23]
+
+=== Sual #174 ===
+61 yaşı dializa gedən kişidə Pseudomonas aeruginosa seprisemiyası inkişaf edir. Bu xəstəyə yalnız aerob Gram neqativ bakteriyalara qarşı təsirli olan, Gram müsbət bakteriyalara təsir etməyən bir antibiotik təyin edilmişdir. Bu xəstənin müalicəsində hansı antibiotik təyin edilmişdir?
+A) Sefrtiakson
+B) Gentamisin
+C) Aztreonam [DUZGUN]
+D) Sefaleksin
+E) İmipenem
+
+=== Sual #175 ===
+55-yaşlı kişi, 30 il ərzində gündə 30 siqaret çəkir; qanhayxırmaya görə həkimə gəlib. Hər səhər 5-10 ml miqdarda bəlğəmlə öskürək olur. Fizikal və rentgenoloji müayinədə patologiya aşkar olunmadı. Xəstədə qanhayxırmanın ən ehtimal edilən səbəbi nədir?
+A) Bronxogen karsinoma
+B) Bronxoektaziya
+C) Ā1-antitripsin defisiti
+D) Xroniki bronxit (XOAX xroniki obstruktiv ağciyər xəstəliyi) [DUZGUN]
+E) Ağciyər vərəmi
+Izah: Səhərlər bəlğəmli öskürək D-ni dəstəkləyir. Belə siqaretçəkmə tarixçəsində normal rentgen xərçəngi istisna etmir.
+
+=== Sual #177 ===
+Bronxial astmanın müalicəsində hansı sıra preparatlar ilk yardım vasitələrinə aiddir?
+A) Betta 2 aqonistlər, ipratropium bromid, infuzion terapiya
+B) Qısa təsirli betta 2 aqonistlər, makrolid antibiotiklər, qlukokortikoidlər
+C) Qısa təsirli betta 2 aqonistlər, ipratropium bromid, kromonlar
+D) Betta 2 aqonistlər, ipratropium bromid, teofillin preparatları, sistem qlükokortikoidlər [DUZGUN]
+E) Bəlğəmgətiricilər, ipratropium, teofillin qrup preparatlar
+Izah: D variantında uyğun dərmanlarla yanaşı teofillin də var. GINA kəskin astmada venadaxili teofillin və aminofillini tövsiyə etmir. Müasir yanaşmaya tam uyğun sıra verilməyib. [12]
+
+=== Sual #178 ===
+Hansı, inhalə qlükokortikosteroidlərin yerli təsirinə aid deyil
+A) Səsin xırıltılı olması hətta afoniya
+B) Oral kandidoz
+C) Səsin xırıltılı olması
+D) Ağız selikli qişasının kandidozu
+E) Dişlərin kariyesi [DUZGUN]
+
+=== Sual #179 ===
+Aspirin bronxial astması olan xəstəyə hansı dərmanı vermək olmaz?
+A) Montelukast
+B) İntal
+C) Teofedrin [DUZGUN]
+D) Zafirlukast
+E) Qlükokortikosteroidlər
+
+=== Sual #180 ===
+Bronxial astma fonunda qanda İgE-nin miqdarının artması (> 1000 nq/ml) və proksimal bronxoektazların əmələ gəlməsi hansı xəstəlik üçün xarakterdir?
+A) Leffler I sindromu
+B) Ekzogen allergik alveolit
+C) Sarkoidoz
+D) Allergik bronx-ağciyər asperqillozu [DUZGUN]
+E) Fibrozlaşan alveolit (Xammen-Riç sindromu)
+
+=== Sual #181 ===
+Ekzogen allergik alveolitin kəskin dövrünün müalicəsində ən təsirlisi hansıdır?
+A) Antihistaminlər vena daxilinə
+B) Sadalananların heç birisi
+C) Sistem qlükokortikosteroidlər [DUZGUN]
+D) İnhaliyasion qlükokortikosteroid
+E) Göbələk əleyhi dərmanlar (İtrakonazol, Amfotericin və s.)
+
+=== Sual #182 ===
+Bronxial astma diaqnozunun qoyulması zamanı bronxial obstruksiyanın kəskinliyi və geriyə dönməsini qiymətləndirmək üçün seçim üsulu nədir?
+A) Pikfloumetriya
+B) Kompyuter tomoqrafiya
+C) Qanda eozinofil kationik zülalın təyin olunması
+D) Spirometriya (bronxodilatatorlarla sınaq) [DUZGUN]
+E) Bronxoskopiya
+
+=== Sual #183 ===
+Bronxial astma xəstələrinin vəziyyətinə nəzarət etmək üçün nədən istifadə edilir?
+A) Gündəliyin yazılması
+B) Qanda ümumi İgE-nin səviyyəsinə nəzarət
+C) Pikfloumetriya [DUZGUN]
+D) Ağciyərlərin auskultasiyası
+E) Qanda spesifik İgE-nin dəyişməsinə nəzarət
+
+=== Sual #184 ===
+Aşağıdakılardan hansı formoterolun farmakoloji xüsusiyyətlərinə aid deyil?
+A) təsirin qısa müddətdə inkişafı
+B) qısamüddətli β2-adrenomimetiklərə qarşı antaqonistliyin olmaması
+C) hiperkaliemiya [DUZGUN]
+D) terapevtik dozalarda kumulasiyanın olmaması
+E) təsir müddətinin 12 saat davam etməsi
+
+=== Sual #186 ===
+Hamilələrdə BA müalicəsində hansı inhalyasion qlükokortikoid daha etibarlı hesab edilir?
+A) seretid
+B) flutikazon
+C) triamsinolon
+D) budesonid [DUZGUN]
+E) mometazon
+
+=== Sual #187 ===
+Bronxial astmanın patogenezində hansı amil iştirak etmir?
+A) bəlğəmin çətin xaric olması
+B) selik ifrazının çoxalması
+C) larinqospazm [DUZGUN]
+D) bronxların spazm
+E) bronxların selikli qişasının ödemi
+
+=== Sual #188 ===
+Bronxial astma üçün xarakter deyil.
+A) yapışqanlı,az miqdarda çətin ifraz olunan bəlğəm
+B) yayılmış quru vızıldayıcı və fitverici xırıltı
+C) ekspirator təngnəfəslik
+D) beta-adrenoblokatorların mənfi təsiri
+E) stridor tənəffüs [DUZGUN]
+
+=== Sual #189 ===
+Bronxial astma:
+A) ağciyərin interstisial toxumasının xroniki xəstəliyidir
+B) tənəffüs yollarının kəskin iltihabi xəstəliyidir
+C) tənəffüs yollarının xroniki iltihabi xəstəliyidir [DUZGUN]
+D) boğulma tutması ilə xarakterizə olunan sporadik xəstəlikdir
+E) ağciyərin birləşdirici toxumasının kəskin zədələnməsidir
+
+=== Sual #190 ===
+Bronxial astması olan xəstə hipertoniyadan,aritmiyadan əziyyət çəkirsə hansı preparatın verilməsi məqsədə uyğundur?
+A) bisoprolol
+B) lizinopril
+C) verapamil [DUZGUN]
+D) propranolol
+E) raunatin
+
+=== Sual #191 ===
+“Geterogen astma” konsepsiyası nəyə əsaslanır?
+A) Xəstəliyin müxtəlif endo- və fenotiplərinin olmasına [DUZGUN]
+B) Obstruktiv sindromun komponentlərinin üstünlüyünə
+C) Xəstəliyin ağırlıq dərəcəsinə
+D) Xəstəliyin patogenetik xüsusiyyətlərinə
+E) Yalnız klinik əlamətlər klasterinə
+
+=== Sual #192 ===
+Hava axınının fiksasiyalı məhdudluğu ilə keçən astma nə ilə əlaqəlidir?
+A) Sistemli steroidlərin istifadəsi ilə
+B) Digər allergiya ifadələri ilə
+C) Artıq bədən çəkisi ilə
+D) Tənəffüs yollarının modelləşməsi ilə [DUZGUN]
+E) Tənəffüs yollarında infeksiya mənşəli iltihabi proseslə
+
+=== Sual #193 ===
+Bronxların hiperreaktivliyi nədir?
+A) I tip allergik reaksiya
+B) Tənəffüs yollarının sağlam şəxslər üçün indifferent olan stimullara qarşı yüksək reaksiyası. [DUZGUN]
+C) İltihabi proses səbəbindən tənəffüs yollarının kəskin obstruksiyası
+D) Obstruktiv sindromla əlaqəli fiziki aktivliyin məhdudluğu
+E) Allergik komponentin üstünlüyü
+
+=== Sual #194 ===
+Birindən başqa preparatların hamısı astmanın patogenetik (bazisli) müalicəsində istifadə olunur
+A) İhalyasion steroidlər
+B) Leykotrien əleyhinə preparatlar
+C) Kromonlar
+D) Qısa müddətli antixolinergiklər [DUZGUN]
+E) Sistemli steroidlər
+
+=== Sual #195 ===
+Preparatlardan hansı bronxolitiklər qrupuna aid deyil?
+A) Atrovent
+B) Brikanil
+C) İndakaterol
+D) Fenoterol
+E) Siklesonid [DUZGUN]
+
+=== Sual #196 ===
+ACXOX-da AXOX- da bronx-ağciyər sisteminin hansı strukturları patoloji prosesə cəlb olunur?
+A) Parenximanın yalnız interstisiyası
+B) Yalnız bronxlar
+C) Parenxima bütövlüklə
+D) Bronxlar və ağciyər parenximası [DUZGUN]
+E) Plevra cəlb olunmaqla ağciyər parenximası
+
+=== Sual #197 ===
+ACXOX-un AXOX neçə ağırlıq dərəcəsi var?
+A) 2
+B) 3
+C) 6
+D) 5
+E) 4 [DUZGUN]
+
+=== Sual #198 ===
+ACXOX-un AXOX-un kəskinləşməsinin ən önəmli etioloji faktoru hansıdır?
+A) Siqaret tüstüsü
+B) Peşə zərərli təsirləri
+C) Kəskin pnevmoniya
+D) KRVİ və Qripp [DUZGUN]
+E) Hava pollyutantları
+
+=== Sual #199 ===
+ACXOX-un AXOX-un ağciyər komponentlərinə biri aid deyil
+A) Tənəffüs yollarının iltihabı
+B) Tənəffüs yollarının obstruksiyası
+C) Skelet əzələlərinin destruksiyası [DUZGUN]
+D) Mukosiliar disfunksiya
+E) Tənəffüs yollarının struktur dəyişiklikləri
+
+=== Sual #200 ===
+ACXOX-un Ağciyərlərin xroniki obstruktiv xəstəliyinin uzunmüddətli müalicəsində seçim bronxolitik hansıdır?
+A) Salmeterol
+B) Doksofillin
+C) İpratropium bromid
+D) Ventolin
+E) Tiotropium bromid [DUZGUN]
+
+=== Sual #202 ===
+Yaşı 65-dən yuxarı, polimorbid vəziyyəti və il ərzində 4 dəfədən artıq kəskinləşməsi olan AXOX-un növbəti kəskinləşməsində seçim antibakterial preparatlar hansıdır?
+A) Makrolidlər, aminoqlikozidlər
+B) Klassik ftorxinolonlar, nitrofuranlar
+C) β-laktam sıralı aminopenisillinlər, respirator ftorxinolonlar [DUZGUN]
+D) I-ci nəsi sefalosporinlər, tetrasiklinlər
+E) Sadə aminopenisillinlər, 15-üzvlü makrolidlər
+
+=== Sual #203 ===
+Yaşı 65-dən az, polimorbid vəziyyəti olmayan və il ərzində 4 dəfədən az sayda kəskinləşməsi olan AXOX-un növbəti kəskinləşməsində birinci sıralı antibakterial preparatlar hansıdır?
+A) Karbapenemlər
+B) Aminoqlikozidlər
+C) Respirator ftorxinolonlar
+D) III nəsil sefalosporinlər
+E) Aminopenisillinlər, bakterisid təsirli makrolidlər [DUZGUN]
+
+=== Sual #204 ===
+KRVİ-nın klinik sindromlarına biri aid deyil:
+A) Kataral
+B) Limfoadenopatik
+C) İntoksikasiya
+D) Obstruktiv
+E) Allergik [DUZGUN]
+
+=== Sual #205 ===
+Ağciyərlərin İnterstisial pnevmoniyasının səciyyələndirən xüsusiyyətlərinə biri aid deyil:
+A) Virus mənşəli olması
+B) Hüceyrə reaksiyasının olmaması
+C) Alveola daxili ekssudasiyanın olması [DUZGUN]
+D) Peribronxial toxumanın prosesə cəlb olunması
+E) Qan damarları divarının birləşdirici toxumasının prosesə cəlb olunması
+Izah: C əsas fərqi göstərir. B də dəqiq deyil, çünki interstisial hüceyrə infiltrasiyası mümkündür.
+
+=== Sual #206 ===
+Pnevmoniyanın diaqnostikasında mütləq aparılan müayinələrə hansı aid deyil?
+A) Rentgenoloji müayinələr (2 proeksiyada R-şəkil)
+B) Bəlğəmin ümumi və bakterioloji müayinəsi
+C) Sidiyin ümumi müayinəsi
+D) Fibrobronxoskopik müayinə [DUZGUN]
+E) Qanın biokimyəvi göstəricilərinin təyini
+
+=== Sual #207 ===
+M. pnevmoniya və Cl. Pnevmoniya mənşəli atipik pnevmoniyaların səciyyəvi xüsusiyyətlərinə biri aid deyil
+A) Qeyri-produktiv öskürək.
+B) Yuxarı tənəffüs yollarının zədələnməsi əlamətləri
+C) Bəlğəmli öskürək [DUZGUN]
+D) Tədricən başlanma
+E) Mialgiya, artralgiya
+
+=== Sual #208 ===
+Bir neçə həftə davam edən qeyri-produktiv öskürək, proqressivləşən təngənəfəslik, temperaturun artması(subfebril), PaO2 azalması və ikitərəfli interstisial infiltratlarla keçən iltihabi prosess hansı pnevmoniya üçün daha səciyyəvidir?
+A) Pnevmosist pnevmoniyası [DUZGUN]
+B) Ocaqlı pnevmoniya
+C) Aspirasion pnevmoniya
+D) Legionella pnevmoniyası
+E) Streptokokk pnevmoniyası
+
+=== Sual #209 ===
+Ağır və fəsadlarla keçən pnevmoniyanın müalicəsində taktikanın hansı az əhəmiyyətlidir?
+A) Disproteinemiyanın korreksiyası
+B) Mikrosirkulyasiyanın korreksiyası
+C) Dezintoksikasion terapiya
+D) Antioksidant terapiya
+E) Bronxolitik terapiya [DUZGUN]
+Izah: E bronxospazm göstərilmədikdə ehtimal olunan cavabdır. Digər köməkçi tədbirlərin də vahid əhəmiyyət sırası yoxdur.
+
+=== Sual #211 ===
+Bronxial astmanın qlükokortikoidlərlə sistem müalicəsinin ağırlaşmalarına aid deyil:
+A) Hiperqlikemiya
+B) Hipotoniya [DUZGUN]
+C) Osteoporoz
+D) Böyrəküstü vəzin disfunksiyası
+E) Arterial hipertenziya
+
+=== Sual #212 ===
+Ağciyər emfizemasına səciyyəvidir:
+A) Sərt tənəffüs
+B) Güclənmiş vezikulyar tənəffüs
+C) Zəifləmiş vezikulyar tənəffüs [DUZGUN]
+D) Vezikulyar tənəffüs
+E) Bronxial tənəffüs
+
+=== Sual #213 ===
+Bronxial astmada istifadə olunmur:
+A) İnhalyasion qlükokortikosteroidlər
+B) β2-aqonistlər
+C) β2-adrenoblokatorlar [DUZGUN]
+D) Xolinolitiklər
+E) Metilksantinlər
+
+=== Sual #215 ===
+Nozokomial pnevmoniyanın risk amillərindən deyil:
+A) Koma
+B) Metabolik asidoz
+C) Alkoqolizm
+D) Tütünçəkmə
+E) Dislipidemiya [DUZGUN]
+
+=== Sual #216 ===
+Nozokomial pnevmoniyanın tibbi manipulyasiyalarla bağlı risk amillərindən deyil:
+A) Şəkərli diabet [DUZGUN]
+B) Damardaxili kateterlərin istifadəsi
+C) Uzunmüddətli hospitalizasiya
+D) Endotraxeal intubasiya
+E) Nazoqastral zondun istifadəsi
+
+=== Sual #217 ===
+Bronxektaziya xəstəliyinin ən effektiv qeyri-medikamentoz müalicə metodudur:
+A) Tənəffüs gimnastikası
+B) Döş qəfəsinin massajı
+C) Plazmaferez
+D) Oksigenterapiya
+E) Postural drenaj [DUZGUN]
+
+=== Sual #219 ===
+Ağciyər arteriyasının tromboemboliyasının klinkini təzahürlərindən deyil:
+A) Taxikardiya və ritm pozğunluğu
+B) Döş qəfəsində ağrı
+C) Öskürək
+D) Təngnəfəslik
+E) Hipotermiya [DUZGUN]
+
+=== Sual #220 ===
+Obliterəedici bronxiolitin kardinal əlaməti hansıdır?
+A) Diffuz isti sianoz
+B) Az produktiv öskürək
+C) Krepitasiya
+D) Subfebril hərarət
+E) Proqressivləşən təngnəfəslik [DUZGUN]
+
+=== Sual #221 ===
+Qısatəsirli β-2 aqonistinə hansı preparat aiddir?
+A) İzadrin
+B) Salbutamol [DUZGUN]
+C) İntal
+D) Salmeterol
+E) Atrovent
+
+=== Sual #222 ===
+Aşağıdakılardan hansı aerozolun tərkibində M-xolinolitik mövcuddur?
+A) Bekotid
+B) Pulmikort
+C) Ventolin
+D) Ditek
+E) Berodual [DUZGUN]
+
+=== Sual #223 ===
+Xəstəxanadankənar pnevmoniyaların əsas törədicisi hansıdır?
+A) Pnevmokokk [DUZGUN]
+B) Stafilokokk
+C) Legionella
+D) Klebsiyella
+E) Hemofil çöpləri
+
+=== Sual #224 ===
+Hansı dərman preparatı inqalyasion kortikosteroidə aiddir?
+A) Salbutamol
+B) Salmeterol
+C) Flutikazon [DUZGUN]
+D) Natrium kromoqlikat
+E) İpratropium bromid
+
+=== Sual #225 ===
+Antileykotriyen dərman preparatlarına hansı aiddir?
+A) Omalizumab
+B) Formoterol
+C) Budesonid
+D) Tiotropium bromid
+E) Montelukast [DUZGUN]
+
+=== Sual #226 ===
+Bronxial astmanın bazis terapiyasında hansı qrup preparatlar istifadə olunmur?
+A) Antileykotriyenlər
+B) İnhalyasion qlükokortikosteroidlər
+C) Xolinolitiklər
+D) Antibiotiklər [DUZGUN]
+E) β2 aqonistlər
+
+=== Sual #227 ===
+Hansı dərman preparatı uzunmüddətli β2 aqonistinə aiddir?
+A) Salbutamol
+B) Ketotifen
+C) Salmeterol [DUZGUN]
+D) Terbutalin
+E) İpratropium bromid
+
+=== Sual #228 ===
+Hansı preparat bronxospastik təsir göstərmir?
+A) Leykotriyenlər
+B) Prostaqlandinlər
+C) Prednizolon [DUZGUN]
+D) Atenolol
+E) Histamin
+
+=== Sual #229 ===
+Atipik pnevmoniyanın törədiciləri hansılardır?
+A) Pnevmokokk, mikoplazma
+B) Xlamidiya, legionella [DUZGUN]
+C) Xlamidiya, hemofil çöp
+D) Pnevmokokk, stafilokokk
+E) Pnevmokokk, legionella
+
+=== Sual #230 ===
+Pnevmoniyanın həyat üçün təhlükəli ağırlaşması hansıdır?
+A) Miokardit
+B) Ekssudativ plevrit
+C) Perikardit
+D) Ağciyərin absesi
+E) İnfeksion-toksiki şok [DUZGUN]
+
+=== Sual #231 ===
+Vezikulyar tənəffüs nədir və harada eşidilir?
+A) Böyük bronxlar üzərində eşidilən tənəffüsdür
+B) Traxeya üzərində eşidilən tənəffüsdür
+C) Ağciyər toxuması üzərində eşidilən alveolyar tənəffüsdür [DUZGUN]
+D) Qırtlaq üzərində eşidilən tənəffüsdür
+E) Larinqotraxeal tənəffüsdür
+
+=== Sual #232 ===
+Əlavə tənəffüs küyü olan krepitasiya harada əmələ gəlir?
+A) Alveollarda [DUZGUN]
+B) Traxeyada
+C) Traxeya və bronxlarda
+D) Qırtlaqda
+E) Bronxlarda
+
+=== Sual #233 ===
+Plevral punksiya əsasən hansı nahiyyədən edilir?
+A) Arxa qoltuq altı xətt üzrə 9-cu qabırğa arası sahədən
+B) Arxa qoltuq altı xətt üzrə 6-cı qabırğa arası sahədən
+C) Arxa qoltuq altı xətt üzrə 5-ci qabırğa arası sahədən
+D) Orta qoltuq altı xətt üzrə 7 yaxud 8-ci qabırğa arası sahədən
+E) Arxa qoltuq altı xətt üzrə 7 yaxud 8-ci qabırğa arası sahədən [DUZGUN]
+Izah: E klassik anatomik cavabdır. Maye üçün punksiya nöqtəsi USM ilə seçilir. [26]
+
+=== Sual #234 ===
+Bronxial astma tutması zamanı aşağıdakılardan hansının istifadəsi tövsiyyə olunur?
+A) Uzun müddətli təsirə malik β2 aqonistlər
+B) Sedativ preparatlar
+C) Qısa təsirli inhalyasion β2 aqonistlər [DUZGUN]
+D) Antibiotiklər
+E) Mukolitiklər
+
+=== Sual #235 ===
+Bronxial astma tutması zamanı aşağıdakılardan hansının istifadəsi tövsiyyə olunur?
+A) Antibiotiklər
+B) Adrenalin
+C) Formoterol
+D) Salbutamol [DUZGUN]
+E) Sedativ preparatlar
+
+=== Sual #236 ===
+Metilksantinlərə aşağıdakılardan hansı aiddir?
+A) Flutikazon
+B) Montelukast
+C) Budesonid
+D) Teofillin [DUZGUN]
+E) Omalizumab
+
+=== Sual #237 ===
+Antileykotrien preparatlarına aşağıdakılardan hansı aiddir?
+A) Na kromolin
+B) Metilprednizolon
+C) Budesonid
+D) Montelukast [DUZGUN]
+E) Flutikazon
+
+=== Sual #238 ===
+Aşağıdakı β2 aqonistlərdən hansı uzun müddətli təsirə malikdir?
+A) Salbutamol
+B) Fenoterol
+C) Terbutalin
+D) Salmeterol [DUZGUN]
+E) Levalbuterol
+
+=== Sual #239 ===
+Antixolinergik preparatlara aşağıdakılardan hansı aiddir?
+A) İpratropium bromid [DUZGUN]
+B) Formoterol
+C) Salbutamol
+D) Hidrokortizon
+E) Aminofillin
+
+=== Sual #240 ===
+Bronxial astmanın müalicəsində istifadə edilən inhalyasion qlükokortikoidlərə aşağıdakılardan hansı aiddir?
+A) Fenoterol
+B) Beklometazon [DUZGUN]
+C) Salmeterol
+D) Natri kromolin
+E) Formoterol
+
+=== Sual #241 ===
+Dispnoe nədir?
+A) Ağır, çətinləşmiş tənəffüs [DUZGUN]
+B) Ventilyasiyanın artması ilə sürətli tənəffüs
+C) Aağırlaşmış sürətli tənəffüs
+D) Sürətli tənəffüs
+E) Aartmış metabolizmi təmin etmək üçün ventilyasiyanın çoxalması
+
+=== Sual #242 ===
+Kəskin öskürəyin davamı nə qədərdir?
+A) 6-8 həftə
+B) 1-2 ay
+C) 4-5həftə
+D) 3 həftəyə qədər [DUZGUN]
+E) 1 ay
+
+=== Sual #243 ===
+Xroniki öskürəyin davamı nə qədərdir?
+A) 8 həftədən çox [DUZGUN]
+B) 24 saatdan çox
+C) 1-2 həftə
+D) 3 gün
+E) 4 həftə
+
+=== Sual #244 ===
+Tənəffüs çatışmazlığının diaqnostikasında əsas üsul hansıdır?
+A) EKQ
+B) Qanda hemoqlobinin təyini
+C) Arterial qanın qaz tərkibinin təyini [DUZGUN]
+D) Qanda Fe təyini
+E) Stress testlər
+
+=== Sual #245 ===
+Taxipnoe nədir?
+A) Ventilyasiyanın artması ilə çətinləşmiş tənəffüs
+B) Sürətli tənəffüs [DUZGUN]
+C) Ağırlaşmış tənəffüs
+D) Artmış metabolizmi təmin etmək üçün ventilyasiyanın çoxalması
+E) Çətinləşmiş tənəffüs
+
+=== Sual #246 ===
+Ağciyər arteriyasının tromboemboliyası zamanı trombun əsas mənbəyi haradır?
+A) Ürəyin sol boşluqları
+B) Böyük arteriyalar
+C) Aşağı boş vena sistemi [DUZGUN]
+D) Ürəyin sağ və sol boşluqları
+E) Yuxarı ətraflraın damarları
+
+=== Sual #247 ===
+Ağciyər arteriyasının massiv tromboemboliyası zamanı damar yatağının neşə faizi tutulmuş olur?
+A) 25%
+B) 50-75% [DUZGUN]
+C) 10-20%
+D) 20%
+E) 20-30%
+Izah: Bu, köhnə anatomik təsnifatdır. Müasir yüksək risk qiymətləndirilməsində hemodinamik qeyri-sabitlik əsasdır. [4]
+
+=== Sual #248 ===
+Ağciyər arteriyasının tromboemboliyası zamanı əsas klinik simptomlar hansılardır?
+A) Təngnəfəslik, döş qəfəsində ağrı [DUZGUN]
+B) Bədən hərarətinin kəskin qalxması
+C) Döş qəfəsində emosional gərginliklə əlaqədar ağrı
+D) Bradikardiya
+E) Döş qəfəsində fiziki gərginliklə əlaqədar yanğı hisii
+
+=== Sual #249 ===
+Ağciyər arteriyasının tromboemboliyası zamanı antikoaqulyantların təyin rejimi necədir?
+A) Yalnız parenteral
+B) Yalnız peroral
+C) Parenteral sonra peroral [DUZGUN]
+D) Parenteral sonra antiaqreqantlar
+E) Antikoaqulyantlar təyin olunmur
+Izah: C klassik sxemdir. Bəzi preparatlarla, o cümlədən rivaroksabanla, müalicəyə birbaşa ağızdan başlamaq mümkündür. [31]
+
+=== Sual #250 ===
+Ağciyər arteriyasının tromboemboliyası zamanı ürəyin əsasən hansı hissəsinin disfunksiyası qeyd olunur?
+A) Sol qulaqcıq
+B) Hər iki qulaqcıq
+C) Sağ boşluqlar [DUZGUN]
+D) Sol boşluqlar
+E) Sol mədəcik
+
+=== Sual #251 ===
+Ağciyər arteriyasının tromboemboliyası zamanı istifadə olunan yeni oral antikoaqlyant hansıdır?
+A) Rivaroksaban [DUZGUN]
+B) Fondaparinuks
+C) Heparin
+D) Klopidiqrel
+E) Aspirin
+
+=== Sual #252a ===
+Ağciyər arteriyasının tromboemboliyası zamanı sağ mədəciyin disfunksiyasını təyin etmək üçün hansı müayinə üsulu tövsiyə olunur?
+A) Q qanda D-dimerin təyini
+B) EKQ
+C) Doppler-exokardioqrafiya [DUZGUN]
+D) Rentgen müayinsə
+E) Ağciyərlərin ssintiqrafiyası
+
+=== Sual #252b ===
+Xroniki tənəffüs çatışmazlığı nəticəsində ürək-damar sistemində ən çox inkişaf edən ağırlaşma hansıdır?
+A) Dislipidemiya
+B) Sağ mədəciyin hipetrofiya və yüklənməsi [DUZGUN]
+C) Hipertrofik kardiomiopatiya
+D) Arterial hipertenziya
+E) Arterial hipotenziya
+
+=== Sual #253 ===
+Ağciyər ürəyinin xarakter rentgenoloji əlaməti hansıdır?
+A) Ağciyərlərdə ocaqlı dəyişikliklərin aşkar olunması
+B) Sol qulaqcıq hesabına ürəyin sola genişlənməsi
+C) Sağ kameralar hesabına ürəyin sağa genişlənməsi [DUZGUN]
+D) Ağciyərlərdə patoloji kölgəliklərin aşkar olunması
+E) Sol mədəcik hesabına ürəyin sola genişlənməsi
+
+=== Sual #254 ===
+Ağciyər hipertenziyası zamanı ağciyər arteriyasında orta təzyiq neçədir?
+A) 15-20 mmHg
+B) 10-15 mmHg
+C) 25 mmHg-dan çox [DUZGUN]
+D) 10 mmHg
+E) 25 mmHg-dan az
+Izah: C köhnə meyara ən yaxındır. Əvvəlki hədd ≥25 mm civə sütunu idi. Hazırda istirahətdə orta ağciyər arteriyası təzyiqinin >20 mm civə sütunu olması əsas götürülür. [14]
+
+=== Sual #255 ===
+Xırda bronxların spazmı zamanı hansı növ təngnəfəslik qeyd olunur?
+A) İnspirator təngnəfəslik
+B) Kussmaul tənəffüsü
+C) Çeyn-Stoks tənəffüsü
+D) Ekspirator təngnəfəslik [DUZGUN]
+E) Stridoroz tənəffüs
+
+=== Sual #256 ===
+Hidrotoraks zamanı hansı perkutor səs qeyd olunur?
+A) Qutu səsi
+B) Küt və ya kütləşmiş [DUZGUN]
+C) Aydın
+D) Kütləşmiş timpanitlə
+E) Timpanik
+
+=== Sual #257 ===
+Ekssudativ plevrit və ya hidrotorks zamanı hansı növ təngnəfəslik qeyd olunur?
+A) Çeyn-Stoks tənəffüsü
+B) Stridoroz tənəffüs
+C) Ekspirator təngnəfəslik
+D) İnspirator təngnəfəslik [DUZGUN]
+E) Kussmaul tənəffüsü
+
+=== Sual #258 ===
+Ekksudativ plevrit və ya hidrotoraks zamanı ağciyərlərin auskultasiyası zamanı nə eşidilir?
+A) Amforik tənəffüs
+B) Sərt tənəffüs
+C) Zəifləmiş və ya zəifləmiş vezikulyar tənəffüs [DUZGUN]
+D) Qarışıq bronxovezikulya tənəffüs
+E) Bronxizl tənəffüs
+
+=== Sual #259 ===
+Bronxla əlaqəsi olan nazik divarlı boşluq zamanı hansı tənəffüs küyü eşidilir?
+A) Zəifləmiş tənəffüs
+B) Bronxial tənəffüs
+C) Sərt tənəffüs
+D) Qarışıq bronxovezikulyar tənəffüs
+E) Amforik tənəffüs [DUZGUN]
+
+=== Sual #261 ===
+Hansı müayinə zamanı plevra boşluğunun baxışı aparılır?
+A) Termoqrafiya
+B) Bronxoskopiya
+C) Flüroqrafiya
+D) Torakoskopiya [DUZGUN]
+E) Rentgenoskopiya
+
+=== Sual #262 ===
+Hansı müayinə metodu müalicə məqsədilə istifadə olunur?
+A) Bronxoqrafiya
+B) Kompyuter tomoqrafiyası
+C) PET
+D) Bronxoskopiya [DUZGUN]
+E) USM
+
+=== Sual #263 ===
+Qan hayxırmasının differensial diaqnostikasını aparılması zamanı hansı müayinə metodu daha önəmlidir?
+A) Bronxoqrafiya
+B) Flüroqrafiya
+C) Bronxial angioqrafiya
+D) Rentgenoqrafiya [DUZGUN]
+E) Termoqrafiya
+Izah: D ilkin görüntüləmə üçün uyğundur. Qanaxmanın mənbəyini araşdırmaq üçün KT-angioqrafiya lazım ola bilər.
+
+=== Sual #264 ===
+Aşağıda sadalanan hansı müayinə ağciyər şişlərinin diaqnostikasında daha informativdir?
+A) USM
+B) Termoqrafiya
+C) Kompyuter tomoqrafiyası [DUZGUN]
+D) Flüroqrafiya
+E) Rentgenoqrafiya
+
+=== Sual #266 ===
+Aşağıda sadalanan hansı müayinə ağciyər patologiyaları zamanı ən informativdır?
+A) Rentgenoskopiya
+B) Rentgenoqrafiya
+C) MRT
+D) Kompüter tomoqrafiyası [DUZGUN]
+E) USM
+
+=== Sual #267 ===
+Aşağıda sadalanan hansı xəstəlik zamanı USM daha informativ və önəmli sayılır?
+A) Ağciyərlərin xroniki obstruktiv xəstəlikləri
+B) Ağciyərlərin şişləri
+C) Pnevmoniya
+D) Plevritlər [DUZGUN]
+E) Bronxoektatik xəstəlik
+
+=== Sual #268 ===
+Hansı müayinə metodu zamanı bədən istiliyinin registrasiyası vasitəsilə patoloji proseslər təyin edilə bilər?
+A) Termoqrafiya [DUZGUN]
+B) Pozitiv stintiqrafiya
+C) Radiopulmonoqrafiya
+D) Flüroqrafiya
+E) Maqnit-rezonans tomoqrafiyası
+
+=== Sual #269 ===
+Aşağıda sadalanan hansı müayinə metodu iki müayinədən ibarətdir?
+A) Bronxial angioqrafiya
+B) Kompyuter tomoqrafiyası
+C) PET/KT [DUZGUN]
+D) MRT
+E) Angiopulmonoqrafiya
+
+=== Sual #270 ===
+Pasiyentin fizikal müayinəsi nədən başlamalıdır?
+A) Auskultasiya
+B) Perkussiya
+C) Baxış [DUZGUN]
+D) Palpasiya
+E) Laborator müayinələr
+
+=== Sual #271 ===
+Fizikal müayinə üsullarına hansılar aiddir?
+A) Baxış, EKQ
+B) Palpasiya, perkussiya [DUZGUN]
+C) Auskultasiya, laborator müayinə
+D) Palpasiya, ultrasəs müayinəsi
+E) Perkussiya, ExoKQ
+
+=== Sual #272 ===
+Fizikal müayinə hansı ardıcıllıqla aparılmalıdır?
+A) Perkussiya, palpasiya, baxış, auskultasiya
+B) Baxış, palpasiya, perkussiya, auskultasiya [DUZGUN]
+C) Baxış, auskultasiya, perkussiya, laborator müayinələr
+D) Perkussiya, palpasiya, auskultasiya, baxış
+E) Palpasiya, baxış, auskultasiya
+
+=== Sual #273 ===
+Tənəffüs hərəkətlərinin sayı dəqiqədə neçə dəfə olmalıdır?
+A) 16-dan az
+B) 20-dən çox
+C) 20-25 dəfə
+D) 25-dən çox
+E) 16-20 dəfə [DUZGUN]
+
+=== Sual #274 ===
+Qanhayxırma və/və ya səsin gərləşməsi aşağıdakılardan hansı patologiya üçün daha xarakterdir?
+A) Ağ ciyər ödemi
+B) Mitral stenoz [DUZGUN]
+C) Krupoz pnevmoniya
+D) Ağ ciyər emfizeması
+E) Broxoektaziya xəstəliyi
+
+=== Sual #275 ===
+Tənəffüs yollarının yad cisimlə obstruksiyası zamanı hansı yardım üsulundan istifadə olunur?
+A) Heymlik manevri [DUZGUN]
+B) Safar üsulu
+C) Makintoş
+D) Sellik
+E) Miller
+
+=== Sual #276 ===
+Gərginlik pnevmotoraksı zamanı həkimin taktikası necə olmalıdır?
+A) Sağ körpücüküstü nahiyədə punksiya
+B) 7 - 8 - ci qabırğa arasında punksiya
+C) 2 - ci qabırğa arasında punksiya
+D) Sol körpücüküstü nahiyədə punksiya
+E) 4 - cü qabırğa arasında punksiya [DUZGUN]
+Izah: E müasir yanaşmaya uyğundur. MSD orta qoltuqaltı xətt üzrə IV və ya V qabırğaarası sahəni göstərir. Köhnə testlərdə C də qəbul edilib. Giriş xətti göstərilmədiyindən sual natamamdır. [36]
+
+=== Sual #277 ===
+Normada plevral boşluqda hansı təzyiq müşahidə edilir?
+A) 0-dan aşağı
+B) 0 – a bərabər
+C) Atmosfer təzyiqindən bir qədər yuxarı təzyiq
+D) Atmosfer təzyiqinə bərabər
+E) Atmosfer təzyiqdən bir qədər aşağı təzyiq [DUZGUN]
+
+=== Sual #278 ===
+Qanhayxırma nədir?
+A) Qan qarışığı, o cümlədən mikroskopik qan qarışmış bəlğəmli öskürək simptomu
+B) İstənilən miqdarda təmiz və ya dəyişilmiş qanın öskürəklə xaric olması [DUZGUN]
+C) Bəlğəmlə təmiz halda 50 ml - ə qədər qanın xaric olması
+D) Bəlğəmdə yalnız yeni eritrositlərin tapılması
+E) Sutka ərzində 300 ml - ə qədər yeni və /və ya dəyişilmiş qanın öskürəklə xaric olması
+
+=== Sual #279 ===
+Ağciyər arteriyasının tromboemboliyasının əsas risk faktorlarına nə aiddir?
+A) Bədxassəli şişlər, hamiləlik, piylənmə [DUZGUN]
+B) Əməliyyatlar, travma, səyrici aritmiya
+C) Şəkərli diabet, soyuqdəymə
+D) Xoşxassəli şişlər, şəkərli diabet I tip, siqaret çəkmə
+E) Ürək çatışmazlığı, sepsis, spirtli içkilər
+
+=== Sual #280 ===
+Astmatik statusun II mərhələsi üçün nə xarakter deyil?
+A) Apatiya
+B) Kəskin təngnəfəslik
+C) Lal ağciyər
+D) Dəri və selikli qişaların sianozu
+E) Sərt tənəffüs, yayılmış quru xırıltılar [DUZGUN]
+
+=== Sual #281 ===
+Qabırğaların sınığı zamanı fiksə edici sarğı niyə əks göstərişdir?
+A) Kəskin ağrı ilə müşayiət olunur
+B) Döş qəfəsində tənəffüs hərəkətlərini məhdudlaşdırır [DUZGUN]
+C) Ürəyin ritmik fəaliyyətini pozur
+D) Ağciyərlərin zədələnməsinə şərait yaradır
+E) Xəstənin daşınması çətinləşir
+
+=== Sual #283 ===
+Xəstəxanadan kənar pnevmoniyalı xəstənin intensiv terapiya blokunda müalicəsinə göstəriş hansıdır?
+A) Vazopressorlarla müalicəyə ehtiyac olan septiki şok vəziyyəti [DUZGUN]
+B) leykositoz
+C) Hərarətin normadan artıq olması
+D) Tənəffüsün sayının < 30 olması
+E) 1 payın zədələnməsi
+
+=== Sual #284 ===
+Bronxial astma simptomlarını qısa müddətdə yüngülləşdirən qısa müddətli təsirə malik beta 2 aqonistlərə hansı aiddir?
+A) Formoterol
+B) Salmeterol
+C) Flutikazon
+D) Salbutamol [DUZGUN]
+E) Natri kromolin
+
+=== Sual #285 ===
+Bronxial astma simptomlarını qısa müddətdə yüngülləşdirən antixolinergik preparat hansıdır?
+A) İpratropium bromid [DUZGUN]
+B) Fenoterol
+C) Terbutalin
+D) Montelukast
+E) Aminofillin
+
+=== Sual #286 ===
+Bronxial astma simptomlarını qısa müddətdə yüngülləşdirən teofillin qrup preparata hansı aiddir?
+A) Beklometazon
+B) Budesonid
+C) Aminofillin [DUZGUN]
+D) Oksitropium bromid
+E) Metilprednizolon
+Izah: Aminofillin metilksantindir. Kəskin astmada rutin ilk seçim deyil. [12]
+
+=== Sual #287 ===
+Metilksantin qrupuna aid olan preparatların təsir mexanizminə hansı aiddir?
+A) Tənəffüs mərkəzinin aktivliyini azaldır
+B) Azan sinirinin təsirini blokada edir
+C) Antigenlə antitelin birləşməsinə mane olur
+D) Adenilatsiklaza fermentinin aktivliyini artırır
+E) Fosfodiesteraza fermentini blokada edir [DUZGUN]
+
+=== Sual #288 ===
+β-Adrenostimulyator qrupuna aid olan preparatların təsir mexanizminə hansı aiddir?
+A) Fosfodiesteraza fermentini blokada edir
+B) Azan sinirinin təsirini blokada edir
+C) Adenilatsiklaza fermentinin aktivliyini artırır [DUZGUN]
+D) Tənəffüs mərkəzinin aktivliyini ləngidir
+E) Antigenlə antitelin birləşməsinə mane olur
+
+=== Sual #289 ===
+İdiopatik interstisial pnevmoniyaya hansı aid deyil?
+A) Qeyri spesifik interstisial pnevmoniya
+B) Nozokomial pnevmoniya [DUZGUN]
+C) Deskvamatoz interstisial pnevmoniya
+D) İdiopatik ağciyər fibrozu
+E) Limfositar interstisial pnevmoniya
+
+=== Sual #290 ===
+Təngnəfəsliyi aradan qaldıran preparatlar qrupuna hansı aid deyil?
+A) Antixolinergik preparatlar
+B) β1 və β2 – adrenostimulyatorlar
+C) β - adrenoblokatorlar [DUZGUN]
+D) Metilksantinlər
+E) β2 - aqonistlər
+
+=== Sual #291 ===
+Bronxial obstruksiyanın geriyədönməz komponentinə hansı aiddir?
+A) Bronxların selikli qişasının ödemi
+B) Bronx mənfəzinin stenozu və obliterasiyası [DUZGUN]
+C) Bronxların selikli qişasının iltihabı
+D) Bronxların spazmı
+E) Bronxların mukosiliar aparatının funksiyasının pozulması
+
+=== Sual #292 ===
+Bəlğəm ifrazının çətinləşməsi nədən asılı deyil?
+A) Bəlğəmin özlülüyünün artmasından
+B) Bəlğəmin tənəffüs yollarının divarına yapışmasının artmasından
+C) Orqanizmin susuzlaşması zamanı bəlğəmin dehidrotasiyasından
+D) Kulçitski hüceyrələrinin sayının artmasından [DUZGUN]
+E) Qədəhəbənzər hüceyrələrinin sayının artmasından
+
+=== Sual #293 ===
+Eksudatla dolmuş alveolaların divarı nəfəsalmanın sonunda bir-birindən aralandıqda auskultasiyada eşidilən səs necə adlanır?
+A) Quru xırıltı
+B) Plevranın sürtünmə küyü
+C) Bronxofoniya
+D) Fitvari quru xırıltı
+E) Krepitasiya [DUZGUN]
+
+=== Sual #294 ===
+Bəlğəmin analizində hansı elementlərin tapılması ağciyər toxumasının destruktiv xəstəliyinin olmasını göstərir?
+A) Kurşman spiralları
+B) Eritrositlər
+C) Şarko - Leyden kristalları
+D) Leykositlər
+E) Elastik əzələ lifləri [DUZGUN]
+Izah: Burada ağciyər toxumasının elastik lifləri nəzərdə tutulur. “Əzələ” sözü artıqdır.
+
+=== Sual #295 ===
+Bəlğəmin analizində hansı elementlərin tapılması ağciyərlərdə obstruktiv sindromun olmasını göstərir?
+A) Şarko - Leyden kristalları
+B) Kurşman spiralları [DUZGUN]
+C) Elastik əzələ lifləri
+D) Eritrositlər
+E) Leykositlər
+
+=== Sual #296 ===
+Sarkoidoz kimlərdə daha çox rast gəlir?
+A) Qadınlarda klimaks dövründə
+B) Yaşlı şəxslərdə
+C) 20 - 40 yaşlı şəxslərdə [DUZGUN]
+D) Yeniyetmələrdə
+E) Uşaqlarda
+
+=== Sual #297 ===
+Hansı ferment çatışmazlığı emfizemaya səbəb olur?
+A) Laktatdehidrogenaza
+B) Fosfodiesteraza
+C) Kreatinfosfokinaza
+D) α - 1 antitripsin [DUZGUN]
+E) Adenilatsiklaza
+Izah: α1-antitripsin özü ferment deyil, proteaza inhibitorudur.
+
+=== Sual #298 ===
+Pnevmokok pnevmoniyası üçün nə xarakterik deyil?
+A) Leykositoz
+B) Hərarətin yüksəlməsi
+C) Krepitasiya
+D) Residivləşən titrətmə [DUZGUN]
+E) Kəskin başlanğıc
+
+=== Sual #299 ===
+Stafilokok pnevmoniya üçün nə xarakterik deyil?
+A) Krepitasiya
+B) Residivləşən titrətmə
+C) Hərarətin yüksəlməsi
+D) Cüzi intoksikasiya əlamətləri [DUZGUN]
+E) Ağciyərlərdə destruktiv dəyişikliklər
+
+=== Sual #300 ===
+ACXOX olan arterial hipertenziyalı xəstələrin müalicəsində aşağıdakı preparatlardan hansı seçim preparatı sayılır?
+A) Ca ++ antaqonistləri [DUZGUN]
+B) AÇFİ
+C) β - blokatorlar
+D) Nitratlar
+E) Diuretiklər
+
+=== Sual #301 ===
+Qudpasçer sindromunun müalicəsinə nə daxil deyil?
+A) Qlükokortikoidlər
+B) Hemodializ
+C) Antibiotiklər [DUZGUN]
+D) Plazmaferez
+E) İmmunosupressorlar
+
+=== Sual #302 ===
+Hiperpnoe nədir?
+A) Tənəffüsün olmaması
+B) Ağciyərlərin hipoventilyasiyası
+C) Dərinləşmiş tənəffüs [DUZGUN]
+D) Tezləşmiş tənəffüs
+E) Tənəffüsün azalması
+
+=== Sual #303 ===
+Hansı kliniki vəziyyət kəskin hipoksemik tənəffüs çatışmazlığı ilə nəticələnmir?
+A) Massiv hemotransfuziyalar
+B) İdiopatik interstisial pnevmoniyalaridiopatik pulmonar fibroz
+C) Qudpasçer sindromu
+D) Kəskin bronxit [DUZGUN]
+E) Ağciyərlərin kardiogen ödemi
+
+=== Sual #304 ===
+Ağciyər mikozunun törədicisi hansıdır?
+A) İdtidailər
+B) Aspergillalar [DUZGUN]
+C) Bakteriyalar
+D) Viruslar
+E) Rikketsiyalar
+
+=== Sual #305 ===
+Bronxiolit nədir?
+A) Parenximanın zədələnməsi
+B) İri kalibrli bronxların iltihabı
+C) Orta kalibrli bronxların iltihabı
+D) Terminal və respirator bronxiolların iltihabı [DUZGUN]
+E) Yuxarı tənəffüs yollarının iltihabı
+
+=== Sual #306 ===
+Ağciyər arteriyasının tromboemboliyası zamanı tromb daha çox hansı mənbədən əmələ gəlir?
+A) Aşağı ətrafın dərin venaları [DUZGUN]
+B) Sol mədəcik
+C) Yuxarı ətrafın dərin venaları
+D) Sol qulaqcıq
+E) Aşağı ətrafın səthi venaları
+
+=== Sual #307 ===
+Bronxial astmalı hamilə qadınlara aşağıdakı preparatlardan hansının istifadəsi tövsiyə edilmir?
+A) Leykotrien reseptorlarının antoqonistləri [DUZGUN]
+B) β2 - reseptorların aqonistləri
+C) Budesonid
+D) Beklametazon
+E) Kromoqlisiy turşusu preparatları
+Izah: A köhnə test məntiqinə uyğundur. Müasir NICE tövsiyəsinə görə astmaya nəzarət üçün zəruri leykotrien reseptoru antaqonisti hamiləlik səbəbilə dayandırılmamalıdır. Universal qadağa yoxdur. [18]
+
+=== Sual #308 ===
+Hansı preparat bronxial astma zamanı tutmaları dərhal aradan qaldırmır?
+A) Seretid [DUZGUN]
+B) Berodual
+C) Formoterol
+D) Berotek
+E) Aminofillin
+
+=== Sual #310 ===
+Aşağıda qeyd olunanlardan hansı bronxial astmanın diaqnostikasında mühüm rol oynamır?
+A) Histaminlə bronxoprovokasiya testi
+B) Fiziki yük bronxoprovokasiya testi
+C) Veloerqometriya [DUZGUN]
+D) Spirometriya
+E) Pikfluometriya
+
+=== Sual #312 ===
+Aşağıdakı amillərdən hansı bronxial astma tutmasını törətmir?
+A) Adrenoreseptorların fəallaşması [DUZGUN]
+B) Heyvanların tükü
+C) Dərman qəbulu
+D) Kimyəvi qıcıqlandırıcı maddələr
+E) Sürətli tip allergiyaBitki tozcuqları
+Izah: A-da β2-reseptorların aktivləşməsi nəzərdə tutulursa, bronxlar genişlənir.
+
+=== Sual #313 ===
+Bronxial astmanın müalicəsində istifadə olunmayan preparat hansıdır?
+A) Proteolitik fermentlər [DUZGUN]
+B) İntalbronxodilatatorlar
+C) Kalsium antoqonistləri
+D) Qlükokortikoidlər
+E) Ketotifen
+Izah: A ehtimal olunan cavabdır. Kalsium antaqonistləri də astmanın standart müalicəsinə daxil deyil.
+
+=== Sual #314 ===
+Bronxial astmanın müalicəsində hansı preparat bronxspastik təsir göstərir?
+A) İntalformoterol
+B) Obzidan [DUZGUN]
+C) Seretid
+D) MetopridMetipred
+E) Prednizolon
+
+=== Sual #315 ===
+Xəstə Həsənov bronxial astma ilə yanaşı, hipertoniya xəstəliyindən də əziyyət çəkir. Belə halda xəstəyə aşağıdakı preparatlardan hansını təyin etmək lazımdır?
+A) Raunatin
+B) Propranalol
+C) Nebivalol
+D) İzosorbid 5 - mononitrat
+E) Amlodipin [DUZGUN]
+
+=== Sual #316 ===
+Ağciyərlər üzərində fitvari xırıltının eşidilməsi hansı patoloji proses üçün xarakter əlamətdir?
+A) Plevra boşluğunda mayenin olması
+B) Ağciyər toxumasının bərkiməsi
+C) Bronxkeçiriciliyinin pozulması [DUZGUN]
+D) Ağciyərlərdə boşluq olması
+E) Ağciyərlərdə havanın çox olması
+
+=== Sual #317 ===
+Bronxial astma tutması zamanı xəstələrin əsas ölüm səbəbi hansıdır?
+A) Bronxların selikli qişasının generalizə olunmuş ödemi
+B) Ağciyərlərin kəskin şişməsi Ağciyərlərin emfizeması
+C) Generalizə olunmuş bronxospazm
+D) Ağciyər ödemi
+E) Bronx mənfəzinin özlü sekretlə generalizə olunmuş tutulması [DUZGUN]
+
+=== Sual #318 ===
+63 yaşlı xəstədə ÜİX, hipertoniya və aspirin formalı bronxial astma olduğu zaman arterial təzyiqin nəzarəti üçün sadalanan hansı preparatdan istifadə etmək məsləhət deyil?
+A) İzosorbid dinitrat
+B) Propranolol [DUZGUN]
+C) Nifedepin
+D) Eufillin
+E) Kaptopril
+
+=== Sual #319 ===
+Bronxial astma zamanı inhalyasiya formalı β2 adrenomimetikləri istifadə edən zaman yadda saxlamaq lazımdır:
+A) Qlükokortikosteroidlərlə birlikdə istifadə etmək məsləhət görülmür
+B) Yalnız bronxial obstruksiya olduqda təyin etmək lazımdır [DUZGUN]
+C) Effekt olmadıqda dozanı tədricən artırmaq lazımdır
+D) Tam remissiya dövründə kəskinləşmənin profilaktikası məqsədilə göstərişdir
+E) Ardıcıl olaraq 3-5 gündən artıq təyin etmək məsləhət görülmür
+Izah: B qısatəsirli simptomatik preparat nəzərdə tutulduqda ən yaxın cavabdır. Bütün β2-aqonistlərə aid ümumi qayda deyil.
+
+=== Sual #320 ===
+Atopik bronxial astma diaqnozunun qoyulmasında vacib olan müayinə hansıdır?
+A) Döş qəfəsinin rentgenoskopiyası
+B) Allergenlərlə dəri sınağı [DUZGUN]
+C) Bəlğəmin əkilməsi
+D) Bronxoskopiya
+E) Qanda T və B limfositlərin təyin edilməsi
+
+=== Sual #321 ===
+Bronxodilatatorlara aiddir:
+A) Selektiv β1 – adrenostimulatorlar
+B) Antibiotiklər
+C) Spazmolitiklər
+D) Selektiv β2 – adrenostimulatorlar, xolinolitiklər və ksantinlər [DUZGUN]
+E) Ksantinlər Montelukast
+
+=== Sual #323 ===
+Sisteinil reseptorlarının blokatorlarının təsir mexanizminə hansı aid deyil?
+A) Bronxların saya əzələlərinin boşalması
+B) Eozinofillərin xemotaksisini azaldır
+C) Mukosiliar klirensə müsbət təsir
+D) Öskürək mərkəzinin aktivləşməsi [DUZGUN]
+E) Qan damarlarının keçiriciliyinin və seliyin hipersekresiyasının azalması
+
+=== Sual #324 ===
+Antileykotriyen preparatlar qrupuna aşağıdakılardan hansı daxil deyil?
+A) Ketotifen [DUZGUN]
+B) Zafirlukast
+C) Qenleuton
+D) Zileuton
+E) Montelukast
+
+=== Sual #325 ===
+M-xolinoreseptorları blokada etməklə bronxları genəldir:
+A) Tiotropium bromid [DUZGUN]
+B) Salmeterol
+C) Montelukast
+D) Rekombinant Alfa-DNTaza
+E) Nedokromil- natrium
+
+=== Sual #326 ===
+Bronxektaziya xəstəliyinin ən effektiv qeyrimedikamentoz müalicə metodu hansı hesab olunur?
+A) Oksigenterapiya
+B) Döş qəfəsinin massajı
+C) Plazmaferez
+D) Tənəffüs gimnastikası
+E) Postural drenaj [DUZGUN]
+
+=== Sual #327 ===
+Xəstə 20 ildir ki, ağ ciyərlərin xroniki obstruktiv xəstəliyində əziyyət çəkir. Son günlər irinli bəlğəm ifrazı, hərarətin 38,2 dərəcəyə qədər yüksəlməsi, təngnəfəsliyin artması qeyd olunur. Kəskinləşmənin müalicəsi üçün hansı antibiotik məsləhətdir?
+A) Amoksisillin [DUZGUN]
+B) Salmeterol
+C) Eritromisin
+D) Gentamisin
+E) İpratropium bromid
+
+=== Sual #329 ===
+Ağ ciyər arteriyasının tromboemboliyasının klininiki təzahürlərinə hansı aid deyil?
+A) Hipotermiya [DUZGUN]
+B) Taxikardiya və ritm pozğunluğu
+C) Öskürək
+D) Döş qəfəsində ağrı
+E) Təngnəfəslik
+
+=== Sual #330 ===
+Ağ ciyər arteriyasının tromboemboliyası hansı xəstəliklə diferensial diaqnostika tələb etmir?
+A) Miokard infarktı
+B) Xroniki bronxit [DUZGUN]
+C) Xondrit
+D) Pnevmoniya
+E) Perikardın tamponadası
+
+=== Sual #332 ===
+Obliterəedici bronxiolitin kardinal əlaməti hansıdır?
+A) Az produktiv öskürək
+B) Proqressivləşən təngnəfəslik [DUZGUN]
+C) Subfebril hərarət
+D) Krepitasiya
+E) Diffuz isti sianoz
+
+=== Sual #333 ===
+Aşağıda sadalanan xəstəliklərdən biri Lefqren və Heerfordt-Valdenstrem sindromları ilə müşahidə oluna bilər:
+A) Limfoqranulomatoz
+B) Ağ ciyər vaskuliti
+C) Sarkoidoz [DUZGUN]
+D) Qistiositoz X
+E) Bronxiolit
+
+=== Sual #334 ===
+İdiopatik ağciyər fibrozun iltihabəleyhinə müalicəsinə aid deyil
+A) Qlukokortikosteroidlər +Azatioprin
+B) Qlukokortikosteroidlər
+C) QSİƏ preparatları [DUZGUN]
+D) Tsiklofosfamid + azatiopirin
+E) Azatioprin
+Izah: C tarixi təsnifata aiddir. Digər immunosupressiv sxemlər də stabil idiopatik ağciyər fibrozunda standart deyil. [17]
+
+=== Sual #335 ===
+Hansı kliniki vəziyyət kəskin hipoksemik tənəffüs çatışmazlığının səbəbinə aid deyil?
+A) Ağ ciyərlərin kardiogen ödemi
+B) Pnevmoniya
+C) Atelektaz
+D) Ağ ciyərlərin xroniki obstruktiv xəstəliyi [DUZGUN]
+E) Kəskin respirator distress - sindrom
+
+=== Sual #336 ===
+Hansı kliniki vəziyyət kəskin hiperkapnik tənəffüs çatışmazlığının səbəbinə aid deyil?
+A) Piylənmə
+B) Ağ ciyərlərin kardiogen ödemi [DUZGUN]
+C) Kifoskolioz
+D) Astmatik status
+E) Ağ ciyərlərin xroniki obstruktiv xəstəliyinin ağır kəskinləşməsi
+
+=== Sual #337 ===
+Ağciyərlərin xroniki obstruktiv xəstəliyinin kəskinləşməsi zamanı təcili yardım şöbəsinə hospitalizasiyaya göstəriş deyil?
+A) Artan hiperkapniya (PaCO2>70 мм рт.ст.)
+B) Hərarətin yüksəlməsi [DUZGUN]
+C) İlkin təcili terapiyaya davamlı ağır dispnoe
+D) Persistəedən və proqressivləşən hipoksemiya (PaO2<50 мм рт.ст.)
+E) Huşun pozulması
+
+=== Sual #338 ===
+Ağ ciyərlərin xroniki obstruktiv xəstəliyinin kəskinləşməsi fonunda yaranan kəskin tənəffüs çatışmazlığının müalicə prinsiplərinə aid deyil?
+A) Oksigenterapiya
+B) Antixolinergik preparatlar
+C) İnhalyasion β2-aqonistlər
+D) Antileykotriyen preparatlar [DUZGUN]
+E) Qlükokortikosteroidlər
+
+=== Sual #339 ===
+Qeyri kardiogen ağ ciyər ödemi zamanı hansı qrup preparatları istifadə olunmur?
+A) Antioksidantlar
+B) Surfaktantlar
+C) Vazopressorlar
+D) Xolinolitiklər [DUZGUN]
+E) Antibiotiklər
+Izah: D bronxospazmı aradan qaldırır, ödemin özünü müalicə etmir. Antioksidantlar və surfaktantlar da böyüklərin ARDS müalicəsində rutin deyil. Digər seçimlər yanaşı səbəblərdən asılıdır. [30]
+
+=== Sual #340 ===
+Xəstəxanadankənar pnevmoniyanın əsas törədicisi deyil:
+A) Göyyaşıl irin çöpləri [DUZGUN]
+B) Klebsiella
+C) Hemofil çöplər
+D) Pnevmokokk
+E) Mikoplazma
+
+=== Sual #341 ===
+Bəlğəmdə hansı elementin olması ağciyərin destruksiyasını göstərir:
+A) Kurşman spiralları
+B) Eritrositlər
+C) Şarko-Leyden kristalları
+D) Leykositlər
+E) Elastik liflər [DUZGUN]
+
+=== Sual #342 ===
+Ağciyər artreriyası tromboemboliyasının əlaməti deyil:
+A) Sağ qulaqcığın yüklənməsi
+B) Sol mədəcik yüklənməsi [DUZGUN]
+C) Mənfi TIII
+D) Dərin SI, QIII
+E) Sağ His dəstəsi ayağının kəskin inkişaf edən blokadası
+
+=== Sual #343 ===
+Spontan pnevmotoraksın əsas klinik əlaməti:
+A) Qızdırma, əziyyət verici öskürək
+B) Bəlğəmsiz öskürək
+C) Hemoptiz (qanhayxırma)
+D) Döş qəfəsində ağrı və təngənəfəslik [DUZGUN]
+E) Bəlğəmli öskürək, döş qəfəsində ağrı
+
+=== Sual #344 ===
+Xronik bronxitin antibiotik terapiyasına göstərişi:
+A) Payızda
+B) Hemoptiz (qanhayxırma)
+C) Qışda
+D) Uzun müddət müalicə üçün
+E) İrinli bəlğəm olduqda [DUZGUN]
+
+=== Sual #345 ===
+Ağciyər arteriyasının tromboemboliyasında yaranan ürək nahiyəsində ağrını başqa oxşar vəziyyətlərdən differensiasiya etməyə imkan verən EKQ əlaməti:
+A) PQ intervalının uzanması
+B) Bütün döş aparmalarında Q dişciyinin dərin olması
+C) Ağrı keçdikdən sonra düzələn ST seqmentinin depressiyası
+D) SI QIII TIII [DUZGUN]
+E) ST seqmentinin kümbəzəbənzər qalxması
+Izah: Bu EKQ əlaməti emboliyaya şübhə yaradır, təkbaşına diaqnozu təsdiqləmir.
+
+=== Sual #346 ===
+Birincili ağciyər hipertenziyası daha çox rast gəlinir:
+A) Cavan qadınlarda [DUZGUN]
+B) Yeniyetmə oğlanlarda
+C) Yaşlı kişilərdə
+D) Az yaşlı uşaqlarda
+E) Ahıl yaşlarda
+
+=== Sual #348 ===
+Bronxun obstruksiyasının geri dönən olmasını göstərən, bronxdilatasiyası testin müsbət olmasını göstərən FEV1-in ölçüsünün hansından yüksək olması göstəricisidir:
+A) 45%
+B) 70%
+C) 50%
+D) 15% [DUZGUN]
+E) 5%
+Izah: D köhnə testdəki cavabdır. GINA 2026-ya görə böyüklərdə FEV1 və ya FVC ilkin göstəricidən həm ən azı 12%, həm də ən azı 200 ml artdıqda sınaq müsbət sayılır. [13]
+
+=== Sual #349 ===
+Xəstəliklərdən hansında səs titrəməsinin güclənməsi olur:
+A) Pnevmoniyada [DUZGUN]
+B) Eksudativ plevritdə
+C) Emfizemada
+D) Pnevmotoraksda
+E) Bronxun mənfəzi şişlə tam tutulduqda
+
+=== Sual #350 ===
+Tənəffüs çatmamazlığı diaqnozu daha düzgün qoyulur:
+A) Anamnez əsasında
+B) Spiroqrafiya əsasında
+C) Döş qəfəsinin rentgenoloji müayinəsi əsasında
+D) Arterial qanın qaz tərkibinin müayinəsi əsasında [DUZGUN]
+E) Xəstənin fizikal müayinəsi əsasında
+
+=== Sual #351 ===
+Hansı etiologiyalı pnevmoniya zamanı xəstənin rentgenoqrammasında nazik divarlı boşluq görünür:
+A) Streptokokk
+B) Mikoplazma
+C) Stafilokokk [DUZGUN]
+D) Legionella
+E) Xlamidiya
+
+=== Sual #352 ===
+Krupoz pnevmoniyanın qırmızı qaraciyərləşmə mərhələsi üçün xarakterikdir:
+A) Crepitatio indux
+B) Perkusiyada qutu səsi
+C) Crepitatio redux
+D) Perkusiyada aydın ağciyər səsi
+E) Səs titrəməsinin qüvvətlənməsi və bronxial tənəffüs [DUZGUN]
+
+=== Sual #353 ===
+Hansı hallarda inkişaf edən pnevmoniya nozokomial (xəstəxana daxili) adlanır:
+A) Hospitalizasiya olunandan 48-72 saat sonra [DUZGUN]
+B) Stasionardan kənar, lakin xəstəliyi ağır keçirən və hospitalizasiya tələb olunan
+C) İmmunodefisitli vəziyyətlərdə
+D) Stasionara daxil olma müddətindən asılı olmayaraq xəstəxanada olduğu dövrdə
+E) Xəstəxanadan evə yazılarkən
+
+=== Sual #354 ===
+AXOX-da bəlğəmin əsas morfoloji elementi:
+A) Makrofaqdır
+B) Bazofil leykositlərdir
+C) Limfositdir
+D) Eozinofil leykositlərdir
+E) Neytrofil leykositlərdir [DUZGUN]
+
+=== Sual #355 ===
+Bronxial astmada bəlğəmin əsas morfoloji elementi:
+A) Limfositdir
+B) Neytrofil leykositlərdir
+C) Eozinofil leykositlərdir [DUZGUN]
+D) Makrofaqdır
+E) Bazofil leykositlərdir
+
+=== Sual #356 ===
+AXOX-un risk faktorudur:
+1. Tütün çəkmək
+2. Soyuq hava
+3. Havada olan polyutanylar
+4. Allergenlər
+5. α1 antitripsin çatışmazlığı
+A) 4,5
+B) 1,2,4
+C) 1,3,5 [DUZGUN]
+D) 2,4,5
+E) 2,3
+
+=== Sual #357 ===
+AXOX- un kəskinləşməsində əsas rol oynayır:
+1. Streptococcus pneumoniae
+2. Mycoplasma
+3. Haemophilus influenza
+4. Chlamidia
+5. Moraxella catarhalis
+A) 1,5
+B) 2,3,5
+C) 1,3,5 [DUZGUN]
+D) 1,2
+E) 2,3,4
+
+=== Sual #358 ===
+Hansı Tiffno indeksidir:( FVC -ağ ciyərlərin güclənmiş həyat tutumu, FEV1 -sürətləndirilmiş nəfəs vermənin 1-ci saniyyədəki həcmi)
+A) FVC x FEV1
+B) FVC
+C) FEV1
+D) FEV1 / FVC [DUZGUN]
+E) FVC / FEV1
+
+=== Sual #359 ===
+Bronxodulatasion test aparmaq üçün istifadə olunur:
+A) Uzun təsirli metilksantinlər
+B) Uzun təsirli antixolinergik dərmanlar
+C) Uzun təsirli β2-aqonistlər
+D) Qısa təsirli metilksantinlər
+E) Qısa təsirli β2-aqonistlər [DUZGUN]
+
+=== Sual #361 ===
+Seretide dərmanının tərkibi:
+A) Salmeterol
+B) Salmeterol + flutikazon [DUZGUN]
+C) Formoterol + budesonid
+D) İpratropiy bromid + fenoterol
+E) Tiotropium
+
+=== Sual #362 ===
+Symbicort dərmanının tərkibi:
+A) Formoterol + budesonid [DUZGUN]
+B) Salmeterol
+C) Salmeterol + flutikazon
+D) İpratropium bromid + fenoterol
+E) Tiotropium
+
+=== Sual #363 ===
+Ağciyərin xroniki obstruktiv xəstəliyinin I - ci (yüngül) ağırlıq dərəcəsinin funksional parametrləri hansılardır? ( FEV1 -sürətləndirilmiş nəfəs vermənin 1-ci saniyyədəki həcmi, FVC -ağ ciyərlərin güclənmiş həyat tutumu)
+A) FEV1/FVC>70%; 50% ≤ FEV1>80%
+B) FEV1/FVC > 70%; FEV1 <80%
+C) FEV1/FVC <70%; 50% ≤ FEV1 < 80%
+D) FEV1/FVC<70%; 30% ≤ FEV1 <50%
+E) FEV1/FVC < 70%; FEV1 ≥ 80% [DUZGUN]
+
+=== Sual #364 ===
+Ağciyərin xroniki obstruktiv xəstəliyinin II-ci (orta ağır) ağırlıq dərəcəsinin funksional parametrləri hansılardır? ( FEV1 -sürətləndirilmiş nəfəs vermənin 1-ci saniyyədəki həcmi, FVC -ağ ciyərlərin güclənmiş həyat tutumu)
+A) FEV1/FVC <70%; 50% ≤ FEV1 < 80% [DUZGUN]
+B) FEV1/FVC > 70%; FEV1 <80%
+C) FEV1/FVC>70%; 50% ≤ FEV1>80%
+D) FEV1/FVC<70%; 30% ≤ FEV1 <50%
+E) FEV1/FVC < 70%; FEV1 ≥ 80%
+
+=== Sual #365 ===
+Ağciyərin xroniki obstruktiv xəstəliyinin III-cü (ağır) ağırlıq dərəcəsinin funksional parametrləri hansılardır? ( FEV1 -sürətləndirilmiş nəfəs vermənin 1-ci saniyyədəki həcmi, FVC -ağ ciyərlərin güclənmiş həyat tutumu)
+A) FEV1/FVC<70%; 30% ≤ FEV1 <50% [DUZGUN]
+B) FEV1/FVC < 70%; FEV1 ≥ 80%
+C) FEV1/FVC>70%; 50% ≤ FEV1>80%
+D) FEV1/FVC > 70%; FEV1 <80%
+E) FEV1/FVC <70%; 50% ≤ FEV1 < 80%
+
+=== Sual #366 ===
+Ağciyərin xroniki obstruktiv xəstəliyinin IV-cü (çox ağır) ağırlıq dərəcəsinin funksional parametrləri hansılardır? ( FEV1 -sürətləndirilmiş nəfəs vermənin 1-ci saniyyədəki həcmi, FVC -ağ ciyərlərin güclənmiş həyat tutumu)
+A) FEV1/FVC > 70%; FEV1 <80%
+B) FEV1/FVC < 70%; FEV1 <30% [DUZGUN]
+C) FEV1/FVC>70%; 50% ≤ FEV1>80%
+D) FEV1/FVC<70%; 30% ≤ FEV1 <50%
+E) FEV1/FVC <70%; 50% ≤ FEV1 < 80%
+
+=== Sual #367 ===
+Hansı əlamətlər ağciyərin xroniki obstruktiv xəstəliyinin emfizematoz formasının xüsusiyyəti deyil?
+A) Eritrositoz səciyyəvi deyil
+B) Əksər hallarda çəkinin azalması rast gəlinir
+C) Ağciyərin emfizeması
+D) Bəlğəmin hipersekresiyası [DUZGUN]
+E) Təngənəfəslik>öskürək(“Təngnəfəslik öskürəkdən daha çox narahat edir”)
+
+=== Sual #368 ===
+Ağciyər hiperinflyasiyasının rentgenoloji əlaməti deyil:
+A) Retrosternal sahənin böyüməsi
+B) Yan proyeksiyada diafraqmanın yastılanması
+C) Damar şəklinin qısa müddətdə kəsadlaşması
+D) Ağciyərdə infiltratın olması [DUZGUN]
+E) Ağciyərdə şəffaflığın artması
+
+=== Sual #369 ===
+Bosentan preparatı hansı xəstəliyin müalicəsində istifadə olunur?
+A) Ağciyərin I-li pulmonar hipertenziyasında [DUZGUN]
+B) Plevritlərdə
+C) Bronxial astmada
+D) Pnevmoniyada
+E) Sarkoidozda
+
+=== Sual #370 ===
+Restriktiv tip ventilyasiya pozğunluğu hansı xəstəlik üçün xarakterdir?
+A) Emfizema
+B) Sarkoidoz [DUZGUN]
+C) Bronxial astma
+D) Ağciyərlərin xroniki obstruktiv xəstəliyi
+E) Kəskin bronxit
+
+=== Sual #371 ===
+Hansı xroniki xəstəliyi olan şəxslərdə vərəmə yoluxma ehtimalı daha yüksəkdir?
+A) Ağ ciyərlərin xroniki obstruktiv xəstəliyi
+B) Xroniki hepatit
+C) Şəkərli diabet [DUZGUN]
+D) Xroniki qastrit
+E) Arterial hipertenziya
+
+=== Sual #372 ===
+QİÇS - də baş verən pnevmoniyanın törədicisi əsasən hansı agentdir?
+A) Pseudomonas aeruginosa
+B) Pneumocystis carinii [DUZGUN]
+C) Esherechia coli
+D) Chlamidiae pneumoniae
+E) Streptococcus pneumoniae
+Izah: İnsanda törədicinin müasir adı Pneumocystis jirovecii-dir. [28]
+
+=== Sual #373 ===
+Mukovissidoz xəstəliyi zamanı xəstələrin tərində normadan artıq olur:
+A) Maqnezium
+B) Kalsium
+C) Xlor [DUZGUN]
+D) Dəmir
+E) Fosfor
+
+=== Sual #374 ===
+AXOX-un neçə ağırlıq dərəcəsi var?
+A) 3
+B) 2
+C) 4 [DUZGUN]
+D) 6
+E) 5
+
+=== Sual #375 ===
+AXOX-un kəskinləşməsinin ən önəmli etioloji faktoru hansıdır?
+A) Kəskin respirator virus infeksiyası (KRVİ) [DUZGUN]
+B) Peşə zərərli təsirləri
+C) Alkohol qəbulu
+D) Hava pollyutantları
+E) Siqaret tüstüsü
+
+=== Sual #376 ===
+AXOX-un ağciyər komponentlərinə aid deyil:
+A) Tənəffüs yollarının obstruksiyası
+B) Mukosiliar disfunksiya
+C) Tənəffüs əzələlərinin destruksiyası [DUZGUN]
+D) Tənəffüs yollarının struktur dəyişiklikləri
+E) Tənəffüs yollarının iltihabı
+
+=== Sual #377 ===
+AXOX-un uzunmüddətli müalicəsində secim bronxolitik hansıdır?
+A) Tiotropium bromid [DUZGUN]
+B) Ventolin
+C) Salbutamol
+D) Eufillin
+E) İpratropium bromid
+
+=== Sual #378 ===
+İnterstisial pnevmoniyanı səciyyələndirən xüsusiyyətlərə aid deyil:
+A) Xəstədə inspirator təngənəfəsliyin olması
+B) Qan damarları divarının birləşdirici toxumasının prosesə cəlb olunması
+C) Peribronxial toxumanın prosesə cəlb olunması
+D) Xəstədə ekspirator təngənəfəsliyin olması [DUZGUN]
+E) Alveoll divarlarında fibroz toxumanın olması
+
+=== Sual #379 ===
+Pnevmoniyanın diaqnostikasında mütləq aparılan müayinəyə aid deyil:
+A) Qanın biokimyəvi göstəricilərinin təyini
+B) Fibrobronxoskopik müayinə [DUZGUN]
+C) Bəlğəmin bakterioloji müayinəsi
+D) Rentgenoloji müayinə (2 proeksiyada R-şəkil)
+E) Bəlğəmin ümumi müayinəsi
+
+=== Sual #380 ===
+Mycoplasma pneumoniae və Chlamydia pneumoniae mənşəli atipik pnevmoniyaların səciyyəvi xüsusiyyətinə aid deyil:
+A) Qeyri-produktiv öskürək.
+B) Leykositozun olmaması
+C) Mialgiya, artralgiya
+D) Tədricən başlanma
+E) Paslı bəlğəmli öskürək [DUZGUN]
+
+=== Sual #381 ===
+Bronxial astmanın qlükokortikoidlərlə sistem müalicəsinin ağırlaşmalarına aid deyil:
+A) Hipotoniya [DUZGUN]
+B) Böyrəküstü vəzin disfunksiyası
+C) Arterial hipertenziya
+D) Osteoporoz
+E) Hiperqlikemiya
+
+=== Sual #382 ===
+Ağciyər emfizemasına səciyyəvidir:
+A) Sərt tənəffüs
+B) Güclənmiş vezikulyar tənəffüs
+C) Hər iki tərəfdə zəifləmiş vezikulyar tənəffüs [DUZGUN]
+D) Bronxial tənəffüs
+E) Vezikulyar tənəffüs
+
+=== Sual #383 ===
+Bronxial astmada istifadə olunmur:
+A) β2-aqonistlər
+B) β2-adrenoblokatorlar [DUZGUN]
+C) Metilksantinlər
+D) İnhalyasion qlükokortikosteroidlər
+E) Xolinolitiklər
+
+=== Sual #385 ===
+Nazokomial pnevmoniyanın risk amillərindən deyil:
+A) Koma
+B) Tütünçəkmə
+C) Yaşı 65-dən yuxarı xəstələr
+D) Xəstələrin intubasiyası
+E) Dislipidemiya [DUZGUN]
+
+=== Sual #386 ===
+Bronxektaziya xəstəliyinin ən effektiv qeyri-medikamentoz müalicə metodudur:
+A) Plazmaferez
+B) Postural drenaj [DUZGUN]
+C) Oksigenterapiya
+D) Tənəffüs gimnastikası
+E) Döş qəfəsinin massajı
+
+=== Sual #387 ===
+Ağciyər arteriyasının tromboemboliyasının klininiki təzahürlərindən deyil:
+A) İrinli bəlğəm ifrazı [DUZGUN]
+B) Təngnəfəslik
+C) Sianoz
+D) Döş qəfəsində ağrı
+E) Taxikardiya və ritm pozğunluğu
+
+=== Sual #388 ===
+Qısatəsirli β-2 aqonistinə aiddir:
+A) Salbutamol [DUZGUN]
+B) Troventol
+C) Salmeterol
+D) Atrovent
+E) İntal
+
+=== Sual #389 ===
+Aşağıdakılardan hansı aerozolun tərkibində M-xolinolitik mövcuddur?
+A) Bekotid
+B) Ventolin
+C) Pulmikort
+D) Ditek
+E) Berodual [DUZGUN]
+
+=== Sual #390 ===
+Xəstəxanadankənar pnevmoniyanın əsas törədicisi hansıdır?
+A) Pnevmokokk [DUZGUN]
+B) Stafilokokk
+C) Klebsiyella
+D) Hemofil çöpləri
+E) Legionella
+
+=== Sual #391 ===
+Hansı dərman preparatı inqalyasion kortikosteroidə aiddir?
+A) Salmeterol
+B) Natrium kromoqlikat
+C) Flutikazon [DUZGUN]
+D) İpratropium bromid
+E) Salbutamol
+
+=== Sual #392 ===
+Antileykotriyen dərman preparatlarına hansı aiddir?
+A) Montelukast [DUZGUN]
+B) Tiotropium bromid
+C) Budesonid
+D) Formoterol
+E) Omalizumab
+
+=== Sual #393 ===
+Bronxial astmanın bazis terapiyasında hansı qrup preparatlar istifadə olunur?
+A) Metilksantinlər + inhalyasion qlükokortikosteroidlər
+B) Antibiotiklər
+C) Antihistaminlər
+D) İnhalyasion qlükokortikosteroidlər + β2 aqonistlər [DUZGUN]
+E) Antileykotriyenlər
+Izah: D əsas kombinasiyadır. E də bəzi hallarda alternativ və ya əlavə nəzarətedici vasitə kimi istifadə olunur. [12]
+
+=== Sual #394 ===
+Hansı dərman preparatı uzunmüddətli β2 aqonistinə aiddir?
+A) Salmeterol [DUZGUN]
+B) Salbutamol
+C) İpratropium bromid
+D) Ketotifen
+E) Terbutalin
+
+=== Sual #395 ===
+Pnevmoniyanın atipik törədicisi hansıdır?
+A) Pnevmokokk
+B) Klebsiella pneumoniae
+C) Stafilokokk
+D) Xlamidiya [DUZGUN]
+E) Hemofil çöp
+
+=== Sual #396 ===
+Pnevmoniyanın həyat üçün təhlükəli ağırlaşması hansıdır?
+A) Ekssudativ plevrit
+B) İnfeksion-toksiki şok [DUZGUN]
+C) Perikardit
+D) Miokardit
+E) Ağciyərin absesi
+
+=== Sual #397 ===
+Vezikulyar tənəffüs nədir və harada eşidilir?
+A) Qırtlaq üzərində eşidilən tənəffüsdür
+B) Ağciyər toxuması üzərində eşidilən alveolyar tənəffüsdür [DUZGUN]
+C) Larinqotraxeal tənəffüsdür
+D) Traxeya üzərində eşidilən tənəffüsdür
+E) Böyük bronxlar üzərində eşidilən tənəffüsdür
+
+=== Sual #398 ===
+Əlavə tənəffüs küyü olan krepitasiya harada əmələ gəlir?
+A) Alveollarda [DUZGUN]
+B) Bronxlarda
+C) Traxeya və bronxlarda
+D) Qırtlaqda
+E) Traxeyada
+
+=== Sual #399 ===
+Bronxial astma tutması zamanı aşağıdakılardan hansının istifadəsi tövsiyyə olunur?
+A) Antibiotiklər
+B) Uzun müddətli təsirə malik β2 aqonistlər
+C) Mukolitiklər
+D) Qısa təsirli inhalyasion β2 aqonistlər [DUZGUN]
+E) Sedativ preparatlar
+
+=== Sual #400 ===
+Metilksantinlərə aşağıdakılardan hansı aiddir?
+A) Montelukast
+B) Teofillin [DUZGUN]
+C) Omalizumab
+D) Budesonid
+E) Flutikazon
+
+=== Sual #401 ===
+Tənəffüs çatışmazlığının diaqnostikasında əsas üsul hansıdır?
+A) Qanda dəmirin təyini
+B) EKQ
+C) Qanda hemoqlobinin təyini
+D) Stress testlər
+E) Arterial qanın qaz tərkibinin təyini [DUZGUN]
+
+=== Sual #402 ===
+Ağciyər arteriyasının tromboemboliyasının yaranmasında trombun əsas mənbəyi harada yerləşir?
+A) Aşağı ətrafın dərin venaları [DUZGUN]
+B) Yuxarı ətraflraın arteriyaları
+C) Ürəyin sol qulaqcığı
+D) Ürəyin sol mədəciyi
+E) Aorta
+
+=== Sual #403 ===
+Ağciyər arteriyasının tromboemboliyası zamanı ürəyin əsasən hansı hissəsinin yüklənməsi olur?
+A) Hər iki qulaqcıq
+B) Sol mədəcik
+C) Sağ mədəcik [DUZGUN]
+D) Sol qulaqcıq
+E) Sol boşluqlar
+
+=== Sual #404 ===
+Ağciyər arteriyasının tromboemboliyası zamanı sağ mədəciyin disfunksiyasını təyin etmək üçün hansı müayinə üsulu tövsiyə olunur?
+A) Exokardioqrafiya [DUZGUN]
+B) Qanda D-dimerin təyini
+C) Ağciyərlərin ssintiqrafiyası
+D) Rentgen müayinəsi
+E) EKQ
+
+=== Sual #405 ===
+Xroniki tənəffüs çatışmazlığı nəticəsində ürək-damar sistemində ən çox inkişaf edən ağırlaşma hansıdır?
+A) Sağ mədəciyin hipetrofiya və yüklənməsi [DUZGUN]
+B) Arterial hipotenziya
+C) Dislipidemiya
+D) Hipertrofik kardiomiopatiya
+E) Arterial hipertenziya
+
+=== Sual #406 ===
+Ağciyər ürəyinin xarakter rentgenoloji əlaməti hansıdır?
+A) Ağciyərlərdə patoloji kölgəliklərin aşkar olunması
+B) Sol qulaqcıq hesabına ürəyin sola genişlənməsi
+C) Ağciyərlərdə ocaqlı dəyişikliklərin aşkar olunması
+D) Sağ kameralar hesabına ürəyin sağa genişlənməsi [DUZGUN]
+E) Sol mədəcik hesabına ürəyin sola genişlənməsi
+
+=== Sual #407 ===
+Bronxların spazmı zamanı hansı növ təngnəfəslik qeyd olunur?
+A) Kussmaul tənəffüsü
+B) Stridoroz tənəffüs
+C) Çeyn-Stoks tənəffüsü
+D) İnspirator təngnəfəslik
+E) Ekspirator təngnəfəslik [DUZGUN]
+
+=== Sual #408 ===
+Hidrotoraks zamanı hansı perkutor səs qeyd olunur?
+A) Aydın
+B) Timpanik
+C) Qutu səsi
+D) Küt və ya kütləşmiş [DUZGUN]
+E) Metallik
+
+=== Sual #409 ===
+Ekssudativ plevrit və ya hidrotorks zamanı hansı növ təngnəfəslik qeyd olunur?
+A) Ekspirator təngnəfəslik
+B) Kussmaul tənəffüsü
+C) Stridoroz tənəffüs
+D) Çeyn-Stoks tənəffüsü
+E) İnspirator təngnəfəslik [DUZGUN]
+
+=== Sual #410 ===
+Ekksudativ plevrit və ya hidrotoraks zamanı ağciyərlərin auskultasiyası zamanı nə eşidilir?
+A) Yaş xırıltılar
+B) Amforik tənəffüs
+C) Sərt tənəffüs
+D) zəifləmiş vezikulyar tənəffüs [DUZGUN]
+E) Bronxial tənəffüs
+
+=== Sual #411 ===
+Hansı müayinə bronxoektazlar zamanı “qızıl” standart sayılır?
+A) Rentgenoskopiya
+B) Angiopulmonoqrafiya
+C) Flüroqrafiya
+D) Bronxoqrafiya [DUZGUN]
+E) USM
+Izah: D tarixi qızıl standartdır. Hazırda nazik kəsikli KT istifadə edilir. [6]
+
+=== Sual #412 ===
+Hansı müayinə zamanı bir başa plevra boşluğuna baxış aparılır?
+A) Rentgenoskopiya
+B) Torakoskopiya [DUZGUN]
+C) Flüroqrafiya
+D) Bronxoskopiya
+E) Termoqrafiya
+
+=== Sual #413 ===
+Ağciyər şişlərinin diaqnostikasında daha informativdir:
+A) Ultrasəs müayinəsi
+B) Kompyuter tomoqrafiyası [DUZGUN]
+C) Flüroqrafiya
+D) Termoqrafiya
+E) Rentgenoqrafiya
+
+=== Sual #414 ===
+Hansı xəstəlik zamanı USM daha informativdir:
+A) Ağciyərlərin xroniki obstruktiv xəstəliyində
+B) Eksudativ plevtitdə [DUZGUN]
+C) Ağciyərlərin şişlərində
+D) Pnevmoniyada
+E) Bronxoektaziya xəstəliyində
+
+=== Sual #415 ===
+AXOX-un ağırlaşması deyil:
+A) Ağciyər qanaxması [DUZGUN]
+B) Eritrositoz
+C) Ağciyər arterial hipertenziyası
+D) Tənəffüs çatışmazlığı
+E) Ağciyərin emfizeması
+
+=== Sual #416 ===
+Bronxial astmanın diaqnostikasında ən informativ müayinə üsulu:
+A) Spirometriya [DUZGUN]
+B) Rentgenoqrafiya
+C) Kompüter tomoqrafiyası
+D) USM
+E) MRT
+
+=== Sual #417 ===
+AXOX-un diaqnostikasında ən informativ müayinə üsulu:
+A) Spirometriya [DUZGUN]
+B) Rentgenoqrafiya
+C) MRT
+D) USM
+E) Kompüter tomoqrafiyası
+
+=== Sual #418 ===
+Hansı pnevmokoniozda plevranın zədələnməsi daha xarakterikdir:
+A) Antrakoz
+B) Alyuminoz
+C) Berillioz
+D) Silikoz
+E) Asbestoz [DUZGUN]
+
+=== Sual #419 ===
+AXOX-lu xəstələrdə xarici tənəffüs funksiyası müayinə olunduqda, obstruksiya əlamətidir:
+A) Tifno indeksinin azalması [DUZGUN]
+B) Ağciyərin həyat tutumunun artması
+C) Qalıq həcmin azalması
+D) Tifno indeksinin dəyişməməsi
+E) Tifno indeksinin artması
+
+=== Sual #420 ===
+Pnevmoniyanın antibiotiklə müalicəsi kəsilir:
+A) Müalicədən 1 həftə sonra
+B) Xəstəliyin klinik və rentgenoloji əlamətləri itəndən sonra
+C) Bədən hərarəti normallaşdıqdan 2-3 gün sonra [DUZGUN]
+D) Ağciyərdə xırıltılar itdikdən sonra
+E) EÇS normaya düşəndən sonra
+Izah: Təkcə hərarətin normallaşması kifayət deyil. Klinik stabillik və müalicə müddəti də nəzərə alınır. [21, 9]
+
+=== Sual #421 ===
+AXOXun əlamətləri:
+1. produktiv öskürək
+2. ekspirator təngənəfəslik
+3. döş qəfəsində ağrı
+4. hemoptis
+5. inspirator təngənəfəslik
+A) 1, 3, 4
+B) 1, 2 [DUZGUN]
+C) 1, 3, 5
+D) 2, 3
+E) 1, 4, 5
+
+=== Sual #422 ===
+AXOX zamanı qeyd edilmir:
+1. produktiv öskürək;
+2. qanda eozinofiliya;
+3. təngənəfəslik;
+4. ürək nahiyəsində ağrı;
+5. nəfəs aldıqda döş qəfəsində ağrı;
+A) 1,3,5
+B) 1,2,3
+C) 1,5
+D) 2,4,5 [DUZGUN]
+E) 2,3
+Izah: D klassik test cavabıdır. AXOX olan bəzi insanlarda qanda eozinofillər yüksələ bilər. [25]
+

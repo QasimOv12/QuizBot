@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "71",
+    "num": 71,
+    "q": "Sarkoidoz xəstəliyinin sinonimi hansıdır?",
+    "options": {
+      "A": "Xodjkin limfoması",
+      "B": "Bexçet xəstəliyi",
+      "C": "Xammen-Riç sindromu",
+      "D": "Benye-Bek-Şaumann sindromu",
+      "E": "Qudpasçer sindromu"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "72",
+    "num": 72,
+    "q": "Sarkoidoz hansı qrup xəstəliklərə aiddir?",
+    "options": {
+      "A": "Onkoloji (bədxassəli) xəstəliklərə",
+      "B": "Birləşdirici toxumanın sistem xəstəliklərinə",
+      "C": "İnfeksion xəstəliklərə",
+      "D": "Xoş xassəli (qorxusuz) sistem qranulomatoz xəstəliklərə",
+      "E": "İnterstisial xəstəliklərə"
+    },
+    "correct": ["D"],
+    "note": "D xəstəliyin ümumi təsnifatıdır. Ağciyər sarkoidozu interstisial xəstəliklərə də daxildir.",
+    "special": null
+  },
+  {
+    "id": "73",
+    "num": 73,
+    "q": "Sarkoidoz xəstəliyinin IV - cü mərhələsi hansı rentgenoloji dəyişikliklərlə xarakterizə olunur?",
+    "options": {
+      "A": "Döş qəfəsi daxili limfa düyünlərinin böyüməsi, ağciyər parenximası zədəsiz",
+      "B": "Döş qəfəsi daxili limfa düyünlərinin böyüməsi ilə ağciyər parenximasının patoloji dəyişiklikləri",
+      "C": "Ağciyər parenximasının patologiyası, döş qəfəsi daxili limfa düyünlər böyüməyib",
+      "D": "Geri dönməyən ağciyər fibrozu",
+      "E": "Döş qəfəsi orqanlarının rentgenoqrafiyasında dəyişikliklər aşkarlanmır"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "74",
+    "num": 74,
+    "q": "Sarkoidoz xəstəliyinin yüngül formalarında hansı dərman preparatının istifadəsi tövsiyyə olunur?",
+    "options": {
+      "A": "Prednizolon",
+      "B": "Vitamin E",
+      "C": "Azatioprin",
+      "D": "Xloroxin",
+      "E": "Metotreksat"
+    },
+    "correct": ["B"],
+    "note": "B köhnə mənbələrdə rast gəlinən cavabdır. Simptomsuz yüngül sarkoidozda çox vaxt müşahidə kifayətdir. E vitamini standart müalicə deyil. [24]",
+    "special": null
+  },
+  {
+    "id": "75",
+    "num": 75,
+    "q": "Histiositoz X xəstəliyi ağciyərlərdən başqa nəyihansı orqanı daha çox zədələyir?",
+    "options": {
+      "A": "Ürək-qan-damar sistemini",
+      "B": "Dəri və selikli qişaları",
+      "C": "Əzələləri",
+      "D": "Mədə - bağırsaq sistemi orqanlarını",
+      "E": "Sümükləri"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "76",
+    "num": 76,
+    "q": "Qudpasçer sindromu nə ilə xarakterizə edirolunur ?",
+    "options": {
+      "A": "Ağ ciyər ödemi və hepato-splenomeqaliya",
+      "B": "Ağciyər hemosiderozu və pielonefrit",
+      "C": "Ağciyər hemosiderozu və qlomerulonefrit",
+      "D": "Ağciyər fibrozu və qlomerulonefrit",
+      "E": "Ağciyər hemosiderozu və splenit"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "77",
+    "num": 77,
+    "q": "Qudpasçer sindromunun əsas kliniki simptomu nədir?",
+    "options": {
+      "A": "İshal",
+      "B": "Təngnəfəslik",
+      "C": "Döş qəfəsində güclü ağrı",
+      "D": "Qanhayxırma",
+      "E": "İrinli bəlğəmlə öskürək"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "78",
+    "num": 78,
+    "q": "Qudpasçer sindromunun müalicəsi hansı preparatlarla aparılır?",
+    "options": {
+      "A": "Simptomatik müalicə",
+      "B": "Antibiotiklər və vitaminlər",
+      "C": "Kortikosteroidlər və immunodepressantlar",
+      "D": "Kimyəvi və radioterapiya",
+      "E": "Hemostatiklər və dəmir preparatları"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "79",
+    "num": 79,
+    "q": "Ağciyərlərin limfangioleyomiomatozu adətən rast gəlinir:",
+    "options": {
+      "A": "65 yaşdan yuxarı şəxslərdə",
+      "B": "Kişilərdə",
+      "C": "Qadınlarda (uşaq doğmaq qabiliyyəti dövründə)",
+      "D": "15 yaşadək oğlanlarda",
+      "E": "15 yaşadək qızlarda"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "80",
+    "num": 80,
+    "q": "Ağciyərlərin dərman zədələnməsinin variantına aşağıdakılardan hansı aid deyil?",
+    "options": {
+      "A": "Ağciyər vaskulopatiyaları",
+      "B": "Ağciyər ödemi",
+      "C": "Eozinofil infiltratlar",
+      "D": "Ağciyərlərin interstisial xəstəliyi",
+      "E": "Bronxoektazlar"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "81",
+    "num": 81,
+    "q": "Bronxial astmalı xəstələrdə yanaşı hipertoniya varsa, hansı preparatlardan istifadə məsləhət deyil?",
+    "options": {
+      "A": "Diuretiklər",
+      "B": "AÇF (angiotenzin çevirici fermentin) inhibitorları",
+      "C": "Spazmolitiklər",
+      "D": "β - adrenoblokatorlar",
+      "E": "Ca kanallarının blokatorları"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "82",
+    "num": 82,
+    "q": "Aspirin triadası hansı xəstəliklə əlaqəlidir?",
+    "options": {
+      "A": "Mukovissidoz",
+      "B": "Bronxoektaziya xəstəliyi",
+      "C": "Bronxial astma",
+      "D": "Sarkoidoz",
+      "E": "Ağciyərlərin xroniki obstruktiv xəstəliyi"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "83",
+    "num": 83,
+    "q": "Hansı qrup dərman vasitələri öskürəyin səbəbi ola bilərlər?",
+    "options": {
+      "A": "Diuretiklər",
+      "B": "Ca kanallarının blokatorları",
+      "C": "AÇF (angiotenzin çevirici fermentin) inhibitorları",
+      "D": "Metilksantinlər",
+      "E": "Antihistamin preparatları"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "84",
+    "num": 84,
+    "q": "Dərman mənşəli ağır interstisial pnevmoniti və kəskin respirator distress - sindromu ən əsas yaradan preparat hansıdır?",
+    "options": {
+      "A": "Aspirin",
+      "B": "Azatioprin",
+      "C": "Metotreksat",
+      "D": "Penisillin",
+      "E": "Amiodaron"
+    },
+    "correct": ["E"],
+    "note": "Amiodaron klassik səbəbdir. Metotreksat da ağır pnevmonit törədə bilər.",
+    "special": null
+  },
+  {
+    "id": "85",
+    "num": 85,
+    "q": "Plevral maye hansı xəstəliklər zamanı transudat xarakterli olur?",
+    "options": {
+      "A": "Ağciyər arteriyasının tromboemboliyası zamanı",
+      "B": "Parazitar infeksiyalarda",
+      "C": "Vərəm zamanı",
+      "D": "Plevranın şişləri zamanı",
+      "E": "Durğunluq ürək çatışmazlığı zamanı"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "86",
+    "num": 86,
+    "q": "Plevral maye hansı xəstəliklər zamanı ekssudat xarakterli olur?",
+    "options": {
+      "A": "Nefrotik sindrom",
+      "B": "Peritoneal dializ",
+      "C": "Miksedema",
+      "D": "Qara ciyər sirrozu",
+      "E": "Metastatik plevrit (bədxassəli)"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "87",
+    "num": 87,
+    "q": "Ekssudativ plevritlərdə torakosentez zamanı bir dəfəyə maksimal nə qədər maye xaric etmək tövsiyə olunur?",
+    "options": {
+      "A": "3000 ml",
+      "B": "1500 ml",
+      "C": "2000 ml",
+      "D": "500 ml",
+      "E": "1000 ml"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "88",
+    "num": 88,
+    "q": "Empiyema nədir?",
+    "options": {
+      "A": "İrinli plevrit",
+      "B": "Parapnevmonik plevrit",
+      "C": "Hidrotoraks",
+      "D": "Adgeziv plevrit",
+      "E": "Transudativ plevrit"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "89",
+    "num": 89,
+    "q": "Ekssudativ plevritlərdə torakosentezə göstəriş hansıdır? nəyə əsasən aparılmalıdır?",
+    "options": {
+      "A": "Auskultativ plevranın sürtünmə küyü eşidildikdə",
+      "B": "Rentgen lateral pozisiyada mayenin dərinliyi 10 mm - dən artıq olduqda",
+      "C": "Plevral mayenin səviyyəsi bilinmədikdə",
+      "D": "Rentgen lateral pozisiyada mayenin dərinliyi 10 mm - dən az olduqda",
+      "E": "Rentgenoloji maye 7 - ci qabırğa səviyyəsinə kimi olduqda"
+    },
+    "correct": ["B"],
+    "note": "Köhnə rentgen meyarıdır. Təhlükəsiz punksiya sahəsi ultrasəs müayinəsi ilə seçilir. [26]",
+    "special": null
+  },
+  {
+    "id": "90",
+    "num": 90,
+    "q": "Ekssudativ plevritlərdə rentgenoloji olaraq maye səviyyəsi nə zaman üfuqi olur?",
+    "options": {
+      "A": "Xilotoraksda",
+      "B": "Hemotoraksda",
+      "C": "Adi ekssudativ plevritdə",
+      "D": "Kisələşmiş plevritlərdə",
+      "E": "Hidro(pio)pnevmotoraksda"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "91",
+    "num": 91,
+    "q": "Empiyemada plevral ekssudatın xarakterinə aşağıdakılardan hansı aid deyil?",
+    "options": {
+      "A": "İrinli",
+      "B": "Fibrinoz",
+      "C": "Seroz - irinli",
+      "D": "Seroz - fibrinoz",
+      "E": "Seroz"
+    },
+    "correct": ["E"],
+    "note": "E ən aydın istisnadır. Empiyema plevrada irin toplanmasıdır. İrinsiz fibrinli və seroz-fibrinli maye də özlüyündə empiyema demək deyil. [35]",
+    "special": null
+  },
+  {
+    "id": "92",
+    "num": 92,
+    "q": "Empiyema törədicilərinə aşağıdakılardan hansı aid deyil?",
+    "options": {
+      "A": "Stafilokoklar,Streptokoklar",
+      "B": "Vərəm çöpləri",
+      "C": "Pnevmokoklar",
+      "D": "Anaerob mikroorqanizmlər",
+      "E": "Aeroblar"
+    },
+    "correct": [],
+    "note": "Heç biri istisna deyil. Aeroblar, anaeroblar, stafilokoklar, streptokoklar, pnevmokoklar və vərəm mikobakteriyaları empiyemaya səbəb ola bilər. B yalnız qeyri-spesifik empiyema soruşulsaydı uyğun olardı. [1, 3, 35]",
+    "special": "Heç biri istisna deyil (Yox)"
+  },
+  {
+    "id": "93",
+    "num": 93,
+    "q": "Empiyemanın cərrahi müalicəsinə göstəriş deyil?",
+    "options": {
+      "A": "2 aylıq effektsiz müalicə",
+      "B": "Ağciyərin əhəmiyyətli kollapsı",
+      "C": "Total empiyema",
+      "D": "Bronxoplevral fistullada qalıq boşluğun empiyeması",
+      "E": "Kəskin empiyema"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "94",
+    "num": 94,
+    "q": "Hansı mənşəli ekssudativ plevritdə maye “şokolad sousuna” bənzəyir?",
+    "options": {
+      "A": "Paraqonimozda",
+      "B": "Exinokokkozda",
+      "C": "Pnevmoniyada",
+      "D": "Vərəmdə",
+      "E": "Amöbiozda"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "95",
+    "num": 95,
+    "q": "Gərgin pnevmotoraks nə zaman yaranır?",
+    "options": {
+      "A": "Hemopnevmotoraksda",
+      "B": "Açıq pnevmotoraksda",
+      "C": "Qapalı pnevmotoraksda",
+      "D": "Piopnevmotoraksda",
+      "E": "Klapanlı pnevmotoraksda"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "96",
+    "num": 96,
+    "q": "Spontan pnevmotoraksda zədələnmiş tərəfdə auskultasiyada nə eşidilir?",
+    "options": {
+      "A": "Tənəffüs küyləri eşidilmir",
+      "B": "Sərt tənəffüs",
+      "C": "Plevranın sürtünmə küyü",
+      "D": "Quru xırıltılar",
+      "E": "Krepitasiyalar"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "97",
+    "num": 97,
+    "q": "İnterstisial pnevmoniyaların əsas auskultativ əlaməti nədir?",
+    "options": {
+      "A": "Quru xırıltılar",
+      "B": "Yaş xırıltılar",
+      "C": "Bronxial tənəffüs",
+      "D": "Krepitasiyalar",
+      "E": "Vezikulyar tənəffüs"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "98",
+    "num": 98,
+    "q": "Hemotoraks daha çox nəyin nəticəsi olur?",
+    "options": {
+      "A": "Plevranın infeksion xəstəlikləri",
+      "B": "Metastazlar",
+      "C": "Krupoz pnevmoniya",
+      "D": "Travma",
+      "E": "Ağ ciyər arteriyasının tromboemboliyası"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "99",
+    "num": 99,
+    "q": "Xilotoraksda ekssudatın xarakteri necə olur?",
+    "options": {
+      "A": "İrin",
+      "B": "Seroz maye",
+      "C": "Qan",
+      "D": "Seroz - hemorragik maye",
+      "E": "Limfa"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "100",
+    "num": 100,
+    "q": "Xilotoraks hansı xəstəlikdə yaranmır?",
+    "options": {
+      "A": "Filyarioz",
+      "B": "Ağciyər limfangiomatozu",
+      "C": "Vərəm mənşəli limfangit",
+      "D": "Qeyri - spesifik mediastinit",
+      "E": "Kəskin pnevmoniya"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "101",
+    "num": 101,
+    "q": "Xilotoraks hansı vəziyyətlərdə yaranmır?",
+    "options": {
+      "A": "Travma",
+      "B": "Torakal cərrahi müdaxilələr",
+      "C": "Boyunun radikal limfodisseksiyası",
+      "D": "Fəqərəarası protruziyalar",
+      "E": "Ezofaqoskopiya"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "102",
+    "num": 102,
+    "q": "Fibrotoraks nədir?",
+    "options": {
+      "A": "Qanlı plevrit",
+      "B": "Plevra boşluğunda fibrinli ekssudat",
+      "C": "Travmatik plevrit",
+      "D": "İrinli plevrit",
+      "E": "Plevra üzərində fibroz qatın yaranması"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "103",
+    "num": 103,
+    "q": "Plevranın bədxassəli mezoteliomasının yaranmasında təxminən 90% hallarda nə səbəb olur?",
+    "options": {
+      "A": "Duru parafin",
+      "B": "Asbest",
+      "C": "Berillium",
+      "D": "Nikel",
+      "E": "Mis"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "104",
+    "num": 104,
+    "q": "Metastatik plevrit hansı xəstəlik zamanı müşahidə olunmur?",
+    "options": {
+      "A": "Kazeoz pnevmoniya",
+      "B": "Mədə - bağırsaq orqanlarının şişləri",
+      "C": "Sidik - ifrazat orqanlarının şişləri",
+      "D": "Ağciyər xərçəngi",
+      "E": "Süd vəzi xərçəngi"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "105",
+    "num": 105,
+    "q": "Obsrtuktiv yuxu apnoe səbəbi aşağıdakılardan hansı ola bilər?",
+    "options": {
+      "A": "Orta tənəffüs yollarının oklüziyası",
+      "B": "Aşağı tənəffüs yollarının oklüziyası",
+      "C": "Traxeya və iri bronxların oklüziyası",
+      "D": "Ağız - qırtlaq səviyyəsində yuxarı tənəffüs yollarının oklüziyası",
+      "E": "Tənəffüs əzələlərinə sinir impulslarının çatdırılmasının dayanması"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "106",
+    "num": 106,
+    "q": "Yuxu apnoe sindromu hansı xəstəliklərdə və ya patoloji hallarda adətən müşahidə edilmir?",
+    "options": {
+      "A": "Faringeal limfoid toxumanın hiperplaziyaları",
+      "B": "Qırtlağın şiş və kistalarında",
+      "C": "Arterial hipertenziyada",
+      "D": "Ağciyər kistasında",
+      "E": "Ağciyərlərin xroniki obstruktiv xəstəliyi"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "107",
+    "num": 107,
+    "q": "Hiperkapnik (ventilyasion) tənəffüs çatışmazlığı əsasən hansı patologiyada müşahidə olunur?",
+    "options": {
+      "A": "Ağciyər ödemi",
+      "B": "Ağciyərlərin xroniki obstruktiv xəstəliyi",
+      "C": "İdiopatik ağciyər fibrozu",
+      "D": "Pnevmoniya",
+      "E": "Kəskin respirator distress - sindrom"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "108",
+    "num": 108,
+    "q": "Hansı ağciyər zədələnmələrində Kəskin respirator distress-sindrom yaratmır?yaranmır?",
+    "options": {
+      "A": "Suda boğulma",
+      "B": "Toksik qazların inqalyasiyası",
+      "C": "Ağır torakal travma",
+      "D": "Diffuz ağciyər infeksiyası",
+      "E": "ACXOX (ağciyərlərin xroniki obstruktiv xəstəliyi)"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "109",
+    "num": 109,
+    "q": "Hansı ağciyərdən kənar vəziyyətlər Kəskin respirator distress - sindrom yaranmasında rol oynamır?",
+    "options": {
+      "A": "Ağır sepsis",
+      "B": "Massiv hemotransfuziya",
+      "C": "Kəskin pankreatit",
+      "D": "Kəskin xolesistit",
+      "E": "Hipovolemik şok"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "110",
+    "num": 110,
+    "q": "Sağlam, yaşayan donordan ağciyər payını adətən hansı xəstəliyi olan insana transplantasiya edirlər?",
+    "options": {
+      "A": "Limfangioleyomiomatoz",
+      "B": "Histiositoz X",
+      "C": "Mukovissidoz",
+      "D": "Bronxoalveolyar xərçəng",
+      "E": "Sarkoidoz"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "111",
+    "num": 111,
+    "q": "Atrovent preparatı hansı qrup dərmanlara aiddir?",
+    "options": {
+      "A": "Antixolinergik preparatlara",
+      "B": "Kromonlara",
+      "C": "Qısamüddətli təsirə malik β2 - aqonistlərə",
+      "D": "Uzunmüddətli təsirə malik β2 - aqonistlərə",
+      "E": "İnhalyasion qlükokortikosteroidlərə"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "112",
+    "num": 112,
+    "q": "Antileykotriyen preparatlarına hansı aiddir?",
+    "options": {
+      "A": "Telfast",
+      "B": "Aminofillin",
+      "C": "Motelukast",
+      "D": "Loratadin",
+      "E": "Ketotifen"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "113",
+    "num": 113,
+    "q": "Bronxial astmanın müalicəsində anti - İgE terapiyası məqsədi ilə nə istifadə edilir?",
+    "options": {
+      "A": "Loratadin",
+      "B": "Motelukast",
+      "C": "Ketotifen",
+      "D": "Omalizumab",
+      "E": "Zafirlukast"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "114",
+    "num": 114,
+    "q": "Bronxoektazların aparıcı kliniki simptomu nədir?",
+    "options": {
+      "A": "Boğulma tutmaları",
+      "B": "Arıqlama",
+      "C": "İrinli bəlğəmlə öskürək",
+      "D": "Selikli bəlğəmlə öskürək",
+      "E": "Qanhayxırma"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "115",
+    "num": 115,
+    "q": "Bronxoektazların yüksək həssaslığı və spesifikliyi ilə fərqlənən müasir qeyri - invaziv diaqnostika üsulu hansıdır?",
+    "options": {
+      "A": "Bronxoskopiya",
+      "B": "Bronxoqrafiya",
+      "C": "Kompüter tomoqrafiya",
+      "D": "Angioqrafiya",
+      "E": "Rentqenqrafiya"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "116",
+    "num": 116,
+    "q": "Kartagener sindromunun xüsusiyyətləri hansılardır?\n1. Orqanların transpozisiyası, 2. Bronxoektazlar, 3. Xroniki sinusit, 4. Mukovissidoz, 5. Ağ ciyər seqmentinin və ya payının hipoplaziyası",
+    "options": {
+      "A": "1,2,3",
+      "B": "3,4,5",
+      "C": "2,3",
+      "D": "2,3,5",
+      "E": "1,3"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "117",
+    "num": 117,
+    "q": "Bronxoektazların əsas auskultativ əlamətlərinə aşağıdakılardan hansı aiddir?",
+    "options": {
+      "A": "Zəif sərt tənəffüs",
+      "B": "Plevranın sürtünmə küyü",
+      "C": "Müxtəlif həcmli yaş xırıltılar, ara bir quru xırıltılarla",
+      "D": "Yayılmış quru xırıltılar, ara bir yaş xırıltılarla",
+      "E": "Krepitasiyalar"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "118",
+    "num": 118,
+    "q": "Bronxoektazların dəqiq, yüksək həssaslığı və spesifikliyi ilə fərqlənən, invaziv diaqnostika üsulu hansıdır?",
+    "options": {
+      "A": "Kompüter tomoqrafiya",
+      "B": "Angioqrafiya",
+      "C": "Bronxoqrafiya",
+      "D": "Bronxoskopiya",
+      "E": "Ağ ciyərlərin icmal rentgenoqrafiyası"
+    },
+    "correct": ["C"],
+    "note": "Bronxoqrafiya tarixi invaziv üsuldur. Hazırda diaqnoz nazik kəsikli KT ilə təsdiqlənir. [6]",
+    "special": null
+  },
+  {
+    "id": "119",
+    "num": 119,
+    "q": "Mukovissidoz xəstəliyi tənəffüs orqanlarından başqa hansı sistemi zədələyir?",
+    "options": {
+      "A": "Sümük sistemini",
+      "B": "Əzələlə sistemini",
+      "C": "Həzm sistemini",
+      "D": "Damar sistemini",
+      "E": "Sinir sistemini"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "120",
+    "num": 120,
+    "q": "Mukovissidozun spesifik diaqnostik müayinəsi hansıdır?",
+    "options": {
+      "A": "Tər testi",
+      "B": "Bronxoqrafiya",
+      "C": "Bəlğəmin müayinəsi",
+      "D": "Bronxodilatasion test",
+      "E": "Qanın müayinəsi"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "121",
+    "num": 121,
+    "q": "Emfizema zamanı döş qəfəsində vizual nə müşahidə etmək olar?",
+    "options": {
+      "A": "Döş qəfəsi dəyişikliksiz olur",
+      "B": "Döş sümüyünün qıfvari deformasiyası",
+      "C": "Çəlləkvari döş qəfəsi",
+      "D": "Kaxektik döş qəfəsi",
+      "E": "Döş sümüyünün qabarması"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "122",
+    "num": 122,
+    "q": "Aşağıdakılardan hansı emfizemalı xəstələrdə ölüm riskini artıran amillərə aid deyil?",
+    "options": {
+      "A": "Fiziki aktivlik",
+      "B": "Aşağı pay emfizeması",
+      "C": "Daimi oksigen qəbulu məcburiyyəti",
+      "D": "Hemoqlobinin səviyyəsinin aşağı olması",
+      "E": "Yüksək bədən çəkisi indeksi"
+    },
+    "correct": ["A", "E"],
+    "note": "A və E hər ikisi müdafiə oluna bilər. Ölüm riskini artıran amillər fiziki iş qabiliyyətinin azalması və aşağı bədən kütlə indeksidir. A-da «azalmış» sözü nəzərdə tutulubsa, tək cavab E-dir. [10]",
+    "special": null
+  },
+  {
+    "id": "123",
+    "num": 123,
+    "q": "Amforik tənəffüs hansı patologiyada eşidilə bilər?",
+    "options": {
+      "A": "Emfizema",
+      "B": "Ağciyər absesi",
+      "C": "Bronxoektazlar",
+      "D": "Krupoz pnevmoniya",
+      "E": "Bronxial astma"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "124",
+    "num": 124,
+    "q": "Ağciyər absesinin rentgenoloji şəkli necə olur?",
+    "options": {
+      "A": "Ağciyərin qeyri homogen kölgəliyi",
+      "B": "Rentgenoloji təyin edilmir",
+      "C": "Daxilində üfuqi maye səviyyəsi olan dairə",
+      "D": "Nazik divarlı boş dairə",
+      "E": "Üçbucaq şəkilli infiltrasiya"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "125",
+    "num": 125,
+    "q": "Ağciyər absesini ilk növbədə hansı xəstəliklə differensasiya etmək tövsiyyə olunur?",
+    "options": {
+      "A": "Kavernoz vərəm",
+      "B": "Ağciyər exinokokkozu",
+      "C": "Ağ ciyər xərçəngi",
+      "D": "Tuberkulyoma",
+      "E": "Asperqillyoma"
+    },
+    "correct": ["A"],
+    "note": "Kavernoz vərəm klassik müqayisədir. Boşluq əmələ gətirən ağciyər xərçəngi də istisna edilməlidir. [29]",
+    "special": null
+  },
+  {
+    "id": "126",
+    "num": 126,
+    "q": "Ağciyərlərin xroniki obstruktiv xəstəliyinin risk faktorları içərisində ilk növbədə aşağıdakılardan hansının rolu daha böyükdür?",
+    "options": {
+      "A": "Tütün tüstüsü",
+      "B": "Peşə tozları",
+      "C": "Oksidləşdirici stress",
+      "D": "Respirator infeksiyalar",
+      "E": "Genetik meyillik"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "127",
+    "num": 127,
+    "q": "Ağ ciyərlərin xroniki obstruktiv xəstəliyinin ağırlıq mərhələləri adətən nəyə əsasən müəyyən olunur?",
+    "options": {
+      "A": "Klinik simptomlara əsasən",
+      "B": "Bəlğəmin müayinəsinə əsasən",
+      "C": "Spirometriya nəticəsinə əsasən",
+      "D": "Qanın müayinəsinə əsasən",
+      "E": "Rentgenoloji müayinələrə əsasən"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "128",
+    "num": 128,
+    "q": "Hansı preparatlar ağ ciyərlərin xroniki obstruktiv xəstəliyinin müalicəsində əsas rol oynayır?",
+    "options": {
+      "A": "Bəlğəm mukokinetikləri",
+      "B": "Kortikosteroidlər",
+      "C": "Bronxolitiklər",
+      "D": "Antioksidantlar",
+      "E": "Antibiotiklər"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "129",
+    "num": 129,
+    "q": "Hamilə qadınlarda hansı antibiotikin istifadəsi döl üçün tam təhlükəsizdir?",
+    "options": {
+      "A": "Ofloksasin",
+      "B": "Vilprafen (Jozamisin)",
+      "C": "Seftriakson",
+      "D": "Gentamisin",
+      "E": "Tetrasiklin"
+    },
+    "correct": ["C"],
+    "note": "C ən əsaslandırılmış seçimdir. Seftriakson sefalosporindir. Bu qrupa aid dərmanlar göstəriş olduqda hamiləlikdə işlədilə bilər. «Tam təhlükəsiz» ifadəsi elmi baxımdan dəqiq deyil. [8]",
+    "special": null
+  },
+  {
+    "id": "130",
+    "num": 130,
+    "q": "Membranstabilizatorlarına hansı preparat aid deyil?",
+    "options": {
+      "A": "Na kromoqlikat",
+      "B": "Anaprilin",
+      "C": "Na nedokromil",
+      "D": "Ketotifen",
+      "E": "Ca antaqonistləri"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "131",
+    "num": 131,
+    "q": "Qlisiram preparatı hansı bitkidən alınıb?",
+    "options": {
+      "A": "Dazıotu",
+      "B": "Biyan kökü",
+      "C": "Çobanyastığı",
+      "D": "Bağayarpağı",
+      "E": "Andız"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "132",
+    "num": 132,
+    "q": "Ağciyər arteriyasının hipertenziyasının qiymətləndirilməsində ən informativ qeyri-invaziv müayinə üsulu hansıdır?",
+    "options": {
+      "A": "Rentgenqrafiya",
+      "B": "Spirometriya",
+      "C": "Elektokardioqrafiya",
+      "D": "Exokardioqrafiya",
+      "E": "Kompüter tomoqrafiya"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "133",
+    "num": 133,
+    "q": "İdiopatik fibrozlaşan alveolitdə, pnevmokoniozlarda ağciyərlərdə gedən fibrozlaşma prosesinin müalicəsində ilk növbədə hansı preparat istifadə olunmalıdır?",
+    "options": {
+      "A": "Aminoqlikozidlər",
+      "B": "Vitamin E",
+      "C": "İzoniazid",
+      "D": "Prednizolon",
+      "E": "Delagil"
+    },
+    "correct": ["D"],
+    "note": "D köhnə yanaşmadır. Prednizolon stabil idiopatik ağciyər fibrozunun standart müalicəsi deyil. [17]",
+    "special": null
+  },
+  {
+    "id": "134",
+    "num": 134,
+    "q": "Hansı bağırsaq paraziti inkişaf dövründə ağ ciyər toxumasını və nəfəs yollarını zədələyir?",
+    "options": {
+      "A": "Enterobioz",
+      "B": "Blastositoz",
+      "C": "Teniarinxoz",
+      "D": "Strongiloidoz",
+      "E": "Lyamblioz"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "135",
+    "num": 135,
+    "q": "Ağ ciyər exinokokkozuna aid rentgenoloji xüsusiyyət nədir?",
+    "options": {
+      "A": "Dairəvi kistanın kənarında oraqvari işıqlı xəttin olması",
+      "B": "Yayılmış infiltrasiya daxilində işıqlı sahələrin olması",
+      "C": "Qeyrihomogen kölgəlik",
+      "D": "Daxilində üfuqi maye səviyyəsi olan dairə",
+      "E": "Nazik divarlı kistoz boşluq"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "136",
+    "num": 136,
+    "q": "Kəskin respirator infeksiyaların ağırlıq əlaməti hansıdır?",
+    "options": {
+      "A": "Hemorragik simptom",
+      "B": "Sadalananların hamısı",
+      "C": "İlk dəfə baş vermiş qıcolmalar",
+      "D": "Tənəffüs çatışmazlığı",
+      "E": "Parenteral rehidratasiya tələb edən susuzlaşma"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "137",
+    "num": 137,
+    "q": "Qrip infeksiyasından sonra yorğunluq, zəiflik və s. postinfeksion asteniya əlamətləri neçə müddət davam edə bilər?",
+    "options": {
+      "A": "1 həftə",
+      "B": "10 gün",
+      "C": "3 - 4 gün",
+      "D": "2 - 3 həftə",
+      "E": "1 ay"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "138",
+    "num": 138,
+    "q": "Kəskin respirator infeksiya zamanı hamilələrdə əsasən hərarəti endirmək məqsədilə aşağıdakı preparatların hansının istifadəsi nisbətən təhlükəsizdir?",
+    "options": {
+      "A": "Amidopirin",
+      "B": "İbuprofen",
+      "C": "Analgin",
+      "D": "Aspirin",
+      "E": "Parasetamol"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "139",
+    "num": 139,
+    "q": "Hansı profilaktik vasitə qrip infeksiyasına qarşı tam müdafiəni təmin etməyə imkan verir?",
+    "options": {
+      "A": "Virus əleyhinə preparatların qəbulu",
+      "B": "Qripə qarşı vaksinasiya",
+      "C": "Qrip infeksiyasına qarşı tam müdafiəni təmin edən vasitə yoxdur",
+      "D": "Şəxsi gigiyenaya riayət",
+      "E": "Vitamin C və Exinaseya preparatları"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "140",
+    "num": 140,
+    "q": "Qripə qarşı vaksinasiyaya əks-göstəriş?",
+    "options": {
+      "A": "Yüksək hərarətlə müşayiət olunan xəstəliyi olanlar",
+      "B": "Keçmişdə vaksinə qarşı ağır reaksiyası olanlar",
+      "C": "6 aylıqdan kiçik uşaqlar",
+      "D": "Sadalananların hamısı",
+      "E": "Toyuq yumurtasına ağır allergiyası olan şəxslər"
+    },
+    "correct": ["B"],
+    "note": "B əvvəlki dozaya ağır allergik reaksiya olduqda eyni vaksin üçün əsas əks-göstərişdir. 6 aydan kiçiklər yaşa görə peyvənd edilmir, kəskin xəstəlikdə peyvənd təxirə salına bilər. Yumurta allergiyası özlüyündə əks-göstəriş olmadığı üçün köhnə D cavabı hazırda keçərli deyil. [16]",
+    "special": null
+  }
+]

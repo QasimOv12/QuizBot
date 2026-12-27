@@ -1,0 +1,16 @@
+C:\Users\black\source\repos\QuizBot\QuizBot\bin\Debug\net10.0\QuizBot.exe
+C:\Users\black\source\repos\QuizBot\QuizBot\bin\Debug\net10.0\QuizBot.deps.json
+C:\Users\black\source\repos\QuizBot\QuizBot\bin\Debug\net10.0\QuizBot.runtimeconfig.json
+C:\Users\black\source\repos\QuizBot\QuizBot\bin\Debug\net10.0\QuizBot.runtimeconfig.dev.json
+C:\Users\black\source\repos\QuizBot\QuizBot\bin\Debug\net10.0\QuizBot.dll
+C:\Users\black\source\repos\QuizBot\QuizBot\bin\Debug\net10.0\QuizBot.pdb
+C:\Users\black\source\repos\QuizBot\QuizBot\obj\Debug\net10.0\QuizBot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\black\source\repos\QuizBot\QuizBot\obj\Debug\net10.0\QuizBot.AssemblyInfoInputs.cache
+C:\Users\black\source\repos\QuizBot\QuizBot\obj\Debug\net10.0\QuizBot.AssemblyInfo.cs
+C:\Users\black\source\repos\QuizBot\QuizBot\obj\Debug\net10.0\QuizBot.csproj.CoreCompileInputs.cache
+C:\Users\black\source\repos\QuizBot\QuizBot\obj\Debug\net10.0\QuizBot.dll
+C:\Users\black\source\repos\QuizBot\QuizBot\obj\Debug\net10.0\refint\QuizBot.dll
+C:\Users\black\source\repos\QuizBot\QuizBot\obj\Debug\net10.0\QuizBot.pdb
+C:\Users\black\source\repos\QuizBot\QuizBot\obj\Debug\net10.0\QuizBot.genruntimeconfig.cache
+C:\Users\black\source\repos\QuizBot\QuizBot\obj\Debug\net10.0\ref\QuizBot.dll
+C:\Users\black\source\repos\QuizBot\QuizBot\obj\Debug\net10.0\QuizBot.csproj.Up2Date

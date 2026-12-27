@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "351",
+    "num": 351,
+    "q": "Hansı etiologiyalı pnevmoniya zamanı xəstənin rentgenoqrammasında nazik divarlı boşluq görünür:",
+    "options": {
+      "A": "Streptokokk",
+      "B": "Mikoplazma",
+      "C": "Stafilokokk",
+      "D": "Legionella",
+      "E": "Xlamidiya"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "352",
+    "num": 352,
+    "q": "Krupoz pnevmoniyanın qırmızı qaraciyərləşmə mərhələsi üçün xarakterikdir:",
+    "options": {
+      "A": "Crepitatio indux",
+      "B": "Perkusiyada qutu səsi",
+      "C": "Crepitatio redux",
+      "D": "Perkusiyada aydın ağciyər səsi",
+      "E": "Səs titrəməsinin qüvvətlənməsi və bronxial tənəffüs"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "353",
+    "num": 353,
+    "q": "Hansı hallarda inkişaf edən pnevmoniya nozokomial (xəstəxana daxili) adlanır:",
+    "options": {
+      "A": "Hospitalizasiya olunandan 48-72 saat sonra",
+      "B": "Stasionardan kənar, lakin xəstəliyi ağır keçirən və hospitalizasiya tələb olunan",
+      "C": "İmmunodefisitli vəziyyətlərdə",
+      "D": "Stasionara daxil olma müddətindən asılı olmayaraq xəstəxanada olduğu dövrdə",
+      "E": "Xəstəxanadan evə yazılarkən"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "354",
+    "num": 354,
+    "q": "AXOX-da bəlğəmin əsas morfoloji elementi:",
+    "options": {
+      "A": "Makrofaqdır",
+      "B": "Bazofil leykositlərdir",
+      "C": "Limfositdir",
+      "D": "Eozinofil leykositlərdir",
+      "E": "Neytrofil leykositlərdir"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "355",
+    "num": 355,
+    "q": "Bronxial astmada bəlğəmin əsas morfoloji elementi:",
+    "options": {
+      "A": "Limfositdir",
+      "B": "Neytrofil leykositlərdir",
+      "C": "Eozinofil leykositlərdir",
+      "D": "Makrofaqdır",
+      "E": "Bazofil leykositlərdir"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "356",
+    "num": 356,
+    "q": "AXOX-un risk faktorudur:\n1. Tütün çəkmək\n2. Soyuq hava\n3. Havada olan polyutanylar\n4. Allergenlər\n5. α1 antitripsin çatışmazlığı",
+    "options": {
+      "A": "4,5",
+      "B": "1,2,4",
+      "C": "1,3,5",
+      "D": "2,4,5",
+      "E": "2,3"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "357",
+    "num": 357,
+    "q": "AXOX- un kəskinləşməsində əsas rol oynayır:\n1. Streptococcus pneumoniae\n2. Mycoplasma\n3. Haemophilus influenza\n4. Chlamidia\n5. Moraxella catarhalis",
+    "options": {
+      "A": "1,5",
+      "B": "2,3,5",
+      "C": "1,3,5",
+      "D": "1,2",
+      "E": "2,3,4"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "358",
+    "num": 358,
+    "q": "Hansı Tiffno indeksidir:( FVC -ağ ciyərlərin güclənmiş həyat tutumu, FEV1 -sürətləndirilmiş nəfəs vermənin 1-ci saniyyədəki həcmi)",
+    "options": {
+      "A": "FVC x FEV1",
+      "B": "FVC",
+      "C": "FEV1",
+      "D": "FEV1 / FVC",
+      "E": "FVC / FEV1"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "359",
+    "num": 359,
+    "q": "Bronxodulatasion test aparmaq üçün istifadə olunur:",
+    "options": {
+      "A": "Uzun təsirli metilksantinlər",
+      "B": "Uzun təsirli antixolinergik dərmanlar",
+      "C": "Uzun təsirli β2-aqonistlər",
+      "D": "Qısa təsirli metilksantinlər",
+      "E": "Qısa təsirli β2-aqonistlər"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "360",
+    "num": 360,
+    "q": "Bir ağ ciyərin rentgenoloji total kölgəliyi müşahidə olunur:",
+    "options": {
+      "A": "Bronxoektaziya xəstəliyində",
+      "B": "Bronxial astmada",
+      "C": "Xronik bronxitdə",
+      "D": "Pnevmotoraksda",
+      "E": "Piylənmədə"
+    },
+    "correct": ["A"],
+    "note": "A yalnız ağır bronxoektazlar total atelektaz və ya ağciyər həcminin ciddi itkisi ilə müşayiət olunanda uyğundur. Total kölgəlik üçün daha tipik səbəblər total atelektaz və massiv plevral mayedir. D adətən şəffaflığı artırır. [33]",
+    "special": null
+  },
+  {
+    "id": "361",
+    "num": 361,
+    "q": "Seretide dərmanının tərkibi:",
+    "options": {
+      "A": "Salmeterol",
+      "B": "Salmeterol + flutikazon",
+      "C": "Formoterol + budesonid",
+      "D": "İpratropiy bromid + fenoterol",
+      "E": "Tiotropium"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "362",
+    "num": 362,
+    "q": "Symbicort dərmanının tərkibi:",
+    "options": {
+      "A": "Formoterol + budesonid",
+      "B": "Salmeterol",
+      "C": "Salmeterol + flutikazon",
+      "D": "İpratropium bromid + fenoterol",
+      "E": "Tiotropium"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "363",
+    "num": 363,
+    "q": "Ağciyərin xroniki obstruktiv xəstəliyinin I - ci (yüngül) ağırlıq dərəcəsinin funksional parametrləri hansılardır? ( FEV1 -sürətləndirilmiş nəfəs vermənin 1-ci saniyyədəki həcmi, FVC -ağ ciyərlərin güclənmiş həyat tutumu)",
+    "options": {
+      "A": "FEV1/FVC>70%; 50% ≤ FEV1>80%",
+      "B": "FEV1/FVC > 70%; FEV1 <80%",
+      "C": "FEV1/FVC <70%; 50% ≤ FEV1 < 80%",
+      "D": "FEV1/FVC<70%; 30% ≤ FEV1 <50%",
+      "E": "FEV1/FVC < 70%; FEV1 ≥ 80%"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "364",
+    "num": 364,
+    "q": "Ağciyərin xroniki obstruktiv xəstəliyinin II-ci (orta ağır) ağırlıq dərəcəsinin funksional parametrləri hansılardır? ( FEV1 -sürətləndirilmiş nəfəs vermənin 1-ci saniyyədəki həcmi, FVC -ağ ciyərlərin güclənmiş həyat tutumu)",
+    "options": {
+      "A": "FEV1/FVC <70%; 50% ≤ FEV1 < 80%",
+      "B": "FEV1/FVC > 70%; FEV1 <80%",
+      "C": "FEV1/FVC>70%; 50% ≤ FEV1>80%",
+      "D": "FEV1/FVC<70%; 30% ≤ FEV1 <50%",
+      "E": "FEV1/FVC < 70%; FEV1 ≥ 80%"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "365",
+    "num": 365,
+    "q": "Ağciyərin xroniki obstruktiv xəstəliyinin III-cü (ağır) ağırlıq dərəcəsinin funksional parametrləri hansılardır? ( FEV1 -sürətləndirilmiş nəfəs vermənin 1-ci saniyyədəki həcmi, FVC -ağ ciyərlərin güclənmiş həyat tutumu)",
+    "options": {
+      "A": "FEV1/FVC<70%; 30% ≤ FEV1 <50%",
+      "B": "FEV1/FVC < 70%; FEV1 ≥ 80%",
+      "C": "FEV1/FVC>70%; 50% ≤ FEV1>80%",
+      "D": "FEV1/FVC > 70%; FEV1 <80%",
+      "E": "FEV1/FVC <70%; 50% ≤ FEV1 < 80%"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "366",
+    "num": 366,
+    "q": "Ağciyərin xroniki obstruktiv xəstəliyinin IV-cü (çox ağır) ağırlıq dərəcəsinin funksional parametrləri hansılardır? ( FEV1 -sürətləndirilmiş nəfəs vermənin 1-ci saniyyədəki həcmi, FVC -ağ ciyərlərin güclənmiş həyat tutumu)",
+    "options": {
+      "A": "FEV1/FVC > 70%; FEV1 <80%",
+      "B": "FEV1/FVC < 70%; FEV1 <30%",
+      "C": "FEV1/FVC>70%; 50% ≤ FEV1>80%",
+      "D": "FEV1/FVC<70%; 30% ≤ FEV1 <50%",
+      "E": "FEV1/FVC <70%; 50% ≤ FEV1 < 80%"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "367",
+    "num": 367,
+    "q": "Hansı əlamətlər ağciyərin xroniki obstruktiv xəstəliyinin emfizematoz formasının xüsusiyyəti deyil?",
+    "options": {
+      "A": "Eritrositoz səciyyəvi deyil",
+      "B": "Əksər hallarda çəkinin azalması rast gəlinir",
+      "C": "Ağciyərin emfizeması",
+      "D": "Bəlğəmin hipersekresiyası",
+      "E": "Təngənəfəslik>öskürək(“Təngnəfəslik öskürəkdən daha çox narahat edir”)"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "368",
+    "num": 368,
+    "q": "Ağciyər hiperinflyasiyasının rentgenoloji əlaməti deyil:",
+    "options": {
+      "A": "Retrosternal sahənin böyüməsi",
+      "B": "Yan proyeksiyada diafraqmanın yastılanması",
+      "C": "Damar şəklinin qısa müddətdə kəsadlaşması",
+      "D": "Ağciyərdə infiltratın olması",
+      "E": "Ağciyərdə şəffaflığın artması"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "369",
+    "num": 369,
+    "q": "Bosentan preparatı hansı xəstəliyin müalicəsində istifadə olunur?",
+    "options": {
+      "A": "Ağciyərin I-li pulmonar hipertenziyasında",
+      "B": "Plevritlərdə",
+      "C": "Bronxial astmada",
+      "D": "Pnevmoniyada",
+      "E": "Sarkoidozda"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "370",
+    "num": 370,
+    "q": "Restriktiv tip ventilyasiya pozğunluğu hansı xəstəlik üçün xarakterdir?",
+    "options": {
+      "A": "Emfizema",
+      "B": "Sarkoidoz",
+      "C": "Bronxial astma",
+      "D": "Ağciyərlərin xroniki obstruktiv xəstəliyi",
+      "E": "Kəskin bronxit"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "371",
+    "num": 371,
+    "q": "Hansı xroniki xəstəliyi olan şəxslərdə vərəmə yoluxma ehtimalı daha yüksəkdir?",
+    "options": {
+      "A": "Ağ ciyərlərin xroniki obstruktiv xəstəliyi",
+      "B": "Xroniki hepatit",
+      "C": "Şəkərli diabet",
+      "D": "Xroniki qastrit",
+      "E": "Arterial hipertenziya"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "372",
+    "num": 372,
+    "q": "QİÇS - də baş verən pnevmoniyanın törədicisi əsasən hansı agentdir?",
+    "options": {
+      "A": "Pseudomonas aeruginosa",
+      "B": "Pneumocystis carinii",
+      "C": "Esherechia coli",
+      "D": "Chlamidiae pneumoniae",
+      "E": "Streptococcus pneumoniae"
+    },
+    "correct": ["B"],
+    "note": "İnsanda törədicinin müasir adı Pneumocystis jirovecii-dir. [28]",
+    "special": null
+  },
+  {
+    "id": "373",
+    "num": 373,
+    "q": "Mukovissidoz xəstəliyi zamanı xəstələrin tərində normadan artıq olur:",
+    "options": {
+      "A": "Maqnezium",
+      "B": "Kalsium",
+      "C": "Xlor",
+      "D": "Dəmir",
+      "E": "Fosfor"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "374",
+    "num": 374,
+    "q": "AXOX-un neçə ağırlıq dərəcəsi var?",
+    "options": {
+      "A": "3",
+      "B": "2",
+      "C": "4",
+      "D": "6",
+      "E": "5"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "375",
+    "num": 375,
+    "q": "AXOX-un kəskinləşməsinin ən önəmli etioloji faktoru hansıdır?",
+    "options": {
+      "A": "Kəskin respirator virus infeksiyası (KRVİ)",
+      "B": "Peşə zərərli təsirləri",
+      "C": "Alkohol qəbulu",
+      "D": "Hava pollyutantları",
+      "E": "Siqaret tüstüsü"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "376",
+    "num": 376,
+    "q": "AXOX-un ağciyər komponentlərinə aid deyil:",
+    "options": {
+      "A": "Tənəffüs yollarının obstruksiyası",
+      "B": "Mukosiliar disfunksiya",
+      "C": "Tənəffüs əzələlərinin destruksiyası",
+      "D": "Tənəffüs yollarının struktur dəyişiklikləri",
+      "E": "Tənəffüs yollarının iltihabı"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "377",
+    "num": 377,
+    "q": "AXOX-un uzunmüddətli müalicəsində secim bronxolitik hansıdır?",
+    "options": {
+      "A": "Tiotropium bromid",
+      "B": "Ventolin",
+      "C": "Salbutamol",
+      "D": "Eufillin",
+      "E": "İpratropium bromid"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "378",
+    "num": 378,
+    "q": "İnterstisial pnevmoniyanı səciyyələndirən xüsusiyyətlərə aid deyil:",
+    "options": {
+      "A": "Xəstədə inspirator təngənəfəsliyin olması",
+      "B": "Qan damarları divarının birləşdirici toxumasının prosesə cəlb olunması",
+      "C": "Peribronxial toxumanın prosesə cəlb olunması",
+      "D": "Xəstədə ekspirator təngənəfəsliyin olması",
+      "E": "Alveoll divarlarında fibroz toxumanın olması"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "379",
+    "num": 379,
+    "q": "Pnevmoniyanın diaqnostikasında mütləq aparılan müayinəyə aid deyil:",
+    "options": {
+      "A": "Qanın biokimyəvi göstəricilərinin təyini",
+      "B": "Fibrobronxoskopik müayinə",
+      "C": "Bəlğəmin bakterioloji müayinəsi",
+      "D": "Rentgenoloji müayinə (2 proeksiyada R-şəkil)",
+      "E": "Bəlğəmin ümumi müayinəsi"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "380",
+    "num": 380,
+    "q": "Mycoplasma pneumoniae və Chlamydia pneumoniae mənşəli atipik pnevmoniyaların səciyyəvi xüsusiyyətinə aid deyil:",
+    "options": {
+      "A": "Qeyri-produktiv öskürək.",
+      "B": "Leykositozun olmaması",
+      "C": "Mialgiya, artralgiya",
+      "D": "Tədricən başlanma",
+      "E": "Paslı bəlğəmli öskürək"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "381",
+    "num": 381,
+    "q": "Bronxial astmanın qlükokortikoidlərlə sistem müalicəsinin ağırlaşmalarına aid deyil:",
+    "options": {
+      "A": "Hipotoniya",
+      "B": "Böyrəküstü vəzin disfunksiyası",
+      "C": "Arterial hipertenziya",
+      "D": "Osteoporoz",
+      "E": "Hiperqlikemiya"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "382",
+    "num": 382,
+    "q": "Ağciyər emfizemasına səciyyəvidir:",
+    "options": {
+      "A": "Sərt tənəffüs",
+      "B": "Güclənmiş vezikulyar tənəffüs",
+      "C": "Hər iki tərəfdə zəifləmiş vezikulyar tənəffüs",
+      "D": "Bronxial tənəffüs",
+      "E": "Vezikulyar tənəffüs"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "383",
+    "num": 383,
+    "q": "Bronxial astmada istifadə olunmur:",
+    "options": {
+      "A": "β2-aqonistlər",
+      "B": "β2-adrenoblokatorlar",
+      "C": "Metilksantinlər",
+      "D": "İnhalyasion qlükokortikosteroidlər",
+      "E": "Xolinolitiklər"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "384",
+    "num": 384,
+    "q": "Xəstəxanadan kənar pnevmoniya diaqnozunun təsdiqlənməsində əhəmiyyətsizdir:",
+    "options": {
+      "A": "Leykositoz",
+      "B": "Xəstəliyin başlanğıcında kəskin əmələ gələn qızdırma (>38. 0° C)",
+      "C": "Amforik tənəffüs",
+      "D": "Fizikal əlamətlər (krepitasiya və/yaxud kiçik qabarcıqlı xırıltılar, bronxial tənəffüs, perkutor səsin kütləşməsi)",
+      "E": "Bəlğəmli öskürək"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "385",
+    "num": 385,
+    "q": "Nazokomial pnevmoniyanın risk amillərindən deyil:",
+    "options": {
+      "A": "Koma",
+      "B": "Tütünçəkmə",
+      "C": "Yaşı 65-dən yuxarı xəstələr",
+      "D": "Xəstələrin intubasiyası",
+      "E": "Dislipidemiya"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "386",
+    "num": 386,
+    "q": "Bronxektaziya xəstəliyinin ən effektiv qeyri-medikamentoz müalicə metodudur:",
+    "options": {
+      "A": "Plazmaferez",
+      "B": "Postural drenaj",
+      "C": "Oksigenterapiya",
+      "D": "Tənəffüs gimnastikası",
+      "E": "Döş qəfəsinin massajı"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "387",
+    "num": 387,
+    "q": "Ağciyər arteriyasının tromboemboliyasının klininiki təzahürlərindən deyil:",
+    "options": {
+      "A": "İrinli bəlğəm ifrazı",
+      "B": "Təngnəfəslik",
+      "C": "Sianoz",
+      "D": "Döş qəfəsində ağrı",
+      "E": "Taxikardiya və ritm pozğunluğu"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "388",
+    "num": 388,
+    "q": "Qısatəsirli β-2 aqonistinə aiddir:",
+    "options": {
+      "A": "Salbutamol",
+      "B": "Troventol",
+      "C": "Salmeterol",
+      "D": "Atrovent",
+      "E": "İntal"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "389",
+    "num": 389,
+    "q": "Aşağıdakılardan hansı aerozolun tərkibində M-xolinolitik mövcuddur?",
+    "options": {
+      "A": "Bekotid",
+      "B": "Ventolin",
+      "C": "Pulmikort",
+      "D": "Ditek",
+      "E": "Berodual"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "390",
+    "num": 390,
+    "q": "Xəstəxanadankənar pnevmoniyanın əsas törədicisi hansıdır?",
+    "options": {
+      "A": "Pnevmokokk",
+      "B": "Stafilokokk",
+      "C": "Klebsiyella",
+      "D": "Hemofil çöpləri",
+      "E": "Legionella"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "391",
+    "num": 391,
+    "q": "Hansı dərman preparatı inqalyasion kortikosteroidə aiddir?",
+    "options": {
+      "A": "Salmeterol",
+      "B": "Natrium kromoqlikat",
+      "C": "Flutikazon",
+      "D": "İpratropium bromid",
+      "E": "Salbutamol"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "392",
+    "num": 392,
+    "q": "Antileykotriyen dərman preparatlarına hansı aiddir?",
+    "options": {
+      "A": "Montelukast",
+      "B": "Tiotropium bromid",
+      "C": "Budesonid",
+      "D": "Formoterol",
+      "E": "Omalizumab"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "393",
+    "num": 393,
+    "q": "Bronxial astmanın bazis terapiyasında hansı qrup preparatlar istifadə olunur?",
+    "options": {
+      "A": "Metilksantinlər + inhalyasion qlükokortikosteroidlər",
+      "B": "Antibiotiklər",
+      "C": "Antihistaminlər",
+      "D": "İnhalyasion qlükokortikosteroidlər + β2 aqonistlər",
+      "E": "Antileykotriyenlər"
+    },
+    "correct": ["D"],
+    "note": "D əsas kombinasiyadır. E də bəzi hallarda alternativ və ya əlavə nəzarətedici vasitə kimi istifadə olunur. [12]",
+    "special": null
+  },
+  {
+    "id": "394",
+    "num": 394,
+    "q": "Hansı dərman preparatı uzunmüddətli β2 aqonistinə aiddir?",
+    "options": {
+      "A": "Salmeterol",
+      "B": "Salbutamol",
+      "C": "İpratropium bromid",
+      "D": "Ketotifen",
+      "E": "Terbutalin"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "395",
+    "num": 395,
+    "q": "Pnevmoniyanın atipik törədicisi hansıdır?",
+    "options": {
+      "A": "Pnevmokokk",
+      "B": "Klebsiella pneumoniae",
+      "C": "Stafilokokk",
+      "D": "Xlamidiya",
+      "E": "Hemofil çöp"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "396",
+    "num": 396,
+    "q": "Pnevmoniyanın həyat üçün təhlükəli ağırlaşması hansıdır?",
+    "options": {
+      "A": "Ekssudativ plevrit",
+      "B": "İnfeksion-toksiki şok",
+      "C": "Perikardit",
+      "D": "Miokardit",
+      "E": "Ağciyərin absesi"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "397",
+    "num": 397,
+    "q": "Vezikulyar tənəffüs nədir və harada eşidilir?",
+    "options": {
+      "A": "Qırtlaq üzərində eşidilən tənəffüsdür",
+      "B": "Ağciyər toxuması üzərində eşidilən alveolyar tənəffüsdür",
+      "C": "Larinqotraxeal tənəffüsdür",
+      "D": "Traxeya üzərində eşidilən tənəffüsdür",
+      "E": "Böyük bronxlar üzərində eşidilən tənəffüsdür"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "398",
+    "num": 398,
+    "q": "Əlavə tənəffüs küyü olan krepitasiya harada əmələ gəlir?",
+    "options": {
+      "A": "Alveollarda",
+      "B": "Bronxlarda",
+      "C": "Traxeya və bronxlarda",
+      "D": "Qırtlaqda",
+      "E": "Traxeyada"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "399",
+    "num": 399,
+    "q": "Bronxial astma tutması zamanı aşağıdakılardan hansının istifadəsi tövsiyyə olunur?",
+    "options": {
+      "A": "Antibiotiklər",
+      "B": "Uzun müddətli təsirə malik β2 aqonistlər",
+      "C": "Mukolitiklər",
+      "D": "Qısa təsirli inhalyasion β2 aqonistlər",
+      "E": "Sedativ preparatlar"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "400",
+    "num": 400,
+    "q": "Metilksantinlərə aşağıdakılardan hansı aiddir?",
+    "options": {
+      "A": "Montelukast",
+      "B": "Teofillin",
+      "C": "Omalizumab",
+      "D": "Budesonid",
+      "E": "Flutikazon"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "401",
+    "num": 401,
+    "q": "Tənəffüs çatışmazlığının diaqnostikasında əsas üsul hansıdır?",
+    "options": {
+      "A": "Qanda dəmirin təyini",
+      "B": "EKQ",
+      "C": "Qanda hemoqlobinin təyini",
+      "D": "Stress testlər",
+      "E": "Arterial qanın qaz tərkibinin təyini"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "402",
+    "num": 402,
+    "q": "Ağciyər arteriyasının tromboemboliyasının yaranmasında trombun əsas mənbəyi harada yerləşir?",
+    "options": {
+      "A": "Aşağı ətrafın dərin venaları",
+      "B": "Yuxarı ətraflraın arteriyaları",
+      "C": "Ürəyin sol qulaqcığı",
+      "D": "Ürəyin sol mədəciyi",
+      "E": "Aorta"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "403",
+    "num": 403,
+    "q": "Ağciyər arteriyasının tromboemboliyası zamanı ürəyin əsasən hansı hissəsinin yüklənməsi olur?",
+    "options": {
+      "A": "Hər iki qulaqcıq",
+      "B": "Sol mədəcik",
+      "C": "Sağ mədəcik",
+      "D": "Sol qulaqcıq",
+      "E": "Sol boşluqlar"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "404",
+    "num": 404,
+    "q": "Ağciyər arteriyasının tromboemboliyası zamanı sağ mədəciyin disfunksiyasını təyin etmək üçün hansı müayinə üsulu tövsiyə olunur?",
+    "options": {
+      "A": "Exokardioqrafiya",
+      "B": "Qanda D-dimerin təyini",
+      "C": "Ağciyərlərin ssintiqrafiyası",
+      "D": "Rentgen müayinəsi",
+      "E": "EKQ"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "405",
+    "num": 405,
+    "q": "Xroniki tənəffüs çatışmazlığı nəticəsində ürək-damar sistemində ən çox inkişaf edən ağırlaşma hansıdır?",
+    "options": {
+      "A": "Sağ mədəciyin hipetrofiya və yüklənməsi",
+      "B": "Arterial hipotenziya",
+      "C": "Dislipidemiya",
+      "D": "Hipertrofik kardiomiopatiya",
+      "E": "Arterial hipertenziya"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "406",
+    "num": 406,
+    "q": "Ağciyər ürəyinin xarakter rentgenoloji əlaməti hansıdır?",
+    "options": {
+      "A": "Ağciyərlərdə patoloji kölgəliklərin aşkar olunması",
+      "B": "Sol qulaqcıq hesabına ürəyin sola genişlənməsi",
+      "C": "Ağciyərlərdə ocaqlı dəyişikliklərin aşkar olunması",
+      "D": "Sağ kameralar hesabına ürəyin sağa genişlənməsi",
+      "E": "Sol mədəcik hesabına ürəyin sola genişlənməsi"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "407",
+    "num": 407,
+    "q": "Bronxların spazmı zamanı hansı növ təngnəfəslik qeyd olunur?",
+    "options": {
+      "A": "Kussmaul tənəffüsü",
+      "B": "Stridoroz tənəffüs",
+      "C": "Çeyn-Stoks tənəffüsü",
+      "D": "İnspirator təngnəfəslik",
+      "E": "Ekspirator təngnəfəslik"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "408",
+    "num": 408,
+    "q": "Hidrotoraks zamanı hansı perkutor səs qeyd olunur?",
+    "options": {
+      "A": "Aydın",
+      "B": "Timpanik",
+      "C": "Qutu səsi",
+      "D": "Küt və ya kütləşmiş",
+      "E": "Metallik"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "409",
+    "num": 409,
+    "q": "Ekssudativ plevrit və ya hidrotorks zamanı hansı növ təngnəfəslik qeyd olunur?",
+    "options": {
+      "A": "Ekspirator təngnəfəslik",
+      "B": "Kussmaul tənəffüsü",
+      "C": "Stridoroz tənəffüs",
+      "D": "Çeyn-Stoks tənəffüsü",
+      "E": "İnspirator təngnəfəslik"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "410",
+    "num": 410,
+    "q": "Ekksudativ plevrit və ya hidrotoraks zamanı ağciyərlərin auskultasiyası zamanı nə eşidilir?",
+    "options": {
+      "A": "Yaş xırıltılar",
+      "B": "Amforik tənəffüs",
+      "C": "Sərt tənəffüs",
+      "D": "zəifləmiş vezikulyar tənəffüs",
+      "E": "Bronxial tənəffüs"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "411",
+    "num": 411,
+    "q": "Hansı müayinə bronxoektazlar zamanı “qızıl” standart sayılır?",
+    "options": {
+      "A": "Rentgenoskopiya",
+      "B": "Angiopulmonoqrafiya",
+      "C": "Flüroqrafiya",
+      "D": "Bronxoqrafiya",
+      "E": "USM"
+    },
+    "correct": ["D"],
+    "note": "D tarixi qızıl standartdır. Hazırda nazik kəsikli KT istifadə edilir. [6]",
+    "special": null
+  },
+  {
+    "id": "412",
+    "num": 412,
+    "q": "Hansı müayinə zamanı bir başa plevra boşluğuna baxış aparılır?",
+    "options": {
+      "A": "Rentgenoskopiya",
+      "B": "Torakoskopiya",
+      "C": "Flüroqrafiya",
+      "D": "Bronxoskopiya",
+      "E": "Termoqrafiya"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "413",
+    "num": 413,
+    "q": "Ağciyər şişlərinin diaqnostikasında daha informativdir:",
+    "options": {
+      "A": "Ultrasəs müayinəsi",
+      "B": "Kompyuter tomoqrafiyası",
+      "C": "Flüroqrafiya",
+      "D": "Termoqrafiya",
+      "E": "Rentgenoqrafiya"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "414",
+    "num": 414,
+    "q": "Hansı xəstəlik zamanı USM daha informativdir:",
+    "options": {
+      "A": "Ağciyərlərin xroniki obstruktiv xəstəliyində",
+      "B": "Eksudativ plevtitdə",
+      "C": "Ağciyərlərin şişlərində",
+      "D": "Pnevmoniyada",
+      "E": "Bronxoektaziya xəstəliyində"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "415",
+    "num": 415,
+    "q": "AXOX-un ağırlaşması deyil:",
+    "options": {
+      "A": "Ağciyər qanaxması",
+      "B": "Eritrositoz",
+      "C": "Ağciyər arterial hipertenziyası",
+      "D": "Tənəffüs çatışmazlığı",
+      "E": "Ağciyərin emfizeması"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "416",
+    "num": 416,
+    "q": "Bronxial astmanın diaqnostikasında ən informativ müayinə üsulu:",
+    "options": {
+      "A": "Spirometriya",
+      "B": "Rentgenoqrafiya",
+      "C": "Kompüter tomoqrafiyası",
+      "D": "USM",
+      "E": "MRT"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "417",
+    "num": 417,
+    "q": "AXOX-un diaqnostikasında ən informativ müayinə üsulu:",
+    "options": {
+      "A": "Spirometriya",
+      "B": "Rentgenoqrafiya",
+      "C": "MRT",
+      "D": "USM",
+      "E": "Kompüter tomoqrafiyası"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "418",
+    "num": 418,
+    "q": "Hansı pnevmokoniozda plevranın zədələnməsi daha xarakterikdir:",
+    "options": {
+      "A": "Antrakoz",
+      "B": "Alyuminoz",
+      "C": "Berillioz",
+      "D": "Silikoz",
+      "E": "Asbestoz"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "419",
+    "num": 419,
+    "q": "AXOX-lu xəstələrdə xarici tənəffüs funksiyası müayinə olunduqda, obstruksiya əlamətidir:",
+    "options": {
+      "A": "Tifno indeksinin azalması",
+      "B": "Ağciyərin həyat tutumunun artması",
+      "C": "Qalıq həcmin azalması",
+      "D": "Tifno indeksinin dəyişməməsi",
+      "E": "Tifno indeksinin artması"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "420",
+    "num": 420,
+    "q": "Pnevmoniyanın antibiotiklə müalicəsi kəsilir:",
+    "options": {
+      "A": "Müalicədən 1 həftə sonra",
+      "B": "Xəstəliyin klinik və rentgenoloji əlamətləri itəndən sonra",
+      "C": "Bədən hərarəti normallaşdıqdan 2-3 gün sonra",
+      "D": "Ağciyərdə xırıltılar itdikdən sonra",
+      "E": "EÇS normaya düşəndən sonra"
+    },
+    "correct": ["C"],
+    "note": "Təkcə hərarətin normallaşması kifayət deyil. Klinik stabillik və müalicə müddəti də nəzərə alınır. [21, 9]",
+    "special": null
+  },
+  {
+    "id": "421",
+    "num": 421,
+    "q": "AXOXun əlamətləri:\n1. produktiv öskürək\n2. ekspirator təngənəfəslik\n3. döş qəfəsində ağrı\n4. hemoptis\n5. inspirator təngənəfəslik",
+    "options": {
+      "A": "1, 3, 4",
+      "B": "1, 2",
+      "C": "1, 3, 5",
+      "D": "2, 3",
+      "E": "1, 4, 5"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "422",
+    "num": 422,
+    "q": "AXOX zamanı qeyd edilmir:\n1. produktiv öskürək;\n2. qanda eozinofiliya;\n3. təngənəfəslik;\n4. ürək nahiyəsində ağrı;\n5. nəfəs aldıqda döş qəfəsində ağrı;",
+    "options": {
+      "A": "1,3,5",
+      "B": "1,2,3",
+      "C": "1,5",
+      "D": "2,4,5",
+      "E": "2,3"
+    },
+    "correct": ["D"],
+    "note": "D klassik test cavabıdır. AXOX olan bəzi insanlarda qanda eozinofillər yüksələ bilər. [25]",
+    "special": null
+  }
+]

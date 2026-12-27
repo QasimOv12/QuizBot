@@ -1,0 +1,1067 @@
+[
+  {
+    "id": "211",
+    "num": 211,
+    "q": "Bronxial astmanın qlükokortikoidlərlə sistem müalicəsinin ağırlaşmalarına aid deyil:",
+    "options": {
+      "A": "Hiperqlikemiya",
+      "B": "Hipotoniya",
+      "C": "Osteoporoz",
+      "D": "Böyrəküstü vəzin disfunksiyası",
+      "E": "Arterial hipertenziya"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "212",
+    "num": 212,
+    "q": "Ağciyər emfizemasına səciyyəvidir:",
+    "options": {
+      "A": "Sərt tənəffüs",
+      "B": "Güclənmiş vezikulyar tənəffüs",
+      "C": "Zəifləmiş vezikulyar tənəffüs",
+      "D": "Vezikulyar tənəffüs",
+      "E": "Bronxial tənəffüs"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "213",
+    "num": 213,
+    "q": "Bronxial astmada istifadə olunmur:",
+    "options": {
+      "A": "İnhalyasion qlükokortikosteroidlər",
+      "B": "β2-aqonistlər",
+      "C": "β2-adrenoblokatorlar",
+      "D": "Xolinolitiklər",
+      "E": "Metilksantinlər"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "214",
+    "num": 214,
+    "q": "Xəstəxanadan kənar pnevmoniya diaqnozunun verifikasiyasına hansı kliniki əlamət aid deyil:",
+    "options": {
+      "A": "Leykositoz 10x109/l",
+      "B": "Amforik tənəffüs",
+      "C": "Fizikal əlamətlər (krepitasiya və/yaxud kiçik qabarcıqlı xırıltılar, bronxial tənəffüs, perkutor səsin qısalması)",
+      "D": "Bəlğəmli öskürək",
+      "E": "Xəstəliyin əvvəlində kəskin əmələ gələn qızdırma (>38. 0 °C)"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "215",
+    "num": 215,
+    "q": "Nozokomial pnevmoniyanın risk amillərindən deyil:",
+    "options": {
+      "A": "Koma",
+      "B": "Metabolik asidoz",
+      "C": "Alkoqolizm",
+      "D": "Tütünçəkmə",
+      "E": "Dislipidemiya"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "216",
+    "num": 216,
+    "q": "Nozokomial pnevmoniyanın tibbi manipulyasiyalarla bağlı risk amillərindən deyil:",
+    "options": {
+      "A": "Şəkərli diabet",
+      "B": "Damardaxili kateterlərin istifadəsi",
+      "C": "Uzunmüddətli hospitalizasiya",
+      "D": "Endotraxeal intubasiya",
+      "E": "Nazoqastral zondun istifadəsi"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "217",
+    "num": 217,
+    "q": "Bronxektaziya xəstəliyinin ən effektiv qeyri-medikamentoz müalicə metodudur:",
+    "options": {
+      "A": "Tənəffüs gimnastikası",
+      "B": "Döş qəfəsinin massajı",
+      "C": "Plazmaferez",
+      "D": "Oksigenterapiya",
+      "E": "Postural drenaj"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "218",
+    "num": 218,
+    "q": "Ağciyər arteriyasının tromboemboliyasının risk amillərindən deyil:",
+    "options": {
+      "A": "Onkoloji xəstəliklər",
+      "B": "Anamnezdə dərin venaların trombozu",
+      "C": "Cərrahi müdaxilə",
+      "D": "Şəkərli diabet",
+      "E": "Siqaretçəkmə"
+    },
+    "correct": ["E"],
+    "note": "ESC-nin risk amilləri cədvəlinə əsasən E ən yaxın seçimdir. Şəkərli diabet zəif risk amili kimi siyahıdadır. Siqaretçəkmə həmin cədvəldə ayrıca göstərilmir, lakin meta-analizdə risklə zəif əlaqə aşkarlanıb. Qəti istisna yoxdur. [4, 5]",
+    "special": null
+  },
+  {
+    "id": "219",
+    "num": 219,
+    "q": "Ağciyər arteriyasının tromboemboliyasının klinkini təzahürlərindən deyil:",
+    "options": {
+      "A": "Taxikardiya və ritm pozğunluğu",
+      "B": "Döş qəfəsində ağrı",
+      "C": "Öskürək",
+      "D": "Təngnəfəslik",
+      "E": "Hipotermiya"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "220",
+    "num": 220,
+    "q": "Obliterəedici bronxiolitin kardinal əlaməti hansıdır?",
+    "options": {
+      "A": "Diffuz isti sianoz",
+      "B": "Az produktiv öskürək",
+      "C": "Krepitasiya",
+      "D": "Subfebril hərarət",
+      "E": "Proqressivləşən təngnəfəslik"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "221",
+    "num": 221,
+    "q": "Qısatəsirli β-2 aqonistinə hansı preparat aiddir?",
+    "options": {
+      "A": "İzadrin",
+      "B": "Salbutamol",
+      "C": "İntal",
+      "D": "Salmeterol",
+      "E": "Atrovent"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "222",
+    "num": 222,
+    "q": "Aşağıdakılardan hansı aerozolun tərkibində M-xolinolitik mövcuddur?",
+    "options": {
+      "A": "Bekotid",
+      "B": "Pulmikort",
+      "C": "Ventolin",
+      "D": "Ditek",
+      "E": "Berodual"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "223",
+    "num": 223,
+    "q": "Xəstəxanadankənar pnevmoniyaların əsas törədicisi hansıdır?",
+    "options": {
+      "A": "Pnevmokokk",
+      "B": "Stafilokokk",
+      "C": "Legionella",
+      "D": "Klebsiyella",
+      "E": "Hemofil çöpləri"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "224",
+    "num": 224,
+    "q": "Hansı dərman preparatı inqalyasion kortikosteroidə aiddir?",
+    "options": {
+      "A": "Salbutamol",
+      "B": "Salmeterol",
+      "C": "Flutikazon",
+      "D": "Natrium kromoqlikat",
+      "E": "İpratropium bromid"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "225",
+    "num": 225,
+    "q": "Antileykotriyen dərman preparatlarına hansı aiddir?",
+    "options": {
+      "A": "Omalizumab",
+      "B": "Formoterol",
+      "C": "Budesonid",
+      "D": "Tiotropium bromid",
+      "E": "Montelukast"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "226",
+    "num": 226,
+    "q": "Bronxial astmanın bazis terapiyasında hansı qrup preparatlar istifadə olunmur?",
+    "options": {
+      "A": "Antileykotriyenlər",
+      "B": "İnhalyasion qlükokortikosteroidlər",
+      "C": "Xolinolitiklər",
+      "D": "Antibiotiklər",
+      "E": "β2 aqonistlər"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "227",
+    "num": 227,
+    "q": "Hansı dərman preparatı uzunmüddətli β2 aqonistinə aiddir?",
+    "options": {
+      "A": "Salbutamol",
+      "B": "Ketotifen",
+      "C": "Salmeterol",
+      "D": "Terbutalin",
+      "E": "İpratropium bromid"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "228",
+    "num": 228,
+    "q": "Hansı preparat bronxospastik təsir göstərmir?",
+    "options": {
+      "A": "Leykotriyenlər",
+      "B": "Prostaqlandinlər",
+      "C": "Prednizolon",
+      "D": "Atenolol",
+      "E": "Histamin"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "229",
+    "num": 229,
+    "q": "Atipik pnevmoniyanın törədiciləri hansılardır?",
+    "options": {
+      "A": "Pnevmokokk, mikoplazma",
+      "B": "Xlamidiya, legionella",
+      "C": "Xlamidiya, hemofil çöp",
+      "D": "Pnevmokokk, stafilokokk",
+      "E": "Pnevmokokk, legionella"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "230",
+    "num": 230,
+    "q": "Pnevmoniyanın həyat üçün təhlükəli ağırlaşması hansıdır?",
+    "options": {
+      "A": "Miokardit",
+      "B": "Ekssudativ plevrit",
+      "C": "Perikardit",
+      "D": "Ağciyərin absesi",
+      "E": "İnfeksion-toksiki şok"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "231",
+    "num": 231,
+    "q": "Vezikulyar tənəffüs nədir və harada eşidilir?",
+    "options": {
+      "A": "Böyük bronxlar üzərində eşidilən tənəffüsdür",
+      "B": "Traxeya üzərində eşidilən tənəffüsdür",
+      "C": "Ağciyər toxuması üzərində eşidilən alveolyar tənəffüsdür",
+      "D": "Qırtlaq üzərində eşidilən tənəffüsdür",
+      "E": "Larinqotraxeal tənəffüsdür"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "232",
+    "num": 232,
+    "q": "Əlavə tənəffüs küyü olan krepitasiya harada əmələ gəlir?",
+    "options": {
+      "A": "Alveollarda",
+      "B": "Traxeyada",
+      "C": "Traxeya və bronxlarda",
+      "D": "Qırtlaqda",
+      "E": "Bronxlarda"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "233",
+    "num": 233,
+    "q": "Plevral punksiya əsasən hansı nahiyyədən edilir?",
+    "options": {
+      "A": "Arxa qoltuq altı xətt üzrə 9-cu qabırğa arası sahədən",
+      "B": "Arxa qoltuq altı xətt üzrə 6-cı qabırğa arası sahədən",
+      "C": "Arxa qoltuq altı xətt üzrə 5-ci qabırğa arası sahədən",
+      "D": "Orta qoltuq altı xətt üzrə 7 yaxud 8-ci qabırğa arası sahədən",
+      "E": "Arxa qoltuq altı xətt üzrə 7 yaxud 8-ci qabırğa arası sahədən"
+    },
+    "correct": ["E"],
+    "note": "E klassik anatomik cavabdır. Maye üçün punksiya nöqtəsi USM ilə seçilir. [26]",
+    "special": null
+  },
+  {
+    "id": "234",
+    "num": 234,
+    "q": "Bronxial astma tutması zamanı aşağıdakılardan hansının istifadəsi tövsiyyə olunur?",
+    "options": {
+      "A": "Uzun müddətli təsirə malik β2 aqonistlər",
+      "B": "Sedativ preparatlar",
+      "C": "Qısa təsirli inhalyasion β2 aqonistlər",
+      "D": "Antibiotiklər",
+      "E": "Mukolitiklər"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "235",
+    "num": 235,
+    "q": "Bronxial astma tutması zamanı aşağıdakılardan hansının istifadəsi tövsiyyə olunur?",
+    "options": {
+      "A": "Antibiotiklər",
+      "B": "Adrenalin",
+      "C": "Formoterol",
+      "D": "Salbutamol",
+      "E": "Sedativ preparatlar"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "236",
+    "num": 236,
+    "q": "Metilksantinlərə aşağıdakılardan hansı aiddir?",
+    "options": {
+      "A": "Flutikazon",
+      "B": "Montelukast",
+      "C": "Budesonid",
+      "D": "Teofillin",
+      "E": "Omalizumab"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "237",
+    "num": 237,
+    "q": "Antileykotrien preparatlarına aşağıdakılardan hansı aiddir?",
+    "options": {
+      "A": "Na kromolin",
+      "B": "Metilprednizolon",
+      "C": "Budesonid",
+      "D": "Montelukast",
+      "E": "Flutikazon"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "238",
+    "num": 238,
+    "q": "Aşağıdakı β2 aqonistlərdən hansı uzun müddətli təsirə malikdir?",
+    "options": {
+      "A": "Salbutamol",
+      "B": "Fenoterol",
+      "C": "Terbutalin",
+      "D": "Salmeterol",
+      "E": "Levalbuterol"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "239",
+    "num": 239,
+    "q": "Antixolinergik preparatlara aşağıdakılardan hansı aiddir?",
+    "options": {
+      "A": "İpratropium bromid",
+      "B": "Formoterol",
+      "C": "Salbutamol",
+      "D": "Hidrokortizon",
+      "E": "Aminofillin"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "240",
+    "num": 240,
+    "q": "Bronxial astmanın müalicəsində istifadə edilən inhalyasion qlükokortikoidlərə aşağıdakılardan hansı aiddir?",
+    "options": {
+      "A": "Fenoterol",
+      "B": "Beklometazon",
+      "C": "Salmeterol",
+      "D": "Natri kromolin",
+      "E": "Formoterol"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "241",
+    "num": 241,
+    "q": "Dispnoe nədir?",
+    "options": {
+      "A": "Ağır, çətinləşmiş tənəffüs",
+      "B": "Ventilyasiyanın artması ilə sürətli tənəffüs",
+      "C": "Aağırlaşmış sürətli tənəffüs",
+      "D": "Sürətli tənəffüs",
+      "E": "Aartmış metabolizmi təmin etmək üçün ventilyasiyanın çoxalması"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "242",
+    "num": 242,
+    "q": "Kəskin öskürəyin davamı nə qədərdir?",
+    "options": {
+      "A": "6-8 həftə",
+      "B": "1-2 ay",
+      "C": "4-5həftə",
+      "D": "3 həftəyə qədər",
+      "E": "1 ay"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "243",
+    "num": 243,
+    "q": "Xroniki öskürəyin davamı nə qədərdir?",
+    "options": {
+      "A": "8 həftədən çox",
+      "B": "24 saatdan çox",
+      "C": "1-2 həftə",
+      "D": "3 gün",
+      "E": "4 həftə"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "244",
+    "num": 244,
+    "q": "Tənəffüs çatışmazlığının diaqnostikasında əsas üsul hansıdır?",
+    "options": {
+      "A": "EKQ",
+      "B": "Qanda hemoqlobinin təyini",
+      "C": "Arterial qanın qaz tərkibinin təyini",
+      "D": "Qanda Fe təyini",
+      "E": "Stress testlər"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "245",
+    "num": 245,
+    "q": "Taxipnoe nədir?",
+    "options": {
+      "A": "Ventilyasiyanın artması ilə çətinləşmiş tənəffüs",
+      "B": "Sürətli tənəffüs",
+      "C": "Ağırlaşmış tənəffüs",
+      "D": "Artmış metabolizmi təmin etmək üçün ventilyasiyanın çoxalması",
+      "E": "Çətinləşmiş tənəffüs"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "246",
+    "num": 246,
+    "q": "Ağciyər arteriyasının tromboemboliyası zamanı trombun əsas mənbəyi haradır?",
+    "options": {
+      "A": "Ürəyin sol boşluqları",
+      "B": "Böyük arteriyalar",
+      "C": "Aşağı boş vena sistemi",
+      "D": "Ürəyin sağ və sol boşluqları",
+      "E": "Yuxarı ətraflraın damarları"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "247",
+    "num": 247,
+    "q": "Ağciyər arteriyasının massiv tromboemboliyası zamanı damar yatağının neşə faizi tutulmuş olur?",
+    "options": {
+      "A": "25%",
+      "B": "50-75%",
+      "C": "10-20%",
+      "D": "20%",
+      "E": "20-30%"
+    },
+    "correct": ["B"],
+    "note": "Bu, köhnə anatomik təsnifatdır. Müasir yüksək risk qiymətləndirilməsində hemodinamik qeyri-sabitlik əsasdır. [4]",
+    "special": null
+  },
+  {
+    "id": "248",
+    "num": 248,
+    "q": "Ağciyər arteriyasının tromboemboliyası zamanı əsas klinik simptomlar hansılardır?",
+    "options": {
+      "A": "Təngnəfəslik, döş qəfəsində ağrı",
+      "B": "Bədən hərarətinin kəskin qalxması",
+      "C": "Döş qəfəsində emosional gərginliklə əlaqədar ağrı",
+      "D": "Bradikardiya",
+      "E": "Döş qəfəsində fiziki gərginliklə əlaqədar yanğı hisii"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "249",
+    "num": 249,
+    "q": "Ağciyər arteriyasının tromboemboliyası zamanı antikoaqulyantların təyin rejimi necədir?",
+    "options": {
+      "A": "Yalnız parenteral",
+      "B": "Yalnız peroral",
+      "C": "Parenteral sonra peroral",
+      "D": "Parenteral sonra antiaqreqantlar",
+      "E": "Antikoaqulyantlar təyin olunmur"
+    },
+    "correct": ["C"],
+    "note": "C klassik sxemdir. Bəzi preparatlarla, o cümlədən rivaroksabanla, müalicəyə birbaşa ağızdan başlamaq mümkündür. [31]",
+    "special": null
+  },
+  {
+    "id": "250",
+    "num": 250,
+    "q": "Ağciyər arteriyasının tromboemboliyası zamanı ürəyin əsasən hansı hissəsinin disfunksiyası qeyd olunur?",
+    "options": {
+      "A": "Sol qulaqcıq",
+      "B": "Hər iki qulaqcıq",
+      "C": "Sağ boşluqlar",
+      "D": "Sol boşluqlar",
+      "E": "Sol mədəcik"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "251",
+    "num": 251,
+    "q": "Ağciyər arteriyasının tromboemboliyası zamanı istifadə olunan yeni oral antikoaqlyant hansıdır?",
+    "options": {
+      "A": "Rivaroksaban",
+      "B": "Fondaparinuks",
+      "C": "Heparin",
+      "D": "Klopidiqrel",
+      "E": "Aspirin"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "252a",
+    "num": 252,
+    "q": "Ağciyər arteriyasının tromboemboliyası zamanı sağ mədəciyin disfunksiyasını təyin etmək üçün hansı müayinə üsulu tövsiyə olunur?",
+    "options": {
+      "A": "Q qanda D-dimerin təyini",
+      "B": "EKQ",
+      "C": "Doppler-exokardioqrafiya",
+      "D": "Rentgen müayinsə",
+      "E": "Ağciyərlərin ssintiqrafiyası"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "252b",
+    "num": 252,
+    "q": "Xroniki tənəffüs çatışmazlığı nəticəsində ürək-damar sistemində ən çox inkişaf edən ağırlaşma hansıdır?",
+    "options": {
+      "A": "Dislipidemiya",
+      "B": "Sağ mədəciyin hipetrofiya və yüklənməsi",
+      "C": "Hipertrofik kardiomiopatiya",
+      "D": "Arterial hipertenziya",
+      "E": "Arterial hipotenziya"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "253",
+    "num": 253,
+    "q": "Ağciyər ürəyinin xarakter rentgenoloji əlaməti hansıdır?",
+    "options": {
+      "A": "Ağciyərlərdə ocaqlı dəyişikliklərin aşkar olunması",
+      "B": "Sol qulaqcıq hesabına ürəyin sola genişlənməsi",
+      "C": "Sağ kameralar hesabına ürəyin sağa genişlənməsi",
+      "D": "Ağciyərlərdə patoloji kölgəliklərin aşkar olunması",
+      "E": "Sol mədəcik hesabına ürəyin sola genişlənməsi"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "254",
+    "num": 254,
+    "q": "Ağciyər hipertenziyası zamanı ağciyər arteriyasında orta təzyiq neçədir?",
+    "options": {
+      "A": "15-20 mmHg",
+      "B": "10-15 mmHg",
+      "C": "25 mmHg-dan çox",
+      "D": "10 mmHg",
+      "E": "25 mmHg-dan az"
+    },
+    "correct": ["C"],
+    "note": "C köhnə meyara ən yaxındır. Əvvəlki hədd ≥25 mm civə sütunu idi. Hazırda istirahətdə orta ağciyər arteriyası təzyiqinin >20 mm civə sütunu olması əsas götürülür. [14]",
+    "special": null
+  },
+  {
+    "id": "255",
+    "num": 255,
+    "q": "Xırda bronxların spazmı zamanı hansı növ təngnəfəslik qeyd olunur?",
+    "options": {
+      "A": "İnspirator təngnəfəslik",
+      "B": "Kussmaul tənəffüsü",
+      "C": "Çeyn-Stoks tənəffüsü",
+      "D": "Ekspirator təngnəfəslik",
+      "E": "Stridoroz tənəffüs"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "256",
+    "num": 256,
+    "q": "Hidrotoraks zamanı hansı perkutor səs qeyd olunur?",
+    "options": {
+      "A": "Qutu səsi",
+      "B": "Küt və ya kütləşmiş",
+      "C": "Aydın",
+      "D": "Kütləşmiş timpanitlə",
+      "E": "Timpanik"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "257",
+    "num": 257,
+    "q": "Ekssudativ plevrit və ya hidrotorks zamanı hansı növ təngnəfəslik qeyd olunur?",
+    "options": {
+      "A": "Çeyn-Stoks tənəffüsü",
+      "B": "Stridoroz tənəffüs",
+      "C": "Ekspirator təngnəfəslik",
+      "D": "İnspirator təngnəfəslik",
+      "E": "Kussmaul tənəffüsü"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "258",
+    "num": 258,
+    "q": "Ekksudativ plevrit və ya hidrotoraks zamanı ağciyərlərin auskultasiyası zamanı nə eşidilir?",
+    "options": {
+      "A": "Amforik tənəffüs",
+      "B": "Sərt tənəffüs",
+      "C": "Zəifləmiş və ya zəifləmiş vezikulyar tənəffüs",
+      "D": "Qarışıq bronxovezikulya tənəffüs",
+      "E": "Bronxizl tənəffüs"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "259",
+    "num": 259,
+    "q": "Bronxla əlaqəsi olan nazik divarlı boşluq zamanı hansı tənəffüs küyü eşidilir?",
+    "options": {
+      "A": "Zəifləmiş tənəffüs",
+      "B": "Bronxial tənəffüs",
+      "C": "Sərt tənəffüs",
+      "D": "Qarışıq bronxovezikulyar tənəffüs",
+      "E": "Amforik tənəffüs"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "260",
+    "num": 260,
+    "q": "Hansı müayinə bronxoektazlar zamanı “qızıl” standart sayılır?",
+    "options": {
+      "A": "Flüroqrafiya",
+      "B": "Rentgenoskopiya",
+      "C": "USM",
+      "D": "Bronxoskopiya",
+      "E": "Angiopulmonoqraiya"
+    },
+    "correct": [],
+    "note": "Düzgün cavab nazik kəsikli yüksək ayırdetməli KT-dir. Bu üsul A–E arasında yoxdur. D-də bronxoskopiya yazılıb. O, 411-ci sualdakı bronxoqrafiyadan fərqli müayinədir. [6]",
+    "special": "Nazik kəsikli KT (KT)"
+  },
+  {
+    "id": "261",
+    "num": 261,
+    "q": "Hansı müayinə zamanı plevra boşluğunun baxışı aparılır?",
+    "options": {
+      "A": "Termoqrafiya",
+      "B": "Bronxoskopiya",
+      "C": "Flüroqrafiya",
+      "D": "Torakoskopiya",
+      "E": "Rentgenoskopiya"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "262",
+    "num": 262,
+    "q": "Hansı müayinə metodu müalicə məqsədilə istifadə olunur?",
+    "options": {
+      "A": "Bronxoqrafiya",
+      "B": "Kompyuter tomoqrafiyası",
+      "C": "PET",
+      "D": "Bronxoskopiya",
+      "E": "USM"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "263",
+    "num": 263,
+    "q": "Qan hayxırmasının differensial diaqnostikasını aparılması zamanı hansı müayinə metodu daha önəmlidir?",
+    "options": {
+      "A": "Bronxoqrafiya",
+      "B": "Flüroqrafiya",
+      "C": "Bronxial angioqrafiya",
+      "D": "Rentgenoqrafiya",
+      "E": "Termoqrafiya"
+    },
+    "correct": ["D"],
+    "note": "D ilkin görüntüləmə üçün uyğundur. Qanaxmanın mənbəyini araşdırmaq üçün KT-angioqrafiya lazım ola bilər.",
+    "special": null
+  },
+  {
+    "id": "264",
+    "num": 264,
+    "q": "Aşağıda sadalanan hansı müayinə ağciyər şişlərinin diaqnostikasında daha informativdir?",
+    "options": {
+      "A": "USM",
+      "B": "Termoqrafiya",
+      "C": "Kompyuter tomoqrafiyası",
+      "D": "Flüroqrafiya",
+      "E": "Rentgenoqrafiya"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "265",
+    "num": 265,
+    "q": "Aşağıda sadalanan hansı müasir müayinə zamanı şualanmanın dozası nisbətən azdır?",
+    "options": {
+      "A": "Rentgenoskopiya",
+      "B": "Rentgenoskopiya",
+      "C": "Bronxoqrafiya",
+      "D": "Kompüter tomoqrafiyası",
+      "E": "Multispiral kompüter tomoqrafiyası"
+    },
+    "correct": [],
+    "note": "Verilənlərə əsasən ən aşağı dozanı müəyyən etmək olmur. A və B eynidir. Doza çəkiliş protokolundan, parametrlərdən və müddətdən asılıdır. E yalnız aşağı dozalı protokol ayrıca göstərilsəydi əsaslandırıla bilərdi. [7]",
+    "special": "Doza protokoldan asılıdır (Doza)"
+  },
+  {
+    "id": "266",
+    "num": 266,
+    "q": "Aşağıda sadalanan hansı müayinə ağciyər patologiyaları zamanı ən informativdır?",
+    "options": {
+      "A": "Rentgenoskopiya",
+      "B": "Rentgenoqrafiya",
+      "C": "MRT",
+      "D": "Kompüter tomoqrafiyası",
+      "E": "USM"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "267",
+    "num": 267,
+    "q": "Aşağıda sadalanan hansı xəstəlik zamanı USM daha informativ və önəmli sayılır?",
+    "options": {
+      "A": "Ağciyərlərin xroniki obstruktiv xəstəlikləri",
+      "B": "Ağciyərlərin şişləri",
+      "C": "Pnevmoniya",
+      "D": "Plevritlər",
+      "E": "Bronxoektatik xəstəlik"
+    },
+    "correct": ["D"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "268",
+    "num": 268,
+    "q": "Hansı müayinə metodu zamanı bədən istiliyinin registrasiyası vasitəsilə patoloji proseslər təyin edilə bilər?",
+    "options": {
+      "A": "Termoqrafiya",
+      "B": "Pozitiv stintiqrafiya",
+      "C": "Radiopulmonoqrafiya",
+      "D": "Flüroqrafiya",
+      "E": "Maqnit-rezonans tomoqrafiyası"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "269",
+    "num": 269,
+    "q": "Aşağıda sadalanan hansı müayinə metodu iki müayinədən ibarətdir?",
+    "options": {
+      "A": "Bronxial angioqrafiya",
+      "B": "Kompyuter tomoqrafiyası",
+      "C": "PET/KT",
+      "D": "MRT",
+      "E": "Angiopulmonoqrafiya"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "270",
+    "num": 270,
+    "q": "Pasiyentin fizikal müayinəsi nədən başlamalıdır?",
+    "options": {
+      "A": "Auskultasiya",
+      "B": "Perkussiya",
+      "C": "Baxış",
+      "D": "Palpasiya",
+      "E": "Laborator müayinələr"
+    },
+    "correct": ["C"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "271",
+    "num": 271,
+    "q": "Fizikal müayinə üsullarına hansılar aiddir?",
+    "options": {
+      "A": "Baxış, EKQ",
+      "B": "Palpasiya, perkussiya",
+      "C": "Auskultasiya, laborator müayinə",
+      "D": "Palpasiya, ultrasəs müayinəsi",
+      "E": "Perkussiya, ExoKQ"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "272",
+    "num": 272,
+    "q": "Fizikal müayinə hansı ardıcıllıqla aparılmalıdır?",
+    "options": {
+      "A": "Perkussiya, palpasiya, baxış, auskultasiya",
+      "B": "Baxış, palpasiya, perkussiya, auskultasiya",
+      "C": "Baxış, auskultasiya, perkussiya, laborator müayinələr",
+      "D": "Perkussiya, palpasiya, auskultasiya, baxış",
+      "E": "Palpasiya, baxış, auskultasiya"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "273",
+    "num": 273,
+    "q": "Tənəffüs hərəkətlərinin sayı dəqiqədə neçə dəfə olmalıdır?",
+    "options": {
+      "A": "16-dan az",
+      "B": "20-dən çox",
+      "C": "20-25 dəfə",
+      "D": "25-dən çox",
+      "E": "16-20 dəfə"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "274",
+    "num": 274,
+    "q": "Qanhayxırma və/və ya səsin gərləşməsi aşağıdakılardan hansı patologiya üçün daha xarakterdir?",
+    "options": {
+      "A": "Ağ ciyər ödemi",
+      "B": "Mitral stenoz",
+      "C": "Krupoz pnevmoniya",
+      "D": "Ağ ciyər emfizeması",
+      "E": "Broxoektaziya xəstəliyi"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "275",
+    "num": 275,
+    "q": "Tənəffüs yollarının yad cisimlə obstruksiyası zamanı hansı yardım üsulundan istifadə olunur?",
+    "options": {
+      "A": "Heymlik manevri",
+      "B": "Safar üsulu",
+      "C": "Makintoş",
+      "D": "Sellik",
+      "E": "Miller"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "276",
+    "num": 276,
+    "q": "Gərginlik pnevmotoraksı zamanı həkimin taktikası necə olmalıdır?",
+    "options": {
+      "A": "Sağ körpücüküstü nahiyədə punksiya",
+      "B": "7 - 8 - ci qabırğa arasında punksiya",
+      "C": "2 - ci qabırğa arasında punksiya",
+      "D": "Sol körpücüküstü nahiyədə punksiya",
+      "E": "4 - cü qabırğa arasında punksiya"
+    },
+    "correct": ["E"],
+    "note": "E müasir yanaşmaya uyğundur. MSD orta qoltuqaltı xətt üzrə IV və ya V qabırğaarası sahəni göstərir. Köhnə testlərdə C də qəbul edilib. Giriş xətti göstərilmədiyindən sual natamamdır. [36]",
+    "special": null
+  },
+  {
+    "id": "277",
+    "num": 277,
+    "q": "Normada plevral boşluqda hansı təzyiq müşahidə edilir?",
+    "options": {
+      "A": "0-dan aşağı",
+      "B": "0 – a bərabər",
+      "C": "Atmosfer təzyiqindən bir qədər yuxarı təzyiq",
+      "D": "Atmosfer təzyiqinə bərabər",
+      "E": "Atmosfer təzyiqdən bir qədər aşağı təzyiq"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "278",
+    "num": 278,
+    "q": "Qanhayxırma nədir?",
+    "options": {
+      "A": "Qan qarışığı, o cümlədən mikroskopik qan qarışmış bəlğəmli öskürək simptomu",
+      "B": "İstənilən miqdarda təmiz və ya dəyişilmiş qanın öskürəklə xaric olması",
+      "C": "Bəlğəmlə təmiz halda 50 ml - ə qədər qanın xaric olması",
+      "D": "Bəlğəmdə yalnız yeni eritrositlərin tapılması",
+      "E": "Sutka ərzində 300 ml - ə qədər yeni və /və ya dəyişilmiş qanın öskürəklə xaric olması"
+    },
+    "correct": ["B"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "279",
+    "num": 279,
+    "q": "Ağciyər arteriyasının tromboemboliyasının əsas risk faktorlarına nə aiddir?",
+    "options": {
+      "A": "Bədxassəli şişlər, hamiləlik, piylənmə",
+      "B": "Əməliyyatlar, travma, səyrici aritmiya",
+      "C": "Şəkərli diabet, soyuqdəymə",
+      "D": "Xoşxassəli şişlər, şəkərli diabet I tip, siqaret çəkmə",
+      "E": "Ürək çatışmazlığı, sepsis, spirtli içkilər"
+    },
+    "correct": ["A"],
+    "note": null,
+    "special": null
+  },
+  {
+    "id": "280",
+    "num": 280,
+    "q": "Astmatik statusun II mərhələsi üçün nə xarakter deyil?",
+    "options": {
+      "A": "Apatiya",
+      "B": "Kəskin təngnəfəslik",
+      "C": "Lal ağciyər",
+      "D": "Dəri və selikli qişaların sianozu",
+      "E": "Sərt tənəffüs, yayılmış quru xırıltılar"
+    },
+    "correct": ["E"],
+    "note": null,
+    "special": null
+  }
+]
