@@ -3,6 +3,10 @@
 Bu layihə **heç bir server və ya açıq kompüter tələb etməyən**, **\$0/ay pulsuz** Telegram Quiz Mini App-dir.
 
 - **Pulmonologiya**: bütün **423 sual** (1–422, o cümlədən `252a` və `252b`), **73 izah**, **3 çoxcavablı** (`67`, `122`, `210`), **3 xüsusi** (`92`, `260`, `265`).
+- **Ftiziatriya**: bütün **1,096 sual** — **1,046 test sualı** (Bölmə 1–10 + Kliniki hallar) və **50 kliniki məsələ alt-sualı** (`Məsələ 1–10`, 3 variantlı).
+- **Hər imtahanda təkrarsız və qarışdırılmış cavablar**:
+  - Bir imtahan sessiyası daxilində hər sual yalnız **1 dəfə** düşür (`ID` və eyni sual mətninə görə təkrar filtri).
+  - Cavab variantlarının yeri (`A/B/C/D/E`) hər imtahanda **avtomatik təsadüfi** seçilir (məs. bir imtahanda düzgün cavab `A`, digərində `D`). Yalnız mətnində birbaşa hərf istinadı olan suallar (məs. Ftiziatriya `#274`: *"C və D cavabları düzgündür"*) təhlükəsiz şəkildə olduğu sırada saxlanılır.
 - **Çoxkateqoriyalı struktur**: Kardiologiya, Pediatriya, Nevrologiya və s. istənilən fənni rahat əlavə etmək olur.
 - **Daxili Admin Panel (`⚙️`)**:
   - Kateqoriya yaratmaq / redaktə etmək / silmək
@@ -24,6 +28,7 @@ Bu layihə **heç bir server və ya açıq kompüter tələb etməyən**, **\$0/
    - `categories.js`
    - `questions.js`
    - `.nojekyll`
+   - `categories/ftiziatriya.js` (Ftiziatriya — 1,096 sual)
    - `categories/` qovluğu (gələcək kateqoriya faylları üçün)
 3. **Settings → Pages → Source: `Deploy from a branch` → `main` / `/ (root)` → Save**.
 4. Telegram-da **@BotFather** → `/newbot` → `/mybots` → **Bot Settings → Menu Button → Configure menu button** → HTTPS linki yapışdırın.

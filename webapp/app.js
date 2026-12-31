@@ -67,7 +67,8 @@
       customQuestions: {}, // catId -> array override when edited in Admin Panel
       history: [],
       sessions: [],
-      shuffleOptions: false,
+      shuffleOptions: true,
+      shuffleDefaultV3: true,
     };
   }
 
@@ -98,11 +99,16 @@
       const rawV2 = localStorage.getItem(STORAGE_KEY_V2);
       if (rawV2) {
         const parsed = JSON.parse(rawV2);
-        return Object.assign(defaultState(), parsed, {
+        const merged = Object.assign(defaultState(), parsed, {
           categories: parsed.categories && typeof parsed.categories === 'object' ? parsed.categories : {},
           history: Array.isArray(parsed.history) ? parsed.history : [],
           sessions: Array.isArray(parsed.sessions) ? parsed.sessions : [],
         });
+        if (!parsed.shuffleDefaultV3) {
+          merged.shuffleOptions = true;
+          merged.shuffleDefaultV3 = true;
+        }
+        return merged;
       }
       const rawV1 = localStorage.getItem(LEGACY_KEY_V1);
       if (rawV1) {
@@ -264,6 +270,58 @@
       [copy[i], copy[j]] = [copy[j], copy[i]];
     }
     return copy;
+  }
+
+  function uniqueIds(ids) {
+    const seen = new Set();
+    const out = [];
+    (ids || []).forEach((id) => {
+      const key = String(id);
+      if (!seen.has(key)) {
+        seen.add(key);
+        out.push(key);
+      }
+    });
+    return out;
+  }
+
+  function normalizeQuestionStem(text) {
+    return String(text || '').toLowerCase().replace(/\s+/g, ' ').replace(/[.,;:!?()\[\]"'«»„“]/g, '').trim();
+  }
+
+  // Pick N unique questions (never repeat the same ID or identical stem inside one exam)
+  function pickUniqueExamIds(qs, count) {
+    const pool = shuffle(qs || []);
+    const seenIds = new Set();
+    const seenStems = new Set();
+    const out = [];
+    for (let i = 0; i < pool.length && out.length < count; i++) {
+      const item = pool[i];
+      if (!item || seenIds.has(item.id)) continue;
+      const stem = normalizeQuestionStem(item.q);
+      if (stem && seenStems.has(stem)) continue;
+      seenIds.add(item.id);
+      if (stem) seenStems.add(stem);
+      out.push(item.id);
+    }
+    return out;
+  }
+
+  // Keep options unshuffled ONLY when an option explicitly references letters (e.g. "C və D cavabları düzgündür")
+  function shouldShuffleQuestion(q) {
+    if (!state.shuffleOptions || !q || q.noShuffle) return false;
+    const opts = q.options || {};
+    const vals = Object.values(opts).map((v) => String(v || ''));
+    const refRe = /(\b[A-E]\s*(və|və ya|,|\/|-)\s*[A-E]\b|\b[A-E]\s+(bəndi|variantı|cavabı)|\b[A-E]-(də|da|yə|ya|nin|nın)\b)/;
+    for (let i = 0; i < vals.length; i++) {
+      if (refRe.test(vals[i])) return false;
+    }
+    return true;
+  }
+
+  function getAvailableLetters(q) {
+    const opts = (q && q.options) || {};
+    return LETTERS.filter((l) => opts[l] !== undefined && opts[l] !== null && String(opts[l]).trim() !== '');
   }
 
   function escapeHtml(str) {
@@ -546,7 +604,8 @@
   }
 
   function startQuiz(catId, mode, label, ids, startIndex, trackSeq) {
-    if (!ids || ids.length === 0) {
+    const dedupedIds = uniqueIds(ids);
+    if (dedupedIds.length === 0) {
       showToast('Bu rejimdə hələ sual yoxdur');
       return;
     }
@@ -556,8 +615,8 @@
       categoryId: cat.id,
       mode,
       label,
-      ids: ids.slice(),
-      index: startIndex || 0,
+      ids: dedupedIds,
+      index: Math.min(Math.max(0, startIndex || 0), dedupedIds.length - 1),
       trackSeq: Boolean(trackSeq),
       answers: {},
       optionOrder: {},
@@ -567,7 +626,7 @@
     };
 
     $('topbar-title').textContent = label;
-    $('topbar-sub').textContent = `${cat.icon} ${cat.name} • ${ids.length} sual`;
+    $('topbar-sub').textContent = `${cat.icon} ${cat.name} • ${dedupedIds.length} sual`;
     $('btn-shuffle-toggle').textContent = `Variantları qarışdır: ${state.shuffleOptions ? 'Açıq' : 'Bağlı'}`;
     switchView('quiz');
     startTimer();
@@ -590,11 +649,25 @@
   }
 
   function getOptionOrder(q) {
-    if (!state.shuffleOptions) return LETTERS.slice();
-    if (!session.optionOrder[q.id]) {
-      session.optionOrder[q.id] = shuffle(LETTERS);
+    const avail = getAvailableLetters(q);
+    if (session.optionOrder[q.id]) {
+      return session.optionOrder[q.id];
     }
+    if (!shouldShuffleQuestion(q)) {
+      session.optionOrder[q.id] = avail;
+      return avail;
+    }
+    session.optionOrder[q.id] = shuffle(avail);
     return session.optionOrder[q.id];
+  }
+
+  function mapToDisplayLetters(q, order, origLetters) {
+    return origLetters
+      .map((orig) => {
+        const idx = order.indexOf(orig);
+        return idx >= 0 ? LETTERS[idx] : orig;
+      })
+      .sort();
   }
 
   function updateBookmarkBtn(catId, qid) {
@@ -660,11 +733,11 @@
 
     order.forEach((letter, displayIdx) => {
       const text = q.options[letter];
-      if (!text) return;
+      if (text === undefined || text === null || String(text).trim() === '') return;
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'poll-option';
-      const displayLetter = state.shuffleOptions ? LETTERS[displayIdx] : letter;
+      const displayLetter = LETTERS[displayIdx];
 
       let mark = '';
       if (existing) {
@@ -683,7 +756,7 @@
       btn.innerHTML = `<span class="opt-letter">${displayLetter}</span><span class="opt-text">${escapeHtml(text)}</span><span class="opt-mark">${mark}</span>`;
 
       if (!existing && !isSpecial) {
-        btn.addEventListener('click', () => handleAnswer(q, letter));
+        btn.addEventListener('click', () => handleAnswer(q, letter, displayLetter, order));
       } else if (isSpecial) {
         btn.classList.add('disabled');
       }
@@ -718,15 +791,16 @@
     const fb = $('q-feedback');
     if (existing && !isSpecial) {
       fb.classList.remove('hidden', 'ok', 'bad');
+      const dispCorrect = existing.displayCorrect || mapToDisplayLetters(q, order, q.correct).join(' / ');
       if (existing.ok) {
         fb.classList.add('ok');
         fb.textContent =
           q.correct.length > 1
-            ? `✓ Düzgün! (${q.correct.join(' / ')} variantları uyğundur)`
-            : '✓ Düzgün cavab!';
+            ? `✓ Düzgün! (${dispCorrect} variantları uyğundur)`
+            : `✓ Düzgün cavab! (${dispCorrect})`;
       } else {
         fb.classList.add('bad');
-        fb.textContent = `✕ Səhv. Düzgün cavab: ${q.correct.join(' / ')}`;
+        fb.textContent = `✕ Səhv. Düzgün cavab: ${dispCorrect}`;
       }
     } else {
       fb.classList.add('hidden');
@@ -737,7 +811,7 @@
     $('btn-next').textContent = isLast ? 'Nəticəyə bax' : 'Növbəti';
   }
 
-  function recordAnswer(catId, q, choice, ok, isSpecial) {
+  function recordAnswer(catId, q, choice, displayChoice, displayCorrect, ok, isSpecial) {
     const cs = getCatState(catId);
     const now = Date.now();
     const prev = cs.qStats[q.id] || { attempts: 0, correct: 0, wrong: 0, lastChoice: null, lastOk: null, lastAt: 0 };
@@ -754,7 +828,7 @@
         cs.streak = 0;
       }
     }
-    prev.lastChoice = choice;
+    prev.lastChoice = displayChoice || choice;
     prev.lastOk = isSpecial ? null : ok;
     prev.lastAt = now;
     cs.qStats[q.id] = prev;
@@ -762,8 +836,8 @@
     state.history.unshift({
       categoryId: catId,
       qid: q.id,
-      choice,
-      correct: isSpecial ? q.special : q.correct.join('/'),
+      choice: displayChoice || choice,
+      correct: isSpecial ? q.special : (displayCorrect || q.correct.join('/')),
       ok: isSpecial ? null : ok,
       isSpecial,
       at: now,
@@ -776,12 +850,20 @@
     saveState();
   }
 
-  function handleAnswer(q, letter) {
+  function handleAnswer(q, letter, displayLetter, order) {
     if (!session || session.answers[q.id]) return;
     const ok = q.correct.includes(letter);
-    session.answers[q.id] = { choice: letter, correct: q.correct.join('/'), isSpecial: false, ok };
+    const dispCorrect = mapToDisplayLetters(q, order || getOptionOrder(q), q.correct).join(' / ');
+    session.answers[q.id] = {
+      choice: letter,
+      displayChoice: displayLetter || letter,
+      correct: dispCorrect,
+      displayCorrect: dispCorrect,
+      isSpecial: false,
+      ok,
+    };
     haptic(ok ? 'ok' : 'bad');
-    recordAnswer(session.categoryId, q, letter, ok, false);
+    recordAnswer(session.categoryId, q, letter, displayLetter || letter, dispCorrect, ok, false);
     renderQuestion();
   }
 
@@ -789,9 +871,9 @@
     if (!session) return;
     const q = getCatQMap(session.categoryId).get(session.ids[session.index]);
     if (!q || !q.special || session.answers[q.id]) return;
-    session.answers[q.id] = { choice: '—', correct: q.special, isSpecial: true, ok: true };
+    session.answers[q.id] = { choice: '—', displayChoice: '—', correct: q.special, displayCorrect: q.special, isSpecial: true, ok: true };
     haptic('tap');
-    recordAnswer(session.categoryId, q, '—', true, true);
+    recordAnswer(session.categoryId, q, '—', '—', q.special, true, true);
     renderQuestion();
   }
 
@@ -806,8 +888,8 @@
       .map((qid) => ({
         categoryId: session.categoryId,
         qid,
-        choice: session.answers[qid].choice,
-        correct: session.answers[qid].correct,
+        choice: session.answers[qid].displayChoice || session.answers[qid].choice,
+        correct: session.answers[qid].displayCorrect || session.answers[qid].correct,
         ok: session.answers[qid].ok,
         isSpecial: session.answers[qid].isSpecial,
       }));
@@ -1392,13 +1474,13 @@
       const cs = getCatState(cat.id);
       const mode = card.dataset.mode;
       if (mode === 'random20') {
-        startQuiz(cat.id, 'random20', 'Sürətli 20 sual', shuffle(qs.map((q) => q.id)).slice(0, 20), 0, false);
+        startQuiz(cat.id, 'random20', 'Sürətli 20 sual', pickUniqueExamIds(qs, 20), 0, false);
       } else if (mode === 'exam50') {
-        startQuiz(cat.id, 'exam50', 'İmtahan (50 sual)', shuffle(qs.map((q) => q.id)).slice(0, 50), 0, false);
+        startQuiz(cat.id, 'exam50', 'İmtahan (50 sual)', pickUniqueExamIds(qs, 50), 0, false);
       } else if (mode === 'mistakes') {
-        startQuiz(cat.id, 'mistakes', 'Səhvlərim', getMistakeIds(cat.id), 0, false);
+        startQuiz(cat.id, 'mistakes', 'Səhvlərim', uniqueIds(getMistakeIds(cat.id)), 0, false);
       } else if (mode === 'bookmarks') {
-        startQuiz(cat.id, 'bookmarks', 'Seçilmişlər', cs.bookmarks.slice(), 0, false);
+        startQuiz(cat.id, 'bookmarks', 'Seçilmişlər', uniqueIds(cs.bookmarks), 0, false);
       }
     });
   });
@@ -1448,7 +1530,12 @@
     state.shuffleOptions = !state.shuffleOptions;
     saveState();
     $('btn-shuffle-toggle').textContent = `Variantları qarışdır: ${state.shuffleOptions ? 'Açıq' : 'Bağlı'}`;
-    if (session) renderQuestion();
+    if (session) {
+      session.ids.forEach((qid) => {
+        if (!session.answers[qid]) delete session.optionOrder[qid];
+      });
+      renderQuestion();
+    }
   });
 
   $('btn-finish-session').addEventListener('click', finishSession);
